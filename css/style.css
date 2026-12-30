@@ -403,18 +403,18 @@ h1 {
   flex-basis: 100%;
   display: flex;
   gap: 6px;
-  overflow-x: auto;
-  scrollbar-width: none;
+  flex-wrap: wrap;
   margin: 0 -20px -4px;
   padding: 4px 20px;
 }
 #scenes button {
   flex: none;
-  min-height: 36px;
-  padding: 0 12px;
+  min-height: 30px;
+  padding: 0 9px;
+  font-stretch: 82%;
   border: 1.5px solid var(--line);
   background: #0c0f17d9;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 650;
   white-space: nowrap;
   cursor: pointer;
@@ -889,6 +889,12 @@ small {
   color: var(--ink);
   font-size: 14px;
 }
+@media (max-width: 1150px) {
+  #years button {
+    font-size: 12px;
+    font-stretch: 85%;
+  }
+}
 @media (max-width: 820px) {
   body {
     height: 100dvh;
@@ -931,10 +937,6 @@ small {
     width: 42px;
     font-size: 14px;
   }
-  #years button {
-    font-size: 12px;
-    font-stretch: 85%;
-  }
   #span {
     font-size: 34px;
   }
@@ -946,11 +948,16 @@ small {
   }
   #scenes {
     order: 3;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
     margin-inline: -16px;
     padding-inline: 16px;
   }
   #scenes button {
     min-height: 40px;
+    padding: 0 12px;
+    font-stretch: 100%;
     font-size: 14px;
   }
   main {
