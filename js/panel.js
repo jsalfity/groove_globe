@@ -131,11 +131,13 @@ function clickAlbum(e, album) {
 const isLocal = () => filters.place === 'world' && view.zoom > 1.3;
 
 function heading() {
-  const scene = sceneById(filters.scene);
-  const what = scene ? scene.name : filters.genre === 'Soundtracks' ? 'Film music' : filters.genre || 'Music';
+  const scenes = filters.scenes.map(sceneById);
+  let what = filters.genre === 'Soundtracks' ? 'Film music' : filters.genre || 'Music';
+  if (scenes.length > 2) what = `${scenes.length} ${what} scenes`;
+  else if (scenes.length) what = scenes.map((scene) => scene.name).join(' + ');
   let where = ` from ${PLACES[filters.place].from}`;
   if (isLocal()) where = ' around here';
-  else if (filters.place === 'world') where = scene ? '' : ' around the world';
+  else if (filters.place === 'world') where = scenes.length ? '' : ' around the world';
   let when = '';
   if (!allYears()) when = filters.from === filters.to ? ` in ${spanName()}` : `, ${spanName()}`;
   return `${what}${where}${when}`;
@@ -166,8 +168,12 @@ function renderList() {
   else summary = 'Nobody here fits yet. Try other years or another genre.';
 
   const hitRows = hits.map((artist) => row(artist, CITIES[artist.city].name)).join('');
-  const scene = sceneById(filters.scene);
-  const html = `<h2>${esc(heading())}</h2>${scene ? `<p class="about">${esc(scene.about)}</p>` : ''}<p>${summary}</p>
+  // One scene is described. With more than two, the heading only counts them, so they are named here.
+  const scenes = filters.scenes.map(sceneById);
+  let about = '';
+  if (scenes.length === 1) about = scenes[0].about;
+  else if (scenes.length > 2) about = `${scenes.map((scene) => scene.name).join(', ')}.`;
+  const html = `<h2>${esc(heading())}</h2>${about && `<p class="about">${esc(about)}</p>`}<p>${summary}</p>
     <div id="list">${hitRows && `<ul>${hitRows}</ul>`}</div>
     <small>A hand-picked sample of ${countOf(ARTISTS)}. An artist's pin marks a city they are tied to. A film's pin marks where it is set, or where it was filmed if the place is made up.</small>`;
   showList(html);

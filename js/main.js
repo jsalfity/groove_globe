@@ -29,16 +29,37 @@ function choose(changes) {
   renderYears();
   renderPanel();
   if (changes.place) flyTo(PLACES[changes.place].at, PLACES[changes.place].zoom);
-  else settle();
+  else if (!globeIsMoving()) settle(); // a globe on the move settles when it stops
 }
 
-// Pick a scene, and turn the globe to the middle of where its artists are.
-function chooseScene(scene) {
-  choose({ scene });
-  if (!scene) return;
-  const places = artistsIn(sceneById(scene)).map((artist) => CITIES[artist.city].at);
+const homesOf = (scene) => artistsIn(sceneById(scene)).map((artist) => CITIES[artist.city].at);
+
+// The middle of some places, kept away from the poles.
+function middleOf(places) {
   const [east, north] = d3.geoCentroid({ type: 'MultiPoint', coordinates: places });
-  if (Number.isFinite(east)) flyTo([east, clamp(north, -40, 50)], 1);
+  return Number.isFinite(east) ? [east, clamp(north, -40, 50)] : view.center;
+}
+
+// Whether most of these places are well inside the side of the globe that faces us when it is turned to center.
+const faces = (center, places) => places.filter((at) => d3.geoDistance(center, at) < 1).length > places.length / 2;
+
+// Switch scenes on or off, and turn the globe to the middle of them all, unless it already shows them well enough.
+// When they are too far apart to see at once, it turns only as far that way as keeps the new one in sight.
+function chooseScenes(scenes, added) {
+  choose({ scenes });
+  if (!scenes.length) return;
+  const homes = scenes.map(homesOf);
+  const middle = middleOf(homes.flat());
+  const atRest = !globeIsMoving() && view.zoom <= 1.3;
+  if (!added) {
+    if (!atRest || d3.geoDistance(view.center, middle) > 0.8) flyTo(middle, 1);
+    return;
+  }
+  if (atRest && scenes.length > 1 && homes.every((places) => faces(view.center, places))) return;
+  const newPlaces = homesOf(added);
+  const path = d3.geoInterpolate(middle, middleOf(newPlaces));
+  const step = d3.range(0, 1, 0.1).find((t) => faces(path(t), newPlaces)) ?? 1;
+  flyTo(path(step), 1);
 }
 
 // Dragging the slider passes many years quickly, so the pins follow it and the name tags and list catch up after.
@@ -65,8 +86,8 @@ function closeArtist() {
 
 async function start() {
   await loadData();
-  initSleeves((genre) => choose({ genre, scene: null }));
-  initScenes(chooseScene);
+  initSleeves((genre) => choose({ genre, scenes: [] }));
+  initScenes(chooseScenes);
   initYears(chooseYears);
   initPanel({ onOpen: (artist) => openArtist(artist), onBack: closeArtist });
   initPlayer({ onOpen: openArtist, onPlayingChange: refreshPins });
