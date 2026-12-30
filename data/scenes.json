@@ -1,0 +1,692 @@
+[
+  {
+    "id": "proto-punk",
+    "genre": "Punk",
+    "name": "Proto-punk",
+    "about": "Loud, raw rock from the years before punk had a name."
+  },
+  {
+    "id": "new-york-punk",
+    "genre": "Punk",
+    "name": "New York punk",
+    "about": "The mid-70s CBGB club scene, from two-minute blasts to art-school poetry."
+  },
+  {
+    "id": "uk-punk",
+    "genre": "Punk",
+    "name": "UK punk",
+    "about": "Fast, angry and full of attitude, the wave that broke in Britain around 1976."
+  },
+  {
+    "id": "hardcore",
+    "genre": "Punk",
+    "name": "Hardcore",
+    "about": "Punk played faster, shorter and heavier, with American roots in Los Angeles and Washington DC."
+  },
+  {
+    "id": "post-punk",
+    "genre": "Punk",
+    "name": "Post-punk",
+    "about": "Punk's nerve with stranger rhythms, spiky guitars and room to experiment."
+  },
+  {
+    "id": "pop-punk",
+    "genre": "Punk",
+    "name": "Pop punk",
+    "about": "Punk speed with big singalong choruses, at its peak in the 90s and 2000s."
+  },
+  {
+    "id": "riot-grrrl",
+    "genre": "Punk",
+    "name": "Riot grrrl",
+    "about": "Feminist punk that grew from the US Northwest in the early 90s."
+  },
+  {
+    "id": "ska-punk",
+    "genre": "Punk",
+    "name": "Ska and folk punk",
+    "about": "Punk mixed with ska, reggae or folk tunes, made for dancing."
+  },
+  {
+    "id": "world-punk",
+    "genre": "Punk",
+    "name": "Punk around the world",
+    "about": "Local scenes that made punk their own, from Buenos Aires and the Basque Country to Tokyo."
+  },
+  {
+    "id": "la-punk",
+    "genre": "Punk",
+    "name": "California punk",
+    "about": "From the first Hollywood clubs to the skate parks of Orange County."
+  },
+  {
+    "id": "rock-and-roll",
+    "genre": "Rock",
+    "name": "Rock and roll and British Invasion",
+    "about": "The 50s sound that started it all, and the 60s British bands who sent it back across the Atlantic."
+  },
+  {
+    "id": "psychedelic",
+    "genre": "Rock",
+    "name": "Psychedelic and progressive",
+    "about": "Dreamy, ambitious rock full of long songs and studio tricks."
+  },
+  {
+    "id": "classic-rock",
+    "genre": "Rock",
+    "name": "Classic and arena rock",
+    "about": "Big riffs and bigger choruses, made to fill stadiums."
+  },
+  {
+    "id": "southern-rock",
+    "genre": "Rock",
+    "name": "Southern and blues rock",
+    "about": "Rock with its boots in the blues, much of it from the American South."
+  },
+  {
+    "id": "folk-rock",
+    "genre": "Rock",
+    "name": "Folk rock and songwriters",
+    "about": "Songs led by the words, with folk roots and electric or acoustic guitars."
+  },
+  {
+    "id": "metal",
+    "genre": "Rock",
+    "name": "Metal",
+    "about": "Heavy, loud and fast, from Birmingham factories to Norwegian winters."
+  },
+  {
+    "id": "grunge-alternative",
+    "genre": "Rock",
+    "name": "Grunge and 90s alternative",
+    "about": "Heavy guitars and raw feelings, led by Seattle in the early 90s."
+  },
+  {
+    "id": "indie",
+    "genre": "Rock",
+    "name": "Indie and Britpop",
+    "about": "Guitar bands from outside the mainstream, and the 90s British boom they led to."
+  },
+  {
+    "id": "post-punk-new-wave",
+    "genre": "Rock",
+    "name": "Post-punk and new wave",
+    "about": "Moody basslines and synths that followed punk into the 80s."
+  },
+  {
+    "id": "latin-rock",
+    "genre": "Rock",
+    "name": "Rock en español",
+    "about": "Latin America and Spain's own rock, at its height in the 80s and 90s."
+  },
+  {
+    "id": "garage-glam",
+    "genre": "Rock",
+    "name": "Garage and glam",
+    "about": "Scruffy, swaggering rock that set the stage for punk."
+  },
+  {
+    "id": "east-coast",
+    "genre": "Hip hop",
+    "name": "Old school and East Coast",
+    "about": "Born at New York block parties, then grown into dense rhymes over dusty samples."
+  },
+  {
+    "id": "west-coast",
+    "genre": "Hip hop",
+    "name": "West Coast",
+    "about": "Laid-back G-funk grooves and street stories from California."
+  },
+  {
+    "id": "southern-hip-hop",
+    "genre": "Hip hop",
+    "name": "The South",
+    "about": "Slow drawls, heavy bass and bounce from Atlanta, Houston, Memphis, Miami and New Orleans."
+  },
+  {
+    "id": "midwest-hip-hop",
+    "genre": "Hip hop",
+    "name": "Midwest",
+    "about": "Fast tongues, soul samples and Chicago drill from the middle of America."
+  },
+  {
+    "id": "jazz-rap",
+    "genre": "Hip hop",
+    "name": "Jazz rap and conscious",
+    "about": "Thoughtful lyrics over warm jazz samples."
+  },
+  {
+    "id": "trap",
+    "genre": "Hip hop",
+    "name": "Trap and drill",
+    "about": "Booming bass, rattling hi-hats and dark melodies that took over the 2010s."
+  },
+  {
+    "id": "uk-hip-hop",
+    "genre": "Hip hop",
+    "name": "UK rap and grime",
+    "about": "London's own rap, including grime, with its fast, icy beats and quick-fire MCs."
+  },
+  {
+    "id": "european-rap",
+    "genre": "Hip hop",
+    "name": "French and European rap",
+    "about": "France has one of the biggest rap scenes outside the US, and Germany, Italy and Russia have their own stars."
+  },
+  {
+    "id": "latin-hip-hop",
+    "genre": "Hip hop",
+    "name": "Latin hip hop",
+    "about": "Rap from Latin America, Spain and Brazil, with plenty to say."
+  },
+  {
+    "id": "african-hip-hop",
+    "genre": "Hip hop",
+    "name": "African hip hop",
+    "about": "Rap from Accra, Lagos, Nairobi and South Africa, often in several languages at once."
+  },
+  {
+    "id": "asian-hip-hop",
+    "genre": "Hip hop",
+    "name": "Asian hip hop",
+    "about": "Homegrown rap from Seoul, Tokyo, Chengdu, Jakarta and Delhi."
+  },
+  {
+    "id": "motown",
+    "genre": "Soul and funk",
+    "name": "Motown",
+    "about": "Detroit's hit factory, with polished songs, sharp suits and tambourines."
+  },
+  {
+    "id": "southern-soul",
+    "genre": "Soul and funk",
+    "name": "Southern soul",
+    "about": "Raw, church-raised singing over tight horns, from Memphis, Muscle Shoals and beyond."
+  },
+  {
+    "id": "funk",
+    "genre": "Soul and funk",
+    "name": "Funk and disco",
+    "about": "Slap bass, tight horns and long grooves, made for the dance floor."
+  },
+  {
+    "id": "philly-soul",
+    "genre": "Soul and funk",
+    "name": "Philly and smooth soul",
+    "about": "Lush strings and silky voices from the 70s and early 80s, with Philadelphia out front."
+  },
+  {
+    "id": "rnb",
+    "genre": "Soul and funk",
+    "name": "90s and 2000s R&B",
+    "about": "Smooth vocals over hip hop beats, the sound of radio around the millennium."
+  },
+  {
+    "id": "neo-soul",
+    "genre": "Soul and funk",
+    "name": "Neo soul",
+    "about": "Warm, jazzy soul with a hip hop heartbeat, from the late 90s on."
+  },
+  {
+    "id": "alternative-rnb",
+    "genre": "Soul and funk",
+    "name": "Alternative R&B",
+    "about": "Hazy, moody modern R&B that bends the rules."
+  },
+  {
+    "id": "retro-soul",
+    "genre": "Soul and funk",
+    "name": "Soul revival",
+    "about": "Newer singers and bands bringing back the sound of the 60s."
+  },
+  {
+    "id": "brazilian-soul",
+    "genre": "Soul and funk",
+    "name": "Brazilian soul",
+    "about": "Samba rhythms meet American soul and funk in 70s Rio."
+  },
+  {
+    "id": "swing",
+    "genre": "Jazz and blues",
+    "name": "Swing and early jazz",
+    "about": "Hot trumpets and big bands that got the world dancing before the war."
+  },
+  {
+    "id": "bebop",
+    "genre": "Jazz and blues",
+    "name": "Bebop, hard bop and cool",
+    "about": "Fast, clever small-group jazz from New York, and its relaxed West Coast cousin."
+  },
+  {
+    "id": "spiritual-free",
+    "genre": "Jazz and blues",
+    "name": "Free and spiritual jazz",
+    "about": "Jazz that lets go of the rules and reaches for something higher."
+  },
+  {
+    "id": "fusion",
+    "genre": "Jazz and blues",
+    "name": "Jazz fusion",
+    "about": "Jazz plugged in, with rock and funk rhythms and electric keys."
+  },
+  {
+    "id": "vocal-jazz",
+    "genre": "Jazz and blues",
+    "name": "Vocal jazz",
+    "about": "Singers first, from supper-club standards to modern crossover."
+  },
+  {
+    "id": "new-jazz",
+    "genre": "Jazz and blues",
+    "name": "New London and modern jazz",
+    "about": "A young wave mixing jazz with hip hop, Afrobeat and dance music."
+  },
+  {
+    "id": "delta-blues",
+    "genre": "Jazz and blues",
+    "name": "Delta and country blues",
+    "about": "One voice, one guitar and the Mississippi, where the blues began."
+  },
+  {
+    "id": "electric-blues",
+    "genre": "Jazz and blues",
+    "name": "Chicago and electric blues",
+    "about": "The blues moved to the city, turned up the amp and shaped rock."
+  },
+  {
+    "id": "african-latin-jazz",
+    "genre": "Jazz and blues",
+    "name": "Latin and African jazz",
+    "about": "Jazz with clave, samba or Ethiopian scales running through it."
+  },
+  {
+    "id": "european-jazz",
+    "genre": "Jazz and blues",
+    "name": "European jazz",
+    "about": "Spacious, moody jazz shaped by folk and classical music."
+  },
+  {
+    "id": "new-orleans",
+    "genre": "Jazz and blues",
+    "name": "New Orleans",
+    "about": "Brass bands, rolling pianos and the city where jazz was born."
+  },
+  {
+    "id": "chicago-house",
+    "genre": "House",
+    "name": "Chicago house",
+    "about": "Where house began, in the clubs and bedrooms of 80s Chicago."
+  },
+  {
+    "id": "new-york-house",
+    "genre": "House",
+    "name": "New York and garage house",
+    "about": "Soulful, gospel-touched house from New York, New Jersey and nearby."
+  },
+  {
+    "id": "deep-house",
+    "genre": "House",
+    "name": "Deep and Detroit house",
+    "about": "Warm chords and slow-burning grooves, with Detroit adding techno's edge."
+  },
+  {
+    "id": "french-house",
+    "genre": "House",
+    "name": "French house",
+    "about": "Filtered disco loops from late-90s Paris and Versailles."
+  },
+  {
+    "id": "uk-house",
+    "genre": "House",
+    "name": "UK house",
+    "about": "From acid house warehouse raves to today's bass-heavy club hits."
+  },
+  {
+    "id": "progressive-edm",
+    "genre": "House",
+    "name": "Progressive and festival house",
+    "about": "Big builds and bigger drops, made for festival main stages."
+  },
+  {
+    "id": "afro-amapiano",
+    "genre": "House",
+    "name": "Amapiano and Afro house",
+    "about": "South African house, from hypnotic drums to amapiano's rolling log-drum bass."
+  },
+  {
+    "id": "eurodance",
+    "genre": "House",
+    "name": "Eurodance and 90s hits",
+    "about": "Pop hooks, piano riffs and big diva vocals."
+  },
+  {
+    "id": "tech-disco-house",
+    "genre": "House",
+    "name": "Tech and disco house",
+    "about": "Chunky club grooves and sunny disco loops for today's dance floors."
+  },
+  {
+    "id": "pioneers",
+    "genre": "Electronic",
+    "name": "Synth pioneers",
+    "about": "The people who first made whole records out of synthesizers."
+  },
+  {
+    "id": "synth-pop",
+    "genre": "Electronic",
+    "name": "Synth-pop",
+    "about": "Catchy pop songs played on keyboards and drum machines, huge in the 80s."
+  },
+  {
+    "id": "techno",
+    "genre": "Electronic",
+    "name": "Techno",
+    "about": "Machine rhythms from Detroit that found a second home in Berlin."
+  },
+  {
+    "id": "trip-hop",
+    "genre": "Electronic",
+    "name": "Trip hop",
+    "about": "Slow, smoky beats, born in Bristol."
+  },
+  {
+    "id": "ambient-idm",
+    "genre": "Electronic",
+    "name": "Ambient and IDM",
+    "about": "Electronic music for listening closely, from soft drones to scrambled beats."
+  },
+  {
+    "id": "big-beat-rave",
+    "genre": "Electronic",
+    "name": "Rave, big beat and jungle",
+    "about": "Loud breakbeats from Britain's 90s rave years."
+  },
+  {
+    "id": "trance",
+    "genre": "Electronic",
+    "name": "Trance",
+    "about": "Long melodies that climb and climb."
+  },
+  {
+    "id": "bass-edm",
+    "genre": "Electronic",
+    "name": "Bass music and EDM",
+    "about": "Heavy drops and festival crowds from the 2010s."
+  },
+  {
+    "id": "electro-indie",
+    "genre": "Electronic",
+    "name": "Electro and indie dance",
+    "about": "Rock attitude on the dance floor, from the 2000s on."
+  },
+  {
+    "id": "latin-electronic",
+    "genre": "Electronic",
+    "name": "Latin electronica",
+    "about": "Tango, cumbia and Andean sounds meet club beats."
+  },
+  {
+    "id": "dance-pop",
+    "genre": "Pop",
+    "name": "Dance-pop and teen pop",
+    "about": "Big hooks and sharp dance moves, from Madonna to boy bands to today's arena tours."
+  },
+  {
+    "id": "nordic-pop",
+    "genre": "Pop",
+    "name": "Scandinavian pop",
+    "about": "Perfectly built songs from Sweden, Norway and Denmark."
+  },
+  {
+    "id": "chanson-europop",
+    "genre": "Pop",
+    "name": "Chanson and European classics",
+    "about": "Great voices and grand songs from France, Italy, Portugal, Spain and Greece."
+  },
+  {
+    "id": "k-pop",
+    "genre": "Pop",
+    "name": "K-pop",
+    "about": "South Korea's pop machine, with sharp dancing, big hooks and devoted fans."
+  },
+  {
+    "id": "j-pop",
+    "genre": "Pop",
+    "name": "J-pop and city pop",
+    "about": "Japanese pop, from glossy 80s city pop to today's anime hits."
+  },
+  {
+    "id": "cantopop-mandopop",
+    "genre": "Pop",
+    "name": "Cantopop and Mandopop",
+    "about": "Ballads and superstars from Hong Kong, Taiwan and the Chinese-speaking world."
+  },
+  {
+    "id": "bollywood",
+    "genre": "Pop",
+    "name": "Bollywood and South Asian",
+    "about": "The playback voices of Indian cinema, and stars from Punjab and Pakistan."
+  },
+  {
+    "id": "middle-east-pop",
+    "genre": "Pop",
+    "name": "Middle Eastern pop",
+    "about": "Legendary singers and modern stars from Cairo and Beirut to Istanbul and Tehran."
+  },
+  {
+    "id": "songwriters-pop",
+    "genre": "Pop",
+    "name": "Singer-songwriters",
+    "about": "Personal songs carried by a voice and a piano or guitar."
+  },
+  {
+    "id": "synth-new-wave",
+    "genre": "Pop",
+    "name": "80s synth and new wave",
+    "about": "Drum machines, bright synths and big hair on early MTV."
+  },
+  {
+    "id": "crooners-beat",
+    "genre": "Pop",
+    "name": "Crooners and 60s pop",
+    "about": "Velvet voices, girl groups and beat bands from pop's first golden age."
+  },
+  {
+    "id": "southeast-asian-pop",
+    "genre": "Pop",
+    "name": "Southeast Asian pop",
+    "about": "Golden-age voices and big ballads from Manila, Jakarta, Kuala Lumpur and Phnom Penh."
+  },
+  {
+    "id": "latin-pop-hits",
+    "genre": "Pop",
+    "name": "Latin pop",
+    "about": "Romantic voices and radio hits across the Spanish- and Portuguese-speaking world."
+  },
+  {
+    "id": "honky-tonk",
+    "genre": "Country",
+    "name": "Honky-tonk and traditional",
+    "about": "Barroom songs of heartbreak, with steel guitar and a two-step beat."
+  },
+  {
+    "id": "outlaw",
+    "genre": "Country",
+    "name": "Outlaw and Bakersfield",
+    "about": "Rebels who left Nashville's polish behind, with Texas grit and twangy California guitars."
+  },
+  {
+    "id": "bluegrass-folk",
+    "genre": "Country",
+    "name": "Bluegrass and old-time",
+    "about": "Banjos, fiddles and close harmony from the Appalachian mountains."
+  },
+  {
+    "id": "country-rock",
+    "genre": "Country",
+    "name": "Country rock",
+    "about": "Where country met long hair and electric guitars."
+  },
+  {
+    "id": "country-pop",
+    "genre": "Country",
+    "name": "Country pop",
+    "about": "Country songs made for the pop charts."
+  },
+  {
+    "id": "new-country",
+    "genre": "Country",
+    "name": "Today's country and Americana",
+    "about": "A new crowd, from stadium stars to Appalachian songwriters."
+  },
+  {
+    "id": "ska-rocksteady",
+    "genre": "Reggae",
+    "name": "Ska and rocksteady",
+    "about": "The upbeat 60s sounds that came just before reggae."
+  },
+  {
+    "id": "roots-reggae",
+    "genre": "Reggae",
+    "name": "Roots reggae",
+    "about": "Slow, heavy rhythms with songs about faith, justice and Africa."
+  },
+  {
+    "id": "dub",
+    "genre": "Reggae",
+    "name": "Dub",
+    "about": "Reggae stripped to drum and bass, then drenched in echo."
+  },
+  {
+    "id": "dancehall",
+    "genre": "Reggae",
+    "name": "Dancehall",
+    "about": "Digital beats and quick-talking deejays, made for the sound system."
+  },
+  {
+    "id": "reggae-revival",
+    "genre": "Reggae",
+    "name": "Reggae revival",
+    "about": "Young Jamaican artists bringing roots back since the 2010s."
+  },
+  {
+    "id": "two-tone",
+    "genre": "Reggae",
+    "name": "2 Tone, UK reggae and ska punk",
+    "about": "Britain's take on ska and reggae, and the punk bands it inspired."
+  },
+  {
+    "id": "salsa",
+    "genre": "Latin",
+    "name": "Salsa and Cuban",
+    "about": "Son, mambo and hot horns, from Havana to 70s New York."
+  },
+  {
+    "id": "merengue-bachata",
+    "genre": "Latin",
+    "name": "Merengue, bachata and cumbia",
+    "about": "Dances from the Dominican Republic and Colombia's coast, from fast to romantic."
+  },
+  {
+    "id": "reggaeton",
+    "genre": "Latin",
+    "name": "Reggaeton and Latin trap",
+    "about": "Puerto Rico's dembow beat, now heard in every club in the world."
+  },
+  {
+    "id": "brazilian",
+    "genre": "Latin",
+    "name": "Bossa nova, samba and MPB",
+    "about": "Brazil's great songbook, from Rio's soft sway to the wild ideas of Tropicália."
+  },
+  {
+    "id": "regional-mexican",
+    "genre": "Latin",
+    "name": "Mexican ranchera and norteño",
+    "about": "Mariachi heartbreak, accordions and border ballads."
+  },
+  {
+    "id": "rock-en-espanol",
+    "genre": "Latin",
+    "name": "Rock en español",
+    "about": "Latin America's and Spain's own rock, at its height in the 80s and 90s."
+  },
+  {
+    "id": "nueva-cancion",
+    "genre": "Latin",
+    "name": "Nueva canción and folk",
+    "about": "Folk songs with a conscience, from the Andes to Havana."
+  },
+  {
+    "id": "tango",
+    "genre": "Latin",
+    "name": "Tango",
+    "about": "Buenos Aires after dark, with bandoneon and drama."
+  },
+  {
+    "id": "flamenco",
+    "genre": "Latin",
+    "name": "Flamenco and rumba",
+    "about": "Fiery guitars, handclaps and voices from southern Spain and its Roma families."
+  },
+  {
+    "id": "latin-pop",
+    "genre": "Latin",
+    "name": "Latin pop and ballads",
+    "about": "Romantic voices and radio hits across the Spanish-speaking world."
+  },
+  {
+    "id": "afrobeat",
+    "genre": "African pop",
+    "name": "Afrobeat, highlife and jùjú",
+    "about": "Dance bands from Ghana and Nigeria, and Fela Kuti's long, political grooves."
+  },
+  {
+    "id": "afrobeats",
+    "genre": "African pop",
+    "name": "Afrobeats",
+    "about": "Bright, bouncing pop from Lagos and Accra, now a worldwide sound."
+  },
+  {
+    "id": "desert-blues",
+    "genre": "African pop",
+    "name": "Desert blues",
+    "about": "Rolling guitars from the Sahara, close cousins of the blues."
+  },
+  {
+    "id": "west-african",
+    "genre": "African pop",
+    "name": "Mali, Senegal and Guinea",
+    "about": "Griot singers, koras and mbalax drums from West Africa's great music families."
+  },
+  {
+    "id": "rumba-soukous",
+    "genre": "African pop",
+    "name": "Congolese rumba and soukous",
+    "about": "Sparkling, weaving guitars from Kinshasa that all of Africa danced to."
+  },
+  {
+    "id": "southern-african",
+    "genre": "African pop",
+    "name": "Southern African",
+    "about": "Township jive, choirs and Zimbabwe's thumb-piano guitars, through to amapiano-pop."
+  },
+  {
+    "id": "ethiopian",
+    "genre": "African pop",
+    "name": "Ethiopian",
+    "about": "Haunting scales and brass from Addis Ababa's golden age, and the stars since."
+  },
+  {
+    "id": "rai",
+    "genre": "African pop",
+    "name": "Raï and North African",
+    "about": "Algeria's rebellious party music, and its neighbours."
+  },
+  {
+    "id": "east-african",
+    "genre": "African pop",
+    "name": "East African",
+    "about": "Bongo flava, Nairobi harmonies and Ugandan dance hits."
+  }
+]

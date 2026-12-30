@@ -1415,6 +1415,12 @@
     "in": ["europe"],
     "near": []
   },
+  "Asti": {
+    "name": "Asti",
+    "at": [8.21, 44.9],
+    "in": ["europe"],
+    "near": []
+  },
   "Aulnay-sous-Bois": {
     "name": "Aulnay-sous-Bois",
     "at": [2.49, 48.94],
@@ -1448,6 +1454,12 @@
   "Bryne": {
     "name": "Bryne",
     "at": [5.65, 58.73],
+    "in": ["europe"],
+    "near": []
+  },
+  "Brčko": {
+    "name": "Brčko",
+    "at": [18.81, 44.88],
     "in": ["europe"],
     "near": []
   },
@@ -1628,6 +1640,12 @@
   "Poggio Bustone": {
     "name": "Poggio Bustone",
     "at": [12.88, 42.5],
+    "in": ["europe"],
+    "near": []
+  },
+  "Poznań": {
+    "name": "Poznań",
+    "at": [16.93, 52.41],
     "in": ["europe"],
     "near": []
   },
@@ -1973,6 +1991,18 @@
     "in": ["us", "south"],
     "near": []
   },
+  "Cheraw": {
+    "name": "Cheraw",
+    "at": [-79.89, 34.7],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Clarksdale": {
+    "name": "Clarksdale",
+    "at": [-90.57, 34.2],
+    "in": ["us", "south"],
+    "near": []
+  },
   "Como": {
     "name": "Como",
     "at": [-89.94, 34.51],
@@ -2165,6 +2195,12 @@
     "in": ["us", "south"],
     "near": []
   },
+  "Rosine": {
+    "name": "Rosine",
+    "at": [-86.74, 37.45],
+    "in": ["us", "south"],
+    "near": []
+  },
   "Ruston": {
     "name": "Ruston",
     "at": [-92.64, 32.53],
@@ -2234,6 +2270,12 @@
   "Wink": {
     "name": "Wink",
     "at": [-103.16, 31.75],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Yale": {
+    "name": "Yale",
+    "at": [-96.7, 36.11],
     "in": ["us", "south"],
     "near": []
   },
@@ -2747,6 +2789,12 @@
     "in": ["africa"],
     "near": []
   },
+  "Eshowe": {
+    "name": "Eshowe",
+    "at": [31.45, -28.89],
+    "in": ["africa"],
+    "near": []
+  },
   "Kampala": {
     "name": "Kampala",
     "at": [32.58, 0.31],
@@ -2762,6 +2810,12 @@
   "Lusaka": {
     "name": "Lusaka",
     "at": [28.28, -15.42],
+    "in": ["africa"],
+    "near": []
+  },
+  "Maputo": {
+    "name": "Maputo",
+    "at": [32.57, -25.97],
     "in": ["africa"],
     "near": []
   },
@@ -2813,6 +2867,12 @@
     "in": ["africa"],
     "near": []
   },
+  "Warri": {
+    "name": "Warri",
+    "at": [5.75, 5.52],
+    "in": ["africa"],
+    "near": []
+  },
   "Apodaca": {
     "name": "Apodaca",
     "at": [-100.19, 25.78],
@@ -2822,6 +2882,12 @@
   "Cali": {
     "name": "Cali",
     "at": [-76.52, 3.44],
+    "in": ["latin"],
+    "near": []
+  },
+  "Cochabamba": {
+    "name": "Cochabamba",
+    "at": [-66.16, -17.39],
     "in": ["latin"],
     "near": []
   },
@@ -2837,9 +2903,21 @@
     "in": ["latin"],
     "near": []
   },
+  "Guayaquil": {
+    "name": "Guayaquil",
+    "at": [-79.89, -2.19],
+    "in": ["latin"],
+    "near": []
+  },
   "Jocotenango": {
     "name": "Jocotenango",
     "at": [-90.74, 14.59],
+    "in": ["latin"],
+    "near": []
+  },
+  "Lagoa da Canoa": {
+    "name": "Lagoa da Canoa",
+    "at": [-36.74, -9.83],
     "in": ["latin"],
     "near": []
   },
@@ -2888,6 +2966,12 @@
   "Santa Catarina": {
     "name": "Santa Catarina",
     "at": [-100.46, 25.67],
+    "in": ["latin"],
+    "near": []
+  },
+  "Talaigua Nuevo": {
+    "name": "Talaigua Nuevo",
+    "at": [-74.57, 9.3],
     "in": ["latin"],
     "near": []
   },
@@ -3017,10 +3101,22 @@
     "in": ["europe"],
     "near": []
   },
+  "San Fernando": {
+    "name": "San Fernando",
+    "at": [-6.2, 36.47],
+    "in": ["europe"],
+    "near": []
+  },
   "Zürich": {
     "name": "Zürich",
     "at": [8.54, 47.37],
     "in": ["europe"],
+    "near": []
+  },
+  "Mahikeng": {
+    "name": "Mahikeng",
+    "at": [25.64, -25.85],
+    "in": ["africa"],
     "near": []
   },
   "Portmore": {
