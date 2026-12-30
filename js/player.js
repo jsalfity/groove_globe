@@ -4,7 +4,7 @@
 import { $, esc } from './dom.js';
 import { CITIES } from './data.js';
 import { filters, nowPlaying } from './filters.js';
-import { SPOTIFY, songFacts, spotifyPath } from './spotify.js';
+import { SPOTIFY, clipsOnly, songFacts, spotifyPath } from './spotify.js';
 import { setPlaying, stopLiveSound } from './stars.js';
 
 const PLAYER_HEIGHT = 352;
@@ -74,6 +74,7 @@ const isFor = (player, artist, album) => player?.artist === artist && player.alb
 
 // Show the player for this artist or album in the panel, or none for null. A playing one moves to the bar.
 export function showPlayer(artist, album = null) {
+  aimTip(artist, album);
   if (spare && !isFor(spare, artist, album)) remove(spare);
   if (shown && !isFor(shown, artist, album)) {
     if (shown !== playing) remove(shown);
@@ -390,21 +391,34 @@ function seek(e) {
 // The page can't ask Spotify who is logged in. But the player reports each song's length: a clip of up to 30 seconds
 // when logged out, the full song when logged in. So the button changes on that evidence only, and changes back if clips
 // return. The last answer is remembered for the next visit, and the next song corrects it.
+// Where Spotify plays only clips whoever is logged in, see clipsOnly, the button opens Spotify instead.
 
 const LOGIN_KEY = 'globe-login';
+const TIP_KEY = 'globe-tip-hidden';
 const login = $('login');
+const tip = $('tip');
+if (clipsOnly) {
+  login.textContent = 'Open Spotify';
+  login.href = `${SPOTIFY}/`;
+}
 const loggedOut = { html: login.innerHTML, href: login.href };
 
 function initLogin() {
+  let loggedIn = false;
+  let tipHidden = false;
   try {
-    renderLogin(localStorage.getItem(LOGIN_KEY) === 'in');
+    loggedIn = localStorage.getItem(LOGIN_KEY) === 'in';
+    tipHidden = localStorage.getItem(TIP_KEY) === 'yes';
   } catch {} // storage can be turned off
+  initTip(tipHidden);
+  renderLogin(loggedIn);
 
   // An idle player is rebuilt when the visitor comes back, so it can notice the login.
   let leftToLogIn = false;
-  login.addEventListener('click', () => {
-    leftToLogIn = true;
-  });
+  for (const link of [login, tip])
+    link.addEventListener('click', (e) => {
+      if (e.target.closest('a')) leftToLogIn = !clipsOnly;
+    });
   addEventListener('focus', () => {
     if (!leftToLogIn) return;
     leftToLogIn = false;
@@ -415,10 +429,34 @@ function initLogin() {
   });
 }
 
+// ---- the tip about full songs, under the genres until it is closed or a full song plays
+
+function initTip(isHidden) {
+  const link = (text) => `<a href="${esc(loggedOut.href)}" target="_blank" rel="noopener">${text}</a>`;
+  let text = `Songs play in full once you ${link('log in to Spotify')}.`;
+  if (clipsOnly === 'phone') text = `Phones only get short clips. Hear it all in ${link('Spotify')}.`;
+  if (clipsOnly === 'safari') text = 'Safari only gets short clips here. For full songs, log in to Spotify in Chrome.';
+  tip.firstElementChild.innerHTML = text;
+  tip.hidden = isHidden;
+  $('untip').onclick = () => {
+    tip.hidden = true;
+    try {
+      localStorage.setItem(TIP_KEY, 'yes');
+    } catch {}
+  };
+}
+
+// On a phone the tip opens whatever is open here, or else Spotify itself.
+function aimTip(artist, album) {
+  const link = tip.querySelector('a');
+  if (clipsOnly && link) link.href = `${SPOTIFY}/${artist ? spotifyPath(artist, album) : ''}`;
+}
+
 function renderLogin(loggedIn) {
+  tip.classList.toggle('done', loggedIn);
   if (login.classList.contains('in') === loggedIn) return;
   login.classList.toggle('in', loggedIn);
-  login.innerHTML = loggedIn ? '✓ Logged in<span> to Spotify</span>' : loggedOut.html;
+  login.innerHTML = loggedIn ? '✓ Logged in to Spotify' : loggedOut.html;
   login.href = loggedIn ? `${SPOTIFY}/` : loggedOut.href;
   login.title = loggedIn ? 'Full songs are playing, so your Spotify login works. Click to open Spotify.' : '';
 }

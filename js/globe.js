@@ -56,7 +56,7 @@ export function initGlobe({ onSettled, onArtist }) {
   onOpen = onArtist;
   const { land, countries, states } = MAPS;
   const inner = (a, b) => a !== b;
-  initDetail({ isBusy: () => moving || pointers.size > 0, onReady: refreshPins });
+  initDetail({ isBusy: () => moving || gesture !== null, onReady: refreshPins });
   shapes = {
     roughLand: topojson.feature(land, land.objects.land),
     land: topojson.feature(countries, countries.objects.countries),
@@ -66,10 +66,7 @@ export function initGlobe({ onSettled, onArtist }) {
   };
 
   tags.addEventListener('click', clickTag);
-  stage.addEventListener('pointerdown', pointerDown);
-  stage.addEventListener('pointermove', pointerMove);
-  stage.addEventListener('pointerup', pointerUp);
-  stage.addEventListener('pointercancel', pointerUp);
+  initGestures();
   stage.addEventListener('wheel', wheel, { passive: false });
   $('zin').onclick = () => flyByHand(view.center, Math.min(MAX_ZOOM, view.zoom * 1.8));
   $('zout').onclick = () => flyByHand(view.center, Math.max(MIN_ZOOM, view.zoom / 1.8));
@@ -422,8 +419,13 @@ function nudge() {
   setMoving(true);
   cancelAnimationFrame(nudgeFrame);
   nudgeFrame = requestAnimationFrame(drawGlobe);
+  settleLater();
+}
+
+// Fingers often pause in a pinch, and settling then would make it stutter, so wait for them to lift.
+function settleLater() {
   clearTimeout(settleTimer);
-  settleTimer = setTimeout(settle, 160);
+  settleTimer = setTimeout(() => (gesture === 'pinch' ? settleLater() : settle()), 160);
 }
 
 function flyByHand(center, zoom) {
@@ -474,58 +476,134 @@ function turnBy(longitude, latitude) {
 
 // ---- drag, pinch and wheel
 
-const pointers = new Map(); // where each finger or the mouse was last seen
+const FIRM = 8; // pixels a finger moves before it turns the globe, so that a pinch can begin without turning it
+const PINCH_POWER = 1.6; // zoom faster than the fingers spread, since a phone's globe is small and there is far to go
+const DOUBLE_TAP = 2.5; // how many times closer a double tap goes
+
+// Every finger on the page, or the mouse: { at, from, onStage }. Fingers beside the globe count towards a pinch as long as
+// one is on it, because on a phone the globe is too small to expect both there.
+const pointers = new Map();
+// 'press' is a finger that has not moved yet, then 'turn' or 'pinch'. After a pinch, a finger that stays down doesn't turn
+// the globe, but a new one beside it pinches again.
+let gesture = null;
+let lastTap = { time: -1000, at: [0, 0] };
 const distanceBetween = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+const middle = ([a, b]) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+
+function initGestures() {
+  addEventListener('pointerdown', pointerDown);
+  addEventListener('pointermove', pointerMove);
+  addEventListener('pointerup', pointerUp);
+  addEventListener('pointercancel', pointerUp);
+  // Keep the browser from scrolling or zooming the page with a pinch that has a finger beside the globe.
+  const keepPinch = (e) => {
+    if (gesture === 'pinch' && e.cancelable) e.preventDefault();
+  };
+  for (const type of ['touchstart', 'touchmove', 'gesturestart'])
+    document.addEventListener(type, keepPinch, { passive: false });
+}
 
 function pointerDown(e) {
-  if (e.target.closest('button')) return;
-  stage.setPointerCapture(e.pointerId);
-  pointers.set(e.pointerId, [e.clientX, e.clientY]);
-  stage.classList.add('drag');
+  const isMouse = e.pointerType === 'mouse';
+  if (e.isPrimary) {
+    // The first finger down. Any others are left over from a gesture whose end was never reported.
+    pointers.clear();
+    gesture = null;
+  }
+  const onStage = stage.contains(e.target) && !e.target.closest(isMouse ? 'button' : '.zoom');
+  if (isMouse && !onStage) return;
+  const at = [e.clientX, e.clientY];
+  pointers.set(e.pointerId, { at, from: at, onStage, time: performance.now() });
+  if (![...pointers.values()].some((p) => p.onStage)) return;
   cancelAnimationFrame(flight);
+  if (pointers.size > 1) begin('pinch');
+  else if (isMouse) begin('turn');
+  else gesture = 'press';
   if (moving) nudge();
 }
 
+// The stage takes over its fingers, because the name tags they may have landed on are replaced as the globe moves.
+function begin(name) {
+  gesture = name;
+  stage.classList.add('drag');
+  for (const [id, { onStage }] of pointers) if (onStage) stage.setPointerCapture(id);
+}
+
 function pointerMove(e) {
-  const before = pointers.get(e.pointerId);
-  if (!before) return;
+  const pointer = pointers.get(e.pointerId);
+  if (!pointer) return;
+  const before = pointer.at;
   const now = [e.clientX, e.clientY];
-  if (pointers.size === 2) {
-    const [, other] = [...pointers].find(([id]) => id !== e.pointerId);
-    const factor = distanceBetween(now, other) / Math.max(1, distanceBetween(before, other));
-    zoomBy(factor, (now[0] + other[0]) / 2, (now[1] + other[1]) / 2);
-  } else {
+  if (gesture === 'pinch') {
+    const pair = [...pointers.values()].slice(0, 2);
+    const from = pair.map((p) => p.at);
+    pointer.at = now;
+    if (pair.length < 2 || !pair.includes(pointer)) return;
+    const to = pair.map((p) => p.at);
+    const spread = Math.max(1, distanceBetween(...to)) / Math.max(1, distanceBetween(...from));
+    zoomBy(spread ** PINCH_POWER, middle(to), middle(from));
+    return;
+  }
+  if (gesture === 'press') {
+    if (distanceBetween(now, pointer.from) < FIRM) return;
+    begin('turn');
+  } else if (gesture === 'turn') {
     const degreesPerPixel = DEGREES / (radius * view.zoom);
     const shrink = Math.max(0.3, Math.cos(view.center[1] / DEGREES)); // longitudes are closer together near the poles
     turnBy((-(now[0] - before[0]) * degreesPerPixel) / shrink, (now[1] - before[1]) * degreesPerPixel);
     nudge();
   }
-  pointers.set(e.pointerId, now);
+  pointer.at = now;
 }
 
 function pointerUp(e) {
+  const pointer = pointers.get(e.pointerId);
+  if (!pointer) return;
   pointers.delete(e.pointerId);
-  if (!pointers.size) stage.classList.remove('drag');
+  if (gesture === 'press' && e.type === 'pointerup' && !e.target.closest('button')) tap(pointer);
+  if ([...pointers.values()].some((p) => p.onStage)) return;
+  gesture = null;
+  stage.classList.remove('drag');
+}
+
+function tap({ at, time }) {
+  const now = performance.now();
+  if (now - time > 300) return;
+  const isSecond = now - lastTap.time < 350 && distanceBetween(at, lastTap.at) < 30;
+  lastTap = { time: isSecond ? -1000 : now, at };
+  if (!isSecond) return;
+  // Find the view that the zoom would end in, then fly there.
+  const { center, zoom } = view;
+  zoomView(DOUBLE_TAP, at, at);
+  const target = { ...view };
+  Object.assign(view, { center, zoom });
+  flyByHand(target.center, target.zoom);
 }
 
 function wheel(e) {
   e.preventDefault();
-  zoomBy(Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0018)), e.clientX, e.clientY);
+  const at = [e.clientX, e.clientY];
+  zoomBy(Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0018)), at, at);
 }
 
-// Zoom toward the pointer, so the place under it stays put.
-function zoomBy(factor, clientX, clientY) {
+function zoomBy(factor, to, from) {
+  zoomView(factor, to, from);
+  nudge();
+}
+
+// Zoom so that the place under the point from ends up under the point to. For the mouse wheel they are the same.
+function zoomView(factor, to, from) {
   const box = stage.getBoundingClientRect();
-  const point = [clientX - box.left, clientY - box.top];
-  const onGlobe = distanceBetween(point, [width / 2, height / 2]) < radius * view.zoom * 0.95;
+  const [target, start] = [to, from].map(([x, y]) => [x - box.left, y - box.top]);
+  const isOnGlobe = (point) => distanceBetween(point, [width / 2, height / 2]) < radius * view.zoom * 0.95;
   aimProjection();
-  const place = onGlobe ? projection.invert(point) : null;
+  const place = isOnGlobe(start) ? projection.invert(start) : null;
   view.zoom = clamp(view.zoom * factor, MIN_ZOOM, MAX_ZOOM);
-  // Each pass turns the place closer to the pointer.
-  for (let pass = 0; place && pass < 4; pass++) {
+  if (!place || !isOnGlobe(target)) return;
+  // Each pass turns the place closer to the target.
+  for (let pass = 0; pass < 4; pass++) {
     aimProjection();
-    const now = projection.invert(point);
+    const now = projection.invert(target);
     turnBy(wrapLongitude(place[0] - now[0]), place[1] - now[1]);
   }
-  nudge();
 }

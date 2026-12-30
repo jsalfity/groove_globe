@@ -12,7 +12,7 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000. There is nothing to install or build: what is in this folder is what the site serves.
 
-To hear full songs instead of short clips, log in to Spotify in the same browser. Live sound, which moves the stars to the music, works only in Chrome and similar browsers on a computer.
+To hear full songs instead of short clips, log in to Spotify in the same browser. That works on a computer in browsers such as Chrome: on phones and in Safari, Spotify plays only clips here. Live sound, which moves the stars to the music, works only in Chrome and similar browsers on a computer.
 
 ## Where things are
 
