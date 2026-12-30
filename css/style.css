@@ -734,14 +734,23 @@ small {
 }
 #live {
   display: flex;
-  gap: 9px;
+  gap: 12px;
   align-items: center;
+  min-height: 56px;
+  padding: 6px 14px;
+  border: 2px solid var(--acc);
+  font-size: 16px;
 }
 #live i {
   display: flex;
-  gap: 2px;
+  gap: 3px;
   align-items: end;
-  height: 18px;
+  height: 30px;
+  color: var(--acc);
+}
+#live[aria-pressed='true'] i,
+#live.deaf i {
+  color: var(--ink);
 }
 #live span {
   text-align: left;
@@ -757,11 +766,20 @@ small {
   font-weight: 500;
 }
 #live s {
-  width: 4px;
+  width: 6px;
   height: 100%;
   background: currentColor;
   transform-origin: bottom;
-  transform: scaleY(0.2);
+  transform: scaleY(0.45);
+}
+#live s:nth-child(2) {
+  transform: scaleY(1);
+}
+#live s:nth-child(3) {
+  transform: scaleY(0.65);
+}
+#live s:nth-child(4) {
+  transform: scaleY(0.85);
 }
 #live.deaf {
   background: #ffcf4a;
@@ -867,6 +885,10 @@ small {
   /* the icon alone, so the artist's name keeps its room */
   #live span {
     display: none;
+  }
+  #live {
+    min-height: 44px;
+    padding: 4px 8px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

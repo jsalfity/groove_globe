@@ -13,6 +13,7 @@ const PAUSE = 'M4 2h4v16H4zM12 2h4v16h-4z';
 
 // A player is { artist, album, element, controller, uri, song, cover, position, duration, paused, seekTo, seekUntil }.
 // album is an album's id, or null for the artist's top songs.
+// untitled is true when Spotify doesn't tell the page which song is on, see setSong().
 // controller stays null when Spotify's script can't load and a plain player is used.
 let shown = null; // the player open in the panel
 let playing = null; // the player that has the sound, often the same one
@@ -76,10 +77,16 @@ export function showPlayer(artist, album = null) {
     shown = null;
   }
   if (artist && !blocked && !shown) {
-    if (isFor(playing, artist, album)) shown = playing;
+    if (isFor(playing, artist, album) && !playing.untitled) shown = playing;
     else createPlayer(artist, album);
   }
   renderBar();
+}
+
+// Leave a playing player to the bar and put a fresh one for the same artist or album in the panel.
+function showPlayerAgain({ artist, album }) {
+  shown = null;
+  showPlayer(artist, album);
 }
 
 // Start the player in the panel, now or as soon as it is ready.
@@ -174,10 +181,11 @@ function renderBar() {
     onChange();
   }
   if (!playing) return;
-  const { element, controller, song, cover } = playing;
+  const { element, controller, song, cover, untitled } = playing;
   const inBar = playing !== shown;
   $('mini').style.visibility = inBar ? 'hidden' : '';
-  $('keys').hidden = $('seek').hidden = !controller;
+  $('keys').hidden = !controller;
+  $('seek').hidden = !controller || (inBar && untitled); // with full songs, Spotify's player in the bar has its own
   $('song').textContent = song || artist.name;
   $('who').textContent = song ? artist.composer || artist.name : '';
   $('cover').style.backgroundImage = cover ? `url("${cover.replace(/["\\\n]/g, '')}")` : '';
@@ -192,9 +200,18 @@ function renderBar() {
   }
 }
 
+// With clips, Spotify reports the address of each song. With full songs it reports only the artist or album they play
+// from, so the title can't be looked up. Spotify's own player does show it, so that player moves to the bar at once, and
+// the panel gets a fresh one to pick other songs from.
 async function setSong(player, uri) {
   if (player.uri === uri) return;
   player.uri = uri;
+  player.untitled = !uri.includes(':track:');
+  if (player.untitled) {
+    if (player === shown) showPlayerAgain(player);
+    else renderBar();
+    return;
+  }
   player.song = '';
   player.cover = '';
   renderBar();
@@ -280,7 +297,7 @@ function initSpaceBar() {
   });
 }
 
-// ---- the song slider, which works the same whether the player is in the panel or the bar
+// ---- the song slider
 
 let sliding = false;
 
