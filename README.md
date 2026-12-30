@@ -26,9 +26,11 @@ To hear full songs instead of short clips, log in to Spotify in the same browser
 | `js/sleeves.js`, `js/genres.js` | The row of record sleeves, with each genre's colours and cover art |
 | `js/decades.js` | The decade bar |
 | `js/panel.js` | The list and artist details beside the globe |
+| `js/albums.js` | The covers on an artist's Albums tab |
 | `js/player.js` | Spotify's player, the now playing bar and the login button |
+| `js/spotify.js` | Links to Spotify, and song titles and covers from its oEmbed service |
 | `js/stars.js` | The stars and Live sound |
-| `data/` | Artists, films, cities and places, and the map shapes in `data/map/` |
+| `data/` | Artists, their albums, films, cities and places, and the map shapes in `data/map/` |
 | `vendor/` | Copies of the D3 and TopoJSON libraries |
 
 ## Add an artist
@@ -52,6 +54,8 @@ Add an entry to `data/artists.json`:
 
 A film score goes in `data/films.json` instead, with its composer, year, where it is set, and the id of its Spotify album.
 
+To fill in a new artist's albums, run `node scripts/find-albums.mjs`. It looks them up on MusicBrainz, so an album that nobody has linked to Spotify there will be missing. You can add one by hand in `data/albums.json`.
+
 Then check your changes with [Node.js](https://nodejs.org), and look at the page:
 
 ```
@@ -62,8 +66,8 @@ The code is formatted with `npx prettier@3 --write .`
 
 ## Spotify's content
 
-Keep only artist and album ids in `data/`. Song titles, covers and track lists come from Spotify while the page runs, because its [developer terms](https://developer.spotify.com/terms) don't allow scraping its pages or storing its content.
+From Spotify itself, keep only artist and album ids in `data/`. Album titles and years there come from MusicBrainz and Wikidata, which are open data. Song titles, covers and track lists come from Spotify while the page runs, because its [developer terms](https://developer.spotify.com/terms) don't allow scraping its pages or storing its content.
 
 ## Credits
 
-Map shapes come from [Natural Earth](https://www.naturalearthdata.com) and the US Census Bureau, through [world-atlas](https://github.com/topojson/world-atlas) and [us-atlas](https://github.com/topojson/us-atlas). The globe is drawn with [D3](https://d3js.org) and [TopoJSON](https://github.com/topojson/topojson-client). Songs play through Spotify's own embedded player.
+Album titles, years and links come from [MusicBrainz](https://musicbrainz.org) and [Wikidata](https://www.wikidata.org). Map shapes come from [Natural Earth](https://www.naturalearthdata.com) and the US Census Bureau, through [world-atlas](https://github.com/topojson/world-atlas) and [us-atlas](https://github.com/topojson/us-atlas). The globe is drawn with [D3](https://d3js.org) and [TopoJSON](https://github.com/topojson/topojson-client). Songs play through Spotify's own embedded player.

@@ -10,6 +10,9 @@ export const decadeName = (d) => `${d >= '50' ? '19' : '20'}${d}s`;
 // and the list then follows whatever part of the globe is on screen.
 export const filters = { genre: '', place: 'world', from: 1, to: LAST_DECADE, selected: null };
 
+// The artist or film with the sound, or null. No filter hides it.
+export const nowPlaying = { artist: null };
+
 // hits are artists; near holds near misses as { artist, why }.
 export const results = { hits: [], near: [] };
 

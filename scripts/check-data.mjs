@@ -12,6 +12,7 @@ const read = (name) => {
   }
 };
 const artists = read('artists.json');
+const albums = read('albums.json');
 const films = read('films.json');
 const cities = read('cities.json');
 const places = read('places.json');
@@ -36,6 +37,19 @@ for (const artist of artists) {
     Array.isArray(values) && values.length > 0 && values.every((v) => allowed.includes(v));
   need(listed(artist.genres, GENRES), `genres should be one or more of: ${GENRES.join(', ')}`);
   need(listed(artist.decades, DECADES), `decades should be one or more of: ${DECADES.join(', ')}, in quotes`);
+}
+for (const [name, list] of Object.entries(albums)) {
+  const need = (ok, message) => ok || problems.push(`albums.json, ${name}: ${message}`);
+  need(
+    artists.some((artist) => artist.name === name),
+    'is not in artists.json',
+  );
+  for (const { title, year, spotify } of list) {
+    need(isText(title), 'every album needs a title');
+    need(year === undefined || Number.isInteger(year), `year of "${title}" should be a number`);
+    need(isSpotifyId(spotify), `spotify of "${title}" should be the 22 characters after /album/ in the Spotify link`);
+  }
+  need(new Set(list.map((a) => a.spotify)).size === list.length, 'the same album is listed twice');
 }
 for (const film of films) {
   const need = checkPin(film, 'films.json');
