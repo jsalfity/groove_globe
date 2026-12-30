@@ -1,4 +1,4 @@
-// The detail that comes in as the globe is zoomed: finer coasts and borders, rivers, lakes, towns and names.
+// The detail that comes in as the globe is zoomed: finer coasts and borders, rivers, lakes, major cities and names.
 // It is fetched only once someone zooms in, and only what is on screen is drawn.
 import { CITIES, MAPS, getJson } from './data.js';
 import { ICONS } from './icons.js';
@@ -14,10 +14,8 @@ const FILES = {
   lakes: { level: 3.2, file: 'map/detail/lakes.json' },
   countries: { level: 4.8, file: 'map/detail/countries-10m.json' },
   provinces: { level: 3.8, file: 'map/detail/provinces.json' },
-  urban: { level: 5, file: 'map/detail/urban.json' },
-  counties: { level: 5.8, file: 'map/detail/counties.json', near: ([x, y]) => x < -60 && y > 12 },
+  urban: { level: 7, file: 'map/detail/urban.json' },
 };
-const COUNTY_LINES = 6.4;
 const NO_COUNTRY_NAMES = 7;
 const LANDMARKS = 8.2;
 const WATER = '#0f1c37';
@@ -36,9 +34,9 @@ export function initDetail(options) {
 }
 
 // Fetch whatever this view needs that has not been asked for yet.
-export function fetchDetail(level, center) {
-  for (const [name, { level: from, file, near }] of Object.entries(FILES)) {
-    if (level < from || asked.has(name) || (near && !near(center))) continue;
+export function fetchDetail(level) {
+  for (const [name, { level: from, file }] of Object.entries(FILES)) {
+    if (level < from || asked.has(name)) continue;
     asked.add(name);
     getJson(file).then(
       (json) => {
@@ -71,16 +69,6 @@ function unpack(name, topology) {
     return {
       land: piecesOf(topojson.feature(topology, object)),
       borders: piecesOf(topojson.mesh(topology, object, (a, b) => a !== b)),
-    };
-  }
-  if (name === 'counties') {
-    const { features } = topojson.feature(topology, object);
-    return {
-      lines: piecesOf(topojson.mesh(topology, object, (a, b) => a !== b)),
-      names: features.map((county) => {
-        const { middle, reach } = d3.greatest(piecesOf(county), (piece) => piece.reach);
-        return [county.properties.name, ...middle, reach * 1.6];
-      }),
     };
   }
   return piecesOf(topojson.feature(topology, object));
@@ -149,11 +137,10 @@ export function drawFineBorders(look) {
 // Everything that lies on the land, under the borders between countries.
 export function drawLandDetail(look) {
   const { level } = look;
-  if (layers.urban && level >= 5.5) fill(look, inSight(layers.urban, look), '#ffffff14');
-  if (layers.counties && level >= COUNTY_LINES) line(look, inSight(layers.counties.lines, look), `${LINE}59`);
+  if (layers.urban && level >= 7.5) fill(look, inSight(layers.urban, look), '#ffffff14');
   if (layers.provinces) line(look, inSight(layers.provinces, look), `${LINE}80`);
   // Rivers and lakes are ranked from 0, the greatest, to 12.
-  const rank = { ...look, level: (level - 3.2) * 2.2 };
+  const rank = { ...look, level: (level - 3.2) * 1.6 };
   if (layers.rivers && level >= FILES.rivers.level)
     line(look, inSight(layers.rivers, rank), WATER, Math.min(2.5, 0.8 + (level - 3) * 0.25));
   if (layers.lakes && level >= FILES.lakes.level) fill(look, inSight(layers.lakes, rank), WATER);
@@ -166,7 +153,6 @@ const STYLES = {
   country: { font: '700 12px', colour: '#ffffffb8', height: 14, spacing: 2, capitals: true },
   state: { font: '600 11px', colour: '#ffffff8c', height: 13, spacing: 1, capitals: true },
   city: { font: '550 12px', colour: '#ffffffc7', height: 14 },
-  county: { font: '500 11px', colour: '#ffffff73', height: 13 },
 };
 const NUDGES = [
   [0, -1],
@@ -187,7 +173,7 @@ function setFont(ctx, style) {
 
 // The names this view could show, the most important first.
 function candidates({ level, scale, stageWidth, center }) {
-  const { countryNames, names, landmarks, counties } = layers;
+  const { countryNames, names, landmarks } = layers;
   const list = [];
   const add = (kind, entries, isShown) => {
     for (const [text, x, y, size, mapName] of entries)
@@ -208,7 +194,6 @@ function candidates({ level, scale, stageWidth, center }) {
     if (level >= 4) add('state', names.states, fits);
     if (level >= 4.3) add('city', names.cities, (from) => from <= level - 0.5);
   }
-  if (counties && level >= COUNTY_LINES + 0.4) add('county', counties.names, fits);
   return list;
 }
 

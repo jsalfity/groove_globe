@@ -151,7 +151,7 @@ export function drawGlobe() {
   if (!width) return;
   aimProjection();
   const look = lookNow();
-  fetchDetail(look.level, look.center);
+  fetchDetail(look.level);
   const r = radius * view.zoom;
   const x = width / 2;
   const y = height / 2;
