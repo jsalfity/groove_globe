@@ -234,7 +234,6 @@ function placeTags() {
   const pins = visiblePins();
   const boxes = pins.map((pin) => [pin.x - pin.r, pin.y - pin.r, pin.x + pin.r, pin.y + pin.r]);
   boxes.push([0, height - 170, 70, height]); // the zoom buttons
-  boxes.push(innerWidth > 820 ? [0, 0, 215, 144] : [0, 0, width, 50]); // the example buttons
   const placed = [];
   measure.font = TAG_FONT;
   const tagWidth = (tag) => Math.ceil(measure.measureText(tag.text).width) + 18;

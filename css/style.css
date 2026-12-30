@@ -371,15 +371,6 @@ main {
 #tags {
   transition: opacity 0.15s;
 }
-.try {
-  position: absolute;
-  left: 16px;
-  top: 14px;
-  display: grid;
-  gap: 6px;
-  justify-items: start;
-}
-.try button,
 .zoom button,
 .bg button,
 #stop {
@@ -388,18 +379,12 @@ main {
   cursor: pointer;
   font-weight: 600;
 }
-.try button:hover,
 .zoom button:hover,
 #stop:hover,
 .bg button[aria-pressed='true'] {
   background: var(--acc);
   border-color: var(--acc);
   color: var(--ink);
-}
-.try button {
-  min-height: 36px;
-  padding: 3px 10px;
-  font-size: 14px;
 }
 .zoom {
   position: absolute;
@@ -519,7 +504,7 @@ small {
 #dock {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 190px) minmax(0, 1fr) auto 44px;
+  grid-template-columns: minmax(0, 190px) auto minmax(0, 1fr) auto 44px;
   gap: 16px;
   align-items: center;
   padding: 8px 20px;
@@ -531,7 +516,7 @@ small {
 #mini {
   height: 100%;
   display: grid;
-  grid-template-columns: 80px minmax(0, 1fr) 48px;
+  grid-template-columns: 80px minmax(0, 1fr);
   gap: 14px;
   align-items: center;
   padding-right: 14px;
@@ -592,18 +577,29 @@ small {
   border-radius: 50%;
   background: var(--acc);
 }
-
-#pp {
+#keys {
+  display: flex;
+  align-items: center;
+}
+#keys button {
   display: grid;
   place-items: center;
-  width: 48px;
-  height: 48px;
+  width: 44px;
+  height: 44px;
   padding: 0;
   border: 0;
   border-radius: 50%;
+  background: none;
+  cursor: pointer;
+}
+#keys button:hover {
+  color: var(--acc);
+}
+#keys #pp {
+  width: 48px;
+  height: 48px;
   background: var(--acc);
   color: var(--ink);
-  cursor: pointer;
 }
 #now {
   min-height: 44px;
@@ -732,18 +728,6 @@ small {
     margin-inline: -16px;
     padding-inline: 16px;
   }
-  .try {
-    left: 0;
-    right: 0;
-    top: 0;
-    display: flex;
-    overflow-x: auto;
-    padding: 8px 16px;
-    scrollbar-width: none;
-  }
-  .try button {
-    flex: none;
-  }
   main {
     display: flex;
     flex-direction: column;
@@ -761,9 +745,6 @@ small {
   aside.open {
     height: 62%;
   }
-  main:has(aside.open) .try {
-    display: none;
-  }
   main:has(aside.open) .zoom {
     bottom: 6px;
     gap: 3px;
@@ -772,7 +753,7 @@ small {
     height: 40px;
   }
   #dock {
-    grid-template-columns: minmax(0, 1fr) auto 44px;
+    grid-template-columns: minmax(0, 1fr) auto auto 44px;
     gap: 4px 10px;
     padding: 4px 16px 8px;
   }

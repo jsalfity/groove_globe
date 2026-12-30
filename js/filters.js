@@ -6,9 +6,10 @@ export const DECADES = [null, '50', '60', '70', '80', '90', '00', '10', '20'];
 export const LAST_DECADE = DECADES.length - 1;
 export const decadeName = (d) => `${d >= '50' ? '19' : '20'}${d}s`;
 
-// place is set only by the example buttons. As soon as the globe is moved by hand it goes back to 'world',
+// genre is null until one is picked, and nothing is shown then. '' is the "Everything" sleeve.
+// Nothing on the page sets place at the moment. When set, it goes back to 'world' as soon as the globe is moved by hand,
 // and the list then follows whatever part of the globe is on screen.
-export const filters = { genre: '', place: 'world', from: 1, to: LAST_DECADE, selected: null };
+export const filters = { genre: null, place: 'world', from: 1, to: LAST_DECADE, selected: null };
 
 // hits are artists; near holds near misses as { artist, why }.
 export const results = { hits: [], near: [] };
@@ -26,6 +27,7 @@ export function runFilters() {
   const anyDecade = allDecades();
   results.hits = [];
   results.near = [];
+  if (genre === null) return;
   for (const artist of ARTISTS) {
     if (genre && !artist.genres.includes(genre)) continue;
     const city = CITIES[artist.city];

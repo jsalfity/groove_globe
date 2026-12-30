@@ -11,7 +11,7 @@ export const theme = { accent: COLOURS[''][0], land: COLOURS[''][1], pin: COLOUR
 let worn = '';
 let fade = 0;
 
-// onPick(genre) is called with '' for every genre.
+// onPick(genre) is called with '' for every genre, or null when the chosen sleeve is put back.
 export function initSleeves(onPick) {
   crate.innerHTML = NAMES.map(
     (
@@ -23,7 +23,7 @@ export function initSleeves(onPick) {
 
   crate.onclick = (e) => {
     const sleeve = e.target.closest('.sl');
-    if (sleeve) onPick(sleeve.getAttribute('aria-pressed') === 'true' ? '' : sleeve.dataset.g);
+    if (sleeve) onPick(sleeve.getAttribute('aria-pressed') === 'true' ? null : sleeve.dataset.g);
   };
   crate.onkeydown = (e) => {
     const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
@@ -36,7 +36,7 @@ export function initSleeves(onPick) {
   };
 }
 
-// Pull out the genre's sleeve and fade the page to its colours. onFade is called on every step.
+// Pull out the genre's sleeve, or none for null, and fade the page to its colours. onFade is called on every step.
 export function wearGenre(genre, onFade) {
   for (const sleeve of crate.children) {
     const on = sleeve.dataset.g === genre;
@@ -46,10 +46,11 @@ export function wearGenre(genre, onFade) {
     }
     sleeve.setAttribute('aria-pressed', on);
   }
-  if (genre === worn) return;
-  worn = genre;
+  const colours = genre ?? '';
+  if (colours === worn) return;
+  worn = colours;
 
-  const [accent, land, pin] = COLOURS[genre];
+  const [accent, land, pin] = COLOURS[colours];
   document.documentElement.style.setProperty('--acc', accent);
   document.documentElement.style.setProperty('--pin', pin);
   const mix = {

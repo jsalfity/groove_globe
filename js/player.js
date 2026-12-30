@@ -38,10 +38,13 @@ export function initPlayer({ onOpen }) {
   );
 
   $('now').onclick = () => playing && onOpen(playing.artist);
-  $('pp').onclick = () => playing?.controller?.togglePlay();
+  $('pp').onclick = togglePlay;
+  $('again').onclick = startOver;
+  $('next').onclick = nextSong;
   $('stop').onclick = stop;
   $('pos').oninput = previewSeek;
   $('pos').onchange = seek;
+  initSpaceBar();
   initLogin();
 }
 
@@ -149,7 +152,7 @@ function renderBar() {
   const { artist, element, controller, song, cover } = playing;
   const inBar = playing !== shown;
   $('mini').style.visibility = inBar ? 'hidden' : '';
-  $('pp').hidden = $('seek').hidden = !controller;
+  $('keys').hidden = $('seek').hidden = !controller;
   $('song').textContent = song || artist.name;
   $('who').textContent = song ? artist.composer || artist.name : '';
   $('cover').style.backgroundImage = cover ? `url("${cover.replace(/["\\\n]/g, '')}")` : '';
@@ -179,6 +182,78 @@ async function setSong(player, uri) {
   player.song = facts.title || '';
   player.cover = /^https:/.test(facts.thumbnail_url || '') ? facts.thumbnail_url : '';
   renderBar();
+}
+
+// ---- start over, next song and the space bar
+
+// With nothing playing yet, this starts the player that is open in the panel.
+const togglePlay = () => (playing ?? shown)?.controller?.togglePlay();
+
+// Spotify's own restart() goes back to the first song of the list, so this goes back to the start of the song instead.
+const startOver = () => jumpTo(0);
+
+// Spotify gives pages no command for the next song, but its player moves on by itself when a song ends.
+// So this jumps past the end of the song. The last song has nothing after it, and there restart() goes to the first.
+function nextSong() {
+  const player = playing;
+  if (!player?.duration) return;
+  const { uri } = player;
+  jumpTo(Math.ceil(player.duration / 1000) + 1);
+  setTimeout(() => {
+    const stuck = player === playing && player.uri === uri && player.position > player.duration - 500;
+    if (stuck) player.controller.restart();
+  }, 2000);
+}
+
+function jumpTo(seconds) {
+  if (!playing?.controller) return;
+  playing.seekTo = 0;
+  playing.controller.seek(seconds);
+  if (playing.paused) playing.controller.resume();
+}
+
+function initSpaceBar() {
+  // Someone moving around with Tab or the arrows still needs space to press the button they are on.
+  let byKeyboard = false;
+  let tabbedAt = -1000;
+  let handled = false;
+  addEventListener('pointerdown', () => (byKeyboard = false), true);
+  addEventListener(
+    'keydown',
+    (e) => {
+      if (e.key === 'Tab') tabbedAt = performance.now();
+      if (e.key === 'Tab' || e.key.startsWith('Arrow')) byKeyboard = true;
+      if (e.key !== ' ' || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (byKeyboard && e.target.closest?.('button, a')) return;
+      if (!(playing ?? shown)?.controller) return;
+      e.preventDefault();
+      handled = true;
+      if (!e.repeat) togglePlay();
+    },
+    true,
+  );
+  // A button is pressed when space comes back up, so stop that too.
+  addEventListener(
+    'keyup',
+    (e) => {
+      if (e.key !== ' ' || !handled) return;
+      handled = false;
+      e.preventDefault();
+    },
+    true,
+  );
+  // A click in Spotify's player sends the keys there. Take them back once the click is done, unless Tab led there.
+  addEventListener('blur', () => {
+    if (performance.now() - tabbedAt < 500) return;
+    setTimeout(() => {
+      const target = document.activeElement;
+      const player = [shown, playing].find((p) => p?.controller && p.element.contains(target));
+      if (player && target.tagName === 'IFRAME') {
+        target.blur();
+        window.focus();
+      }
+    }, 300);
+  });
 }
 
 // ---- the song slider, which works the same whether the player is in the panel or the bar

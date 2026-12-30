@@ -71,6 +71,9 @@ const row = (artist, note, className = '') => `<li class="${className}">
 function renderList() {
   showPlayer(null);
   $('more').innerHTML = '';
+  if (filters.genre === null)
+    return showList(`<h2>Pick a genre</h2>
+    <p>Choose a record sleeve above to see its artists on the globe.</p><div id="list"></div>`);
 
   const local = isLocal();
   const hits = local ? results.hits.filter(inView) : results.hits;
@@ -87,7 +90,10 @@ function renderList() {
   const html = `<h2>${esc(heading())}</h2><p>${summary}</p>
     <div id="list">${hitRows && `<ul>${hitRows}</ul>`}${nearRows && `<h3>Near misses</h3><ul>${nearRows}</ul>`}</div>
     <small>A hand-picked sample of ${countOf(ARTISTS)}. An artist's pin marks a city they are tied to. A film's pin marks where it is set, or where it was filmed if the place is made up.</small>`;
+  showList(html);
+}
 
+function showList(html) {
   if (html === lastList && $('list')) return; // same artists still in view: keep the scroll position
   lastList = html;
   $('info').innerHTML = html;

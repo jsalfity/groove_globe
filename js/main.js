@@ -45,10 +45,6 @@ async function start() {
       if (!filters.selected) renderPanel();
     },
   });
-  for (const button of document.querySelectorAll('[data-q]')) {
-    const [genre, place, decade] = button.dataset.q.split('|');
-    button.onclick = () => choose({ genre, place, from: Number(decade), to: Number(decade) });
-  }
 
   choose({});
   new ResizeObserver(() => {
