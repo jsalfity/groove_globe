@@ -1,1 +1,69 @@
-# groove_globe
+# The Groove Globe
+
+An interactive globe in space for exploring music by genre, place and decade, and playing it on Spotify. Drag and zoom the globe, pick a record sleeve, choose a span of decades, and click an artist to listen. Film scores are pinned where the movie is set.
+
+## Run it on your computer
+
+The page needs a small local web server, so opening `index.html` by double-clicking won't work. In this folder, run:
+
+```
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000. There is nothing to install or build: what is in this folder is what the site serves.
+
+To hear full songs instead of short clips, log in to Spotify in the same browser. Live sound, which moves the stars to the music, works only in Chrome and similar browsers on a computer.
+
+## Where things are
+
+| Path | What it holds |
+| --- | --- |
+| `index.html` | The page's structure |
+| `css/style.css` | All styles |
+| `js/main.js` | Start here: loads the data and connects the parts |
+| `js/filters.js` | The chosen genre, place and decades, and which artists match |
+| `js/globe.js` | Drawing and moving the globe, its pins and name tags |
+| `js/sleeves.js`, `js/genres.js` | The row of record sleeves, with each genre's colours and cover art |
+| `js/decades.js` | The decade bar |
+| `js/panel.js` | The list and artist details beside the globe |
+| `js/player.js` | Spotify's player, the now playing bar and the login button |
+| `js/stars.js` | The stars and Live sound |
+| `data/` | Artists, films, cities and places, and the map shapes in `data/map/` |
+| `vendor/` | Copies of the D3 and TopoJSON libraries |
+
+## Add an artist
+
+Add an entry to `data/artists.json`:
+
+```json
+{
+  "name": "The Clash",
+  "city": "London",
+  "genres": ["Punk"],
+  "decades": ["70", "80"],
+  "spotify": "3RGLhK1IP9jnYFH4BRFJBS"
+}
+```
+
+- `spotify` is the part after `/artist/` in the link from Share, Copy link to artist, on Spotify. Leave out any `?` and what follows it.
+- `genres` must be names used in `js/genres.js`.
+- `decades` runs from `"50"` to `"20"`, where `"00"`, `"10"` and `"20"` are the 2000s, 2010s and 2020s.
+- `city` must be in `data/cities.json`. For a new city, add it there with `at` as `[longitude, latitude]`, longitude first. `in` lists the regions from `data/places.json` that it belongs to, and `near` lists those it is only close to. Either can be `[]`.
+
+A film score goes in `data/films.json` instead, with its composer, year, where it is set, and the id of its Spotify album.
+
+Then check your changes with [Node.js](https://nodejs.org), and look at the page:
+
+```
+node scripts/check-data.mjs
+```
+
+The code is formatted with `npx prettier@3 --write .`
+
+## Spotify's content
+
+Keep only artist and album ids in `data/`. Song titles, covers and track lists come from Spotify while the page runs, because its [developer terms](https://developer.spotify.com/terms) don't allow scraping its pages or storing its content.
+
+## Credits
+
+Map shapes come from [Natural Earth](https://www.naturalearthdata.com) and the US Census Bureau, through [world-atlas](https://github.com/topojson/world-atlas) and [us-atlas](https://github.com/topojson/us-atlas). The globe is drawn with [D3](https://d3js.org) and [TopoJSON](https://github.com/topojson/topojson-client). Songs play through Spotify's own embedded player.

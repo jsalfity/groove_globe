@@ -1,0 +1,68 @@
+// Starts the page and connects its parts: a choice in one part changes the filters, and the rest is drawn from those.
+import { $ } from './dom.js';
+import { CITIES, PLACES, loadData } from './data.js';
+import { filters, runFilters } from './filters.js';
+import { initDecades, renderDecades } from './decades.js';
+import { drawGlobe, flyTo, globeIsMoving, initGlobe, resizeGlobe, settle, view } from './globe.js';
+import { initPanel, renderPanel, scrollPanelToTop } from './panel.js';
+import { initPlayer } from './player.js';
+import { initSleeves, wearGenre } from './sleeves.js';
+import { initStars, refreshStars } from './stars.js';
+
+// Change some filters, which also closes the open artist, and bring the whole page up to date.
+function choose(changes) {
+  Object.assign(filters, { selected: null }, changes);
+  runFilters();
+  wearGenre(filters.genre, drawGlobe);
+  renderDecades();
+  renderPanel();
+  if (changes.place) flyTo(PLACES[changes.place].at, PLACES[changes.place].zoom);
+  else settle();
+}
+
+function openArtist(artist) {
+  filters.selected = artist;
+  renderPanel();
+  scrollPanelToTop();
+  flyTo(CITIES[artist.city].at, Math.max(view.zoom, 1)); // turn to the artist without zooming in, so the stars stay in view
+}
+
+function closeArtist() {
+  filters.selected = null;
+  renderPanel();
+  settle();
+}
+
+async function start() {
+  await loadData();
+  initSleeves((genre) => choose({ genre }));
+  initDecades((from, to) => choose({ from, to }));
+  initPanel({ onOpen: openArtist, onBack: closeArtist });
+  initPlayer({ onOpen: openArtist });
+  initGlobe({
+    onArtist: openArtist,
+    onSettled: () => {
+      if (!filters.selected) renderPanel();
+    },
+  });
+  for (const button of document.querySelectorAll('[data-q]')) {
+    const [genre, place, decade] = button.dataset.q.split('|');
+    button.onclick = () => choose({ genre, place, from: Number(decade), to: Number(decade) });
+  }
+
+  choose({});
+  new ResizeObserver(() => {
+    resizeGlobe();
+    refreshStars();
+  }).observe($('stage'));
+  initStars();
+  // Tags are measured in the page's font, so place them again once it has loaded.
+  document.fonts?.ready.then(() => {
+    if (!globeIsMoving()) settle();
+  });
+}
+
+start().catch((error) => {
+  console.error(error);
+  $('info').textContent = 'The Groove Globe could not load. Check your connection and reload the page.';
+});

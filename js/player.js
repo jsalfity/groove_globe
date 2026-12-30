@@ -1,0 +1,276 @@
+// Spotify's player and the now playing bar.
+// Each artist opened gets Spotify's own player in the panel. Once one has played, it stays alive in the bar at the
+// bottom while you browse, until another artist's player starts or you close it.
+import { $, esc } from './dom.js';
+import { CITIES } from './data.js';
+import { setPlaying, stopLiveSound } from './stars.js';
+
+const SPOTIFY = 'https://open.spotify.com';
+const PLAYER_HEIGHT = 352;
+const PLAY = 'M5 2l13 8-13 8z';
+const PAUSE = 'M4 2h4v16H4zM12 2h4v16h-4z';
+
+const kind = (artist) => (artist.composer ? 'album' : 'artist'); // a film plays its score's album
+export const spotifyUrl = (artist) => `${SPOTIFY}/${kind(artist)}/${artist.spotify}`;
+
+// A player is { artist, element, controller, uri, song, cover, position, duration, paused, seekTo, seekUntil }.
+// controller stays null when Spotify's script can't load and a plain player is used.
+let shown = null; // the player open in the panel
+let playing = null; // the player that has the sound, often the same one
+
+// In a published Claude page other sites' frames are blocked, so the panel shows only a link to Spotify there.
+let blocked = /claude/.test(location.hostname);
+
+// onOpen(artist) is called when the artist in the bar is clicked.
+export function initPlayer({ onOpen }) {
+  document.addEventListener('securitypolicyviolation', (e) => {
+    if (/frame|child/.test(e.effectiveDirective)) blocked = true;
+  });
+  addEventListener('resize', renderBar);
+  // The plain player reports nothing, so a click into it counts as pressing play.
+  addEventListener('blur', () =>
+    setTimeout(() => {
+      const target = document.activeElement;
+      if (!shown || shown.controller || target?.tagName !== 'IFRAME' || !shown.element.contains(target)) return;
+      hasStarted(shown);
+      setPlaying(true);
+    }),
+  );
+
+  $('now').onclick = () => playing && onOpen(playing.artist);
+  $('pp').onclick = () => playing?.controller?.togglePlay();
+  $('stop').onclick = stop;
+  $('pos').oninput = previewSeek;
+  $('pos').onchange = seek;
+  initLogin();
+}
+
+// ---- the players
+
+let spotifyApi = null;
+function loadSpotify() {
+  spotifyApi ??= new Promise((resolve) => {
+    window.onSpotifyIframeApiReady = resolve;
+    const script = document.createElement('script');
+    script.src = `${SPOTIFY}/embed/iframe-api/v1`;
+    script.onerror = () => resolve(null);
+    document.head.append(script);
+    setTimeout(() => resolve(null), 6000);
+  });
+  return spotifyApi;
+}
+
+// Show this artist's player in the panel, or none for null. A playing one moves to the bar.
+export function showPlayer(artist) {
+  if (shown && shown.artist !== artist) {
+    if (shown !== playing) remove(shown);
+    shown = null;
+  }
+  if (artist && !blocked && !shown) {
+    if (playing?.artist === artist) shown = playing;
+    else createPlayer(artist);
+  }
+  renderBar();
+}
+
+async function createPlayer(artist) {
+  const player = { artist, element: document.createElement('div'), controller: null };
+  player.element.className = 'pl';
+  player.element.append(document.createElement('div'));
+  $('players').append(player.element);
+  shown = player;
+
+  const api = await loadSpotify();
+  if (!player.element.isConnected) return;
+  if (!api) {
+    player.element.innerHTML = `<iframe title="Spotify player for ${esc(artist.name)}" src="${SPOTIFY}/embed/${kind(artist)}/${esc(artist.spotify)}" allow="autoplay; encrypted-media; clipboard-write; fullscreen"></iframe>`;
+    return;
+  }
+  const options = { uri: `spotify:${kind(artist)}:${artist.spotify}`, width: '100%', height: PLAYER_HEIGHT };
+  api.createController(player.element.firstChild, options, (controller) => {
+    player.controller = controller;
+    controller.addListener('playback_started', (e) => {
+      if (player.element.isConnected) hasStarted(player);
+      if (e?.data?.playingURI) setSong(player, e.data.playingURI);
+    });
+    controller.addListener('playback_update', (e) => playbackUpdate(player, e.data));
+  });
+}
+
+function playbackUpdate(player, { isPaused, playingURI, duration, position }) {
+  if (!player.element.isConnected) return;
+  if (!isPaused) hasStarted(player);
+  if (playing !== player) return;
+  if (playingURI) setSong(player, playingURI);
+  if (!isPaused) noteLogin(duration);
+  player.duration = duration || 0;
+  // Just after a seek, Spotify may still report the old position. Wait for one near the target.
+  const caughtUp = !player.seekTo || Math.abs(position - player.seekTo) < 2500 || performance.now() > player.seekUntil;
+  if (caughtUp) {
+    player.position = position || 0;
+    player.seekTo = 0;
+  }
+  player.paused = isPaused;
+  setPlaying(!isPaused);
+  renderProgress();
+}
+
+function hasStarted(player) {
+  if (playing === player) return;
+  const previous = playing;
+  playing = player;
+  remove(previous);
+  renderBar();
+}
+
+function remove(player) {
+  if (!player) return;
+  if (player === playing) playing = null;
+  if (player === shown) shown = null;
+  player.controller?.destroy();
+  player.element.remove();
+}
+
+function stop() {
+  const open = playing === shown ? playing?.artist : null;
+  remove(playing);
+  setPlaying(false);
+  stopLiveSound();
+  showPlayer(open); // a fresh player for the artist that is still open
+}
+
+// ---- the now playing bar
+
+// While the big player is open in the panel, the bar shows the song itself, because Spotify's player can only be in
+// one place at a time. Otherwise the player itself is laid over the bar.
+function renderBar() {
+  $('dock').hidden = !playing;
+  if (!playing) return;
+  const { artist, element, controller, song, cover } = playing;
+  const inBar = playing !== shown;
+  $('mini').style.visibility = inBar ? 'hidden' : '';
+  $('pp').hidden = $('seek').hidden = !controller;
+  $('song').textContent = song || artist.name;
+  $('who').textContent = song ? artist.composer || artist.name : '';
+  $('cover').style.backgroundImage = cover ? `url("${cover.replace(/["\\\n]/g, '')}")` : '';
+  $('now').innerHTML = `<b>${esc(artist.name)}</b><span>${esc(CITIES[artist.city].name)}</span>`;
+  renderProgress();
+  element.classList.toggle('docked', inBar);
+  if (inBar) {
+    const slot = $('slot').getBoundingClientRect();
+    element.style.setProperty('--l', `${slot.left}px`);
+    element.style.setProperty('--t', `${slot.top}px`);
+    element.style.setProperty('--w', `${slot.width}px`);
+  }
+}
+
+const songFacts = {};
+async function setSong(player, uri) {
+  if (player.uri === uri) return;
+  player.uri = uri;
+  player.song = '';
+  player.cover = '';
+  renderBar();
+  songFacts[uri] ??= fetch(`${SPOTIFY}/oembed?url=${encodeURIComponent(uri)}`)
+    .then((response) => (response.ok ? response.json() : {}))
+    .catch(() => ({}));
+  const facts = await songFacts[uri];
+  if (player.uri !== uri) return; // the song changed meanwhile
+  player.song = facts.title || '';
+  player.cover = /^https:/.test(facts.thumbnail_url || '') ? facts.thumbnail_url : '';
+  renderBar();
+}
+
+// ---- the song slider, which works the same whether the player is in the panel or the bar
+
+let sliding = false;
+
+function clock(ms) {
+  const seconds = Math.floor(ms / 1000);
+  return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+}
+
+function renderTimes(position, duration) {
+  $('pos').style.setProperty('--p', duration ? `${(position / duration) * 100}%` : '0%');
+  $('pos').setAttribute('aria-valuetext', `${clock(position)} of ${clock(duration)}`);
+  $('t0').textContent = clock(position);
+  $('t1').textContent = clock(duration);
+}
+
+function renderProgress() {
+  if (!playing) return;
+  const { position = 0, duration = 0, paused } = playing;
+  if (!sliding) {
+    $('pos').value = duration ? (position / duration) * 1000 : 0;
+    $('pos').disabled = !duration;
+    renderTimes(position, duration);
+  }
+  const label = paused ? 'Play' : 'Pause';
+  if ($('pp').ariaLabel === label) return;
+  $('pp').ariaLabel = label;
+  $('pp').innerHTML =
+    `<svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="${paused ? PLAY : PAUSE}"/></svg>`;
+}
+
+function previewSeek(e) {
+  sliding = true;
+  if (playing) renderTimes((e.target.value / 1000) * playing.duration, playing.duration);
+}
+
+function seek(e) {
+  sliding = false;
+  if (!playing?.controller || !playing.duration) return;
+  const target = Math.min(playing.duration - 500, (e.target.value / 1000) * playing.duration);
+  playing.position = playing.seekTo = target;
+  playing.seekUntil = performance.now() + 2500;
+  playing.controller.seek(Math.round(target / 1000));
+  renderProgress();
+}
+
+// ---- the login button
+// The page can't ask Spotify who is logged in. But the player reports each song's length: a clip of up to 30 seconds
+// when logged out, the full song when logged in. So the button changes on that evidence only, and changes back if clips
+// return. The last answer is remembered for the next visit, and the next song corrects it.
+
+const LOGIN_KEY = 'globe-login';
+const login = $('login');
+const loggedOut = { html: login.innerHTML, href: login.href };
+
+function initLogin() {
+  try {
+    renderLogin(localStorage.getItem(LOGIN_KEY) === 'in');
+  } catch {} // storage can be turned off
+
+  // An idle player is rebuilt when the visitor comes back, so it can notice the login.
+  let leftToLogIn = false;
+  login.addEventListener('click', () => {
+    leftToLogIn = true;
+  });
+  addEventListener('focus', () => {
+    if (!leftToLogIn) return;
+    leftToLogIn = false;
+    if (!shown || shown === playing) return;
+    const { artist } = shown;
+    remove(shown);
+    showPlayer(artist);
+  });
+}
+
+function renderLogin(loggedIn) {
+  if (login.classList.contains('in') === loggedIn) return;
+  login.classList.toggle('in', loggedIn);
+  login.innerHTML = loggedIn ? '✓ Logged in<span> to Spotify</span>' : loggedOut.html;
+  login.href = loggedIn ? `${SPOTIFY}/` : loggedOut.href;
+  login.title = loggedIn ? 'Full songs are playing, so your Spotify login works. Click to open Spotify.' : '';
+}
+
+function noteLogin(duration) {
+  const fullSong = duration > 60000;
+  const clip = duration > 0 && duration < 30600;
+  if (!fullSong && !clip) return; // a short song or a clip, so it proves nothing
+  renderLogin(fullSong);
+  try {
+    if (fullSong) localStorage.setItem(LOGIN_KEY, 'in');
+    else localStorage.removeItem(LOGIN_KEY);
+  } catch {}
+}

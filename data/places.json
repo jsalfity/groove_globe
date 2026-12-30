@@ -1,0 +1,18 @@
+{
+  "world": { "name": "Whole world", "from": "", "at": [-30, 28], "zoom": 1 },
+  "uk": { "name": "UK and Ireland", "from": "the UK and Ireland", "at": [-4.2, 53.8], "zoom": 8 },
+  "london": { "name": "London", "from": "London", "at": [-0.128, 51.507], "zoom": 36 },
+  "north": { "name": "Northern England", "from": "northern England", "at": [-2.2, 53.45], "zoom": 30 },
+  "europe": { "name": "Europe", "from": "Europe", "at": [6, 53], "zoom": 3 },
+  "us": { "name": "United States", "from": "the United States", "at": [-95, 38], "zoom": 2.1 },
+  "south": { "name": "US South", "from": "the US South", "at": [-86, 33], "zoom": 4.6 },
+  "nyc": { "name": "New York", "from": "New York", "at": [-74.006, 40.713], "zoom": 22 },
+  "midwest": { "name": "US Midwest", "from": "the US Midwest", "at": [-88, 41.5], "zoom": 5.5 },
+  "chicago": { "name": "Chicago", "from": "Chicago", "at": [-87.63, 41.878], "zoom": 22 },
+  "west": { "name": "US West Coast", "from": "the US West Coast", "at": [-120, 39.5], "zoom": 3.6 },
+  "carib": { "name": "Caribbean", "from": "the Caribbean", "at": [-74, 20], "zoom": 5 },
+  "latin": { "name": "Latin America", "from": "Latin America", "at": [-60, -6], "zoom": 1.6 },
+  "africa": { "name": "Africa", "from": "Africa", "at": [12, 3], "zoom": 1.7 },
+  "asia": { "name": "East Asia", "from": "East Asia", "at": [133, 36.5], "zoom": 4.5 },
+  "aus": { "name": "Australia", "from": "Australia", "at": [134, -27], "zoom": 2.4 }
+}

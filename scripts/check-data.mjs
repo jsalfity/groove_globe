@@ -1,0 +1,69 @@
+// Checks the files in data/ for the mistakes that are easy to make by hand. Run: node scripts/check-data.mjs
+import { readFileSync } from 'node:fs';
+import { GENRES } from '../js/genres.js';
+
+const problems = [];
+const read = (name) => {
+  try {
+    return JSON.parse(readFileSync(new URL(`../data/${name}`, import.meta.url), 'utf8'));
+  } catch (error) {
+    console.error(`data/${name} is not valid JSON: ${error.message}`);
+    process.exit(1);
+  }
+};
+const artists = read('artists.json');
+const films = read('films.json');
+const cities = read('cities.json');
+const places = read('places.json');
+
+const DECADES = ['50', '60', '70', '80', '90', '00', '10', '20'];
+const isText = (value) => typeof value === 'string' && value.trim() !== '';
+const isSpotifyId = (value) => /^[A-Za-z0-9]{22}$/.test(value);
+const isPosition = (at) =>
+  Array.isArray(at) && at.length === 2 && at.every(Number.isFinite) && Math.abs(at[0]) <= 180 && Math.abs(at[1]) <= 90;
+
+function checkPin(pin, file) {
+  const need = (ok, message) => ok || problems.push(`${file}, ${pin.name || 'an entry without a name'}: ${message}`);
+  need(isText(pin.name), 'needs a name');
+  need(Object.hasOwn(cities, pin.city), `city "${pin.city}" is not in cities.json`);
+  need(isSpotifyId(pin.spotify), 'spotify should be the 22 characters after /artist/ or /album/ in the Spotify link');
+  return need;
+}
+
+for (const artist of artists) {
+  const need = checkPin(artist, 'artists.json');
+  const listed = (values, allowed) =>
+    Array.isArray(values) && values.length > 0 && values.every((v) => allowed.includes(v));
+  need(listed(artist.genres, GENRES), `genres should be one or more of: ${GENRES.join(', ')}`);
+  need(listed(artist.decades, DECADES), `decades should be one or more of: ${DECADES.join(', ')}, in quotes`);
+}
+for (const film of films) {
+  const need = checkPin(film, 'films.json');
+  need(isText(film.composer), 'needs a composer');
+  need(isText(film.where), 'where should say where the film is set');
+  need(Number.isInteger(film.year) && film.year >= 1950 && film.year < 2030, 'year should be from 1950 to 2029');
+}
+for (const [key, city] of Object.entries(cities)) {
+  const need = (ok, message) => ok || problems.push(`cities.json, ${key}: ${message}`);
+  need(isText(city.name), 'needs a name');
+  need(isPosition(city.at), 'at should be [longitude, latitude], longitude first');
+  for (const list of ['in', 'near'])
+    need(
+      Array.isArray(city[list]) && city[list].every((place) => Object.hasOwn(places, place)),
+      `${list} should list places from places.json, or be []`,
+    );
+}
+for (const [file, pins] of [
+  ['artists.json', artists],
+  ['films.json', films],
+]) {
+  const names = pins.map((pin) => pin.name);
+  for (const name of new Set(names.filter((n, i) => names.indexOf(n) !== i)))
+    problems.push(`${file}: ${name} is listed twice`);
+}
+
+if (problems.length) {
+  console.error(problems.join('\n'));
+  process.exit(1);
+}
+console.log(`All good: ${artists.length} artists, ${films.length} film scores, ${Object.keys(cities).length} cities.`);

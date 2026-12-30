@@ -1,0 +1,306 @@
+[
+  {
+    "name": "The Godfather",
+    "composer": "Nino Rota",
+    "year": 1972,
+    "city": "New York",
+    "where": "Set in New York",
+    "spotify": "5CeLOKEJeP3EpEdT9v2lep"
+  },
+  {
+    "name": "Taxi Driver",
+    "composer": "Bernard Herrmann",
+    "year": 1976,
+    "city": "New York",
+    "where": "Set in New York",
+    "spotify": "0Su23YyUD0OyafVwOP22HP"
+  },
+  {
+    "name": "Shaft",
+    "composer": "Isaac Hayes",
+    "year": 1971,
+    "city": "New York",
+    "where": "Set in Harlem, New York",
+    "spotify": "5HAXYSqdNjjbvoFrXwtrBw"
+  },
+  {
+    "name": "Breakfast at Tiffany's",
+    "composer": "Henry Mancini",
+    "year": 1961,
+    "city": "New York",
+    "where": "Set in New York",
+    "spotify": "6pOA3FIAXpZu0NJYgfaiDL"
+  },
+  {
+    "name": "Vertigo",
+    "composer": "Bernard Herrmann",
+    "year": 1958,
+    "city": "San Francisco",
+    "where": "Set in San Francisco",
+    "spotify": "1TbuwdZdsSuvfrL6YKozgU"
+  },
+  {
+    "name": "Blade Runner",
+    "composer": "Vangelis",
+    "year": 1982,
+    "city": "Los Angeles",
+    "where": "Set in Los Angeles",
+    "spotify": "6NkuCdMz5tGmHbOXAWbtCW"
+  },
+  {
+    "name": "Rocky",
+    "composer": "Bill Conti",
+    "year": 1976,
+    "city": "Philadelphia",
+    "where": "Set in Philadelphia",
+    "spotify": "6GfrOuXqJrJjcldIstEz6A"
+  },
+  {
+    "name": "The Social Network",
+    "composer": "Trent Reznor and Atticus Ross",
+    "year": 2010,
+    "city": "Cambridge, Massachusetts",
+    "where": "Set at Harvard, in Cambridge, Massachusetts",
+    "spotify": "1ijkFiMeHopKkHyvQCWxUa"
+  },
+  {
+    "name": "Jaws",
+    "composer": "John Williams",
+    "year": 1975,
+    "city": "Martha's Vineyard",
+    "where": "Set on made-up Amity Island, filmed on Martha's Vineyard",
+    "spotify": "1QeYHaWTTPvgu2wqKCPlUc"
+  },
+  {
+    "name": "Goldfinger",
+    "composer": "John Barry",
+    "year": 1964,
+    "city": "Fort Knox",
+    "where": "Set partly at Fort Knox, Kentucky",
+    "spotify": "2j2bpDzIPwQcbL9dapv2gV"
+  },
+  {
+    "name": "Oppenheimer",
+    "composer": "Ludwig Göransson",
+    "year": 2023,
+    "city": "Los Alamos",
+    "where": "Set at Los Alamos, New Mexico",
+    "spotify": "0rwbMKjNkp4ehQTwf9V2Jk"
+  },
+  {
+    "name": "The Good, the Bad and the Ugly",
+    "composer": "Ennio Morricone",
+    "year": 1966,
+    "city": "New Mexico",
+    "where": "Set in New Mexico during the Civil War",
+    "spotify": "1oLT2HO5MVNS8U4kEuBvdJ"
+  },
+  {
+    "name": "Jurassic Park",
+    "composer": "John Williams",
+    "year": 1993,
+    "city": "Kauai",
+    "where": "Set on a made-up island near Costa Rica, filmed on Kauai, Hawaii",
+    "spotify": "1PgeYPKQY9H5pxHGJa5izY"
+  },
+  {
+    "name": "Titanic",
+    "composer": "James Horner",
+    "year": 1997,
+    "city": "North Atlantic",
+    "where": "Set on the North Atlantic, where the ship went down",
+    "spotify": "2vbms1edEpirypSspyXZgB"
+  },
+  {
+    "name": "The Motorcycle Diaries",
+    "composer": "Gustavo Santaolalla",
+    "year": 2004,
+    "city": "Cusco",
+    "where": "Set on a trip across South America, through Cusco, Peru",
+    "spotify": "0BbOGiJCvoIZJw2xKUJDJP"
+  },
+  {
+    "name": "City of God",
+    "composer": "Antonio Pinto",
+    "year": 2002,
+    "city": "Rio de Janeiro",
+    "where": "Set in Rio de Janeiro",
+    "spotify": "7l41vF0UKYzM2ovnbc8Kr4"
+  },
+  {
+    "name": "Black Orpheus",
+    "composer": "Antônio Carlos Jobim and Luiz Bonfá",
+    "year": 1959,
+    "city": "Rio de Janeiro",
+    "where": "Set in Rio de Janeiro",
+    "spotify": "5rd8sBToQSyU5dPfdbOG7m"
+  },
+  {
+    "name": "The Mission",
+    "composer": "Ennio Morricone",
+    "year": 1986,
+    "city": "Iguazu Falls",
+    "where": "Set around Iguazu Falls",
+    "spotify": "2fOlcWrSR032MxwMCQe9LA"
+  },
+  {
+    "name": "Harry Potter and the Sorcerer's Stone",
+    "composer": "John Williams",
+    "year": 2001,
+    "city": "Alnwick Castle",
+    "where": "Set at made-up Hogwarts, filmed at Alnwick Castle, England",
+    "spotify": "6zeHM5CV0CjcS0K8ouWE4N"
+  },
+  {
+    "name": "Braveheart",
+    "composer": "James Horner",
+    "year": 1995,
+    "city": "Stirling",
+    "where": "Set in Scotland, around Stirling",
+    "spotify": "5fMzvljNl2AQKFWZL8D117"
+  },
+  {
+    "name": "Chariots of Fire",
+    "composer": "Vangelis",
+    "year": 1981,
+    "city": "St Andrews",
+    "where": "The beach run was filmed at St Andrews, Scotland",
+    "spotify": "5Ute8c6J4epFluaZ4rcj6Q"
+  },
+  {
+    "name": "Dunkirk",
+    "composer": "Hans Zimmer",
+    "year": 2017,
+    "city": "Dunkirk",
+    "where": "Set in Dunkirk, France",
+    "spotify": "1KpQPJOBWeL8kmnwCzYcg8"
+  },
+  {
+    "name": "Amélie",
+    "composer": "Yann Tiersen",
+    "year": 2001,
+    "city": "Paris",
+    "where": "Set in Montmartre, Paris",
+    "spotify": "7JG0QwvJRzPILHEW1xHEJj"
+  },
+  {
+    "name": "Suspiria",
+    "composer": "Goblin",
+    "year": 1977,
+    "city": "Freiburg",
+    "where": "Set in Freiburg, Germany",
+    "spotify": "66X1aX8OnQZROjTlxHWYtg"
+  },
+  {
+    "name": "Gladiator",
+    "composer": "Hans Zimmer and Lisa Gerrard",
+    "year": 2000,
+    "city": "Rome",
+    "where": "Set in ancient Rome",
+    "spotify": "0mN9E0N4bRBD7GKktlaRI0"
+  },
+  {
+    "name": "La Dolce Vita",
+    "composer": "Nino Rota",
+    "year": 1960,
+    "city": "Rome",
+    "where": "Set in Rome",
+    "spotify": "6kKKfm5sxYcdvVCHZFv9bb"
+  },
+  {
+    "name": "Cinema Paradiso",
+    "composer": "Ennio Morricone",
+    "year": 1988,
+    "city": "Sicily",
+    "where": "Set in a made-up Sicilian village, filmed in Palazzo Adriano",
+    "spotify": "0hvxA5cmM7GmXxYSd3kkK5"
+  },
+  {
+    "name": "Doctor Zhivago",
+    "composer": "Maurice Jarre",
+    "year": 1965,
+    "city": "Moscow",
+    "where": "Set in Moscow and across Russia",
+    "spotify": "1x0wDUT6vBoqe8GPRwB1nj"
+  },
+  {
+    "name": "Star Wars",
+    "composer": "John Williams",
+    "year": 1977,
+    "city": "Tunisia",
+    "where": "Set in a galaxy far, far away; Tatooine was filmed in Tunisia",
+    "spotify": "55gMu4AvAKCbCaGv3GIXgy"
+  },
+  {
+    "name": "Raiders of the Lost Ark",
+    "composer": "John Williams",
+    "year": 1981,
+    "city": "Cairo",
+    "where": "Set partly in Cairo",
+    "spotify": "6c37nZLIRbHWwBIIv6QI1p"
+  },
+  {
+    "name": "Lawrence of Arabia",
+    "composer": "Maurice Jarre",
+    "year": 1962,
+    "city": "Aqaba",
+    "where": "Set in Arabia, including Aqaba",
+    "spotify": "2Bv1SEOmAd7NUjO5ztI6iB"
+  },
+  {
+    "name": "Out of Africa",
+    "composer": "John Barry",
+    "year": 1985,
+    "city": "Nairobi",
+    "where": "Set near Nairobi, Kenya",
+    "spotify": "1o8Ou3UVA5ob0cXPuml17u"
+  },
+  {
+    "name": "Mad Max: Fury Road",
+    "composer": "Junkie XL",
+    "year": 2015,
+    "city": "Namib Desert",
+    "where": "Set in a ruined Australia, filmed in Namibia's desert",
+    "spotify": "4J5DHt8wmA8oq1OB2q8EML"
+  },
+  {
+    "name": "The Last Emperor",
+    "composer": "Ryuichi Sakamoto, David Byrne and Cong Su",
+    "year": 1987,
+    "city": "Beijing",
+    "where": "Set in the Forbidden City, Beijing",
+    "spotify": "70iCI16xKlhPlJJT7OIKGH"
+  },
+  {
+    "name": "Crouching Tiger, Hidden Dragon",
+    "composer": "Tan Dun",
+    "year": 2000,
+    "city": "Beijing",
+    "where": "Set partly in Beijing",
+    "spotify": "4GYsHZzdfLdwNzRfDQ96vJ"
+  },
+  {
+    "name": "My Neighbor Totoro",
+    "composer": "Joe Hisaishi",
+    "year": 1988,
+    "city": "Tokorozawa",
+    "where": "Set in the countryside around Tokorozawa, near Tokyo",
+    "spotify": "2Dn4ABFUYJbrlMF7K12RT3"
+  },
+  {
+    "name": "Merry Christmas, Mr. Lawrence",
+    "composer": "Ryuichi Sakamoto",
+    "year": 1983,
+    "city": "Java",
+    "where": "Set in a prison camp on Java",
+    "spotify": "51dNigelqPH5ylz25nEWuy"
+  },
+  {
+    "name": "The Lord of the Rings: The Fellowship of the Ring",
+    "composer": "Howard Shore",
+    "year": 2001,
+    "city": "Matamata",
+    "where": "Set in Middle-earth; the Shire was filmed near Matamata, New Zealand",
+    "spotify": "04rz93AqGy9JduzV3K81Dh"
+  }
+]

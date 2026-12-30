@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>The Groove Globe</title>
+    <meta
+      name="description"
+      content="Explore music by genre, place and decade on an interactive globe in space, and play it on Spotify."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="vendor/d3.min.js" defer></script>
+    <script src="vendor/topojson-client.min.js" defer></script>
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <canvas id="space" aria-hidden="true"></canvas>
+    <header>
+      <h1>The Groove Globe</h1>
+      <div class="dec">
+        <button type="button" id="any" aria-pressed="true">All</button>
+        <div id="decs" role="group" aria-label="Decades">
+          <div id="rail">
+            <div id="lit"></div>
+            <div
+              class="grip hint"
+              id="g1"
+              role="slider"
+              tabindex="0"
+              aria-label="First decade"
+              aria-valuemin="1"
+              aria-valuemax="8"
+            >
+              <svg
+                width="20"
+                height="14"
+                viewBox="0 0 20 14"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M6.500 2l-5 5 5 5M13.500 2l5 5-5 5" />
+              </svg>
+            </div>
+            <div
+              class="grip hint"
+              id="g2"
+              role="slider"
+              tabindex="0"
+              aria-label="Last decade"
+              aria-valuemin="1"
+              aria-valuemax="8"
+            >
+              <svg
+                width="20"
+                height="14"
+                viewBox="0 0 20 14"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M6.500 2l-5 5 5 5M13.500 2l5 5-5 5" />
+              </svg>
+            </div>
+          </div>
+          <div id="years"></div>
+        </div>
+      </div>
+      <a
+        id="login"
+        href="https://accounts.spotify.com/login?continue=https%3A%2F%2Fopen.spotify.com%2F"
+        target="_blank"
+        rel="noopener"
+        >Log in<span> to Spotify</span></a
+      >
+      <div id="crate" role="group" aria-label="Genre"></div>
+    </header>
+    <main>
+      <div id="stage">
+        <canvas
+          id="globe"
+          role="img"
+          aria-label="Globe with artist pins. The same artists are listed beside it."
+        ></canvas>
+        <div id="tags"></div>
+        <div class="try">
+          <button type="button" data-q="Punk|london|2">Punk, London, 1960s</button
+          ><button type="button" data-q="Hip hop|south|6">Hip hop, the South, 2000s</button
+          ><button type="button" data-q="House|chicago|4">House, Chicago, 1980s</button>
+        </div>
+        <div class="zoom">
+          <button type="button" id="zin" aria-label="Zoom in">+</button
+          ><button type="button" id="zout" aria-label="Zoom out">−</button
+          ><button type="button" id="whole" aria-label="Show the whole globe" title="Show the whole globe">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <circle cx="10" cy="10" r="8" />
+              <path d="M2 10h16M10 2c5 5 5 11 0 16M10 2c-5 5-5 11 0 16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <aside id="side">
+        <div id="info" aria-live="polite"></div>
+        <div id="players"></div>
+        <div id="more"></div>
+      </aside>
+    </main>
+    <section id="dock" aria-label="Now playing" hidden>
+      <button type="button" id="now" title="Show this artist on the globe"></button>
+      <div id="track">
+        <div id="slot">
+          <div id="mini">
+            <div id="cover"></div>
+            <div>
+              <div id="song"></div>
+              <div id="who"></div>
+            </div>
+            <button type="button" id="pp"></button>
+          </div>
+        </div>
+        <div id="seek">
+          <span id="t0"></span
+          ><input type="range" id="pos" min="0" max="1000" step="1" value="0" aria-label="Place in the song" /><span
+            id="t1"
+          ></span>
+        </div>
+      </div>
+      <div class="bg">
+        <button
+          type="button"
+          id="live"
+          aria-pressed="false"
+          title="Fly through the stars to the beat of the song. Your browser will ask to share this tab."
+        >
+          <i aria-hidden="true"><s></s><s></s><s></s></i><span><b>Live sound</b><em>Only in Chrome</em></span>
+        </button>
+      </div>
+      <p id="note" role="status" hidden></p>
+      <button type="button" id="stop" aria-label="Stop and close the player">×</button>
+    </section>
+    <script>
+      // Browsers don't load modules or data for a page opened as a file, so say what to do instead of showing an empty globe.
+      if (location.protocol === 'file:')
+        document.getElementById('info').textContent =
+          'This page needs a small local web server. In this folder, run "python3 -m http.server 8000", then open http://localhost:8000.';
+    </script>
+  </body>
+</html>
