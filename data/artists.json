@@ -435,7 +435,7 @@
   },
   {
     "name": "Orville Peck",
-    "city": "Los Angeles",
+    "city": "Johannesburg",
     "genres": ["Country"],
     "decades": ["10", "20"],
     "spotify": "46auOkH1pk28rWrSoUNhLo"
@@ -974,9 +974,7814 @@
   },
   {
     "name": "Peggy Gou",
-    "city": "Berlin",
+    "city": "Incheon",
     "genres": ["House"],
     "decades": ["10", "20"],
     "spotify": "2mLA48B366zkELXYx7hcDN"
+  },
+  {
+    "name": "Tito Puente",
+    "city": "New York",
+    "genres": ["Latin"],
+    "decades": ["50", "60", "70"],
+    "spotify": "6SPpCqM8gOzrtICAxN5NuX"
+  },
+  {
+    "name": "Willie Colón",
+    "city": "New York",
+    "genres": ["Latin"],
+    "decades": ["70", "80"],
+    "spotify": "7x5Slu7yTE5icZjNsc3OzW"
+  },
+  {
+    "name": "Héctor Lavoe",
+    "city": "Ponce",
+    "genres": ["Latin"],
+    "decades": ["70", "80"],
+    "spotify": "7opp16lU7VM3l2WBdGMYHP"
+  },
+  {
+    "name": "Rubén Blades",
+    "city": "Panama City",
+    "genres": ["Latin"],
+    "decades": ["70", "80", "90"],
+    "spotify": "5BwMgvRwlq61SmknvsVIQj"
+  },
+  {
+    "name": "Buena Vista Social Club",
+    "city": "Havana",
+    "genres": ["Latin"],
+    "decades": ["90", "00"],
+    "spotify": "11kBu957KTYoAltZHDm8gW"
+  },
+  {
+    "name": "Chucho Valdés",
+    "city": "Havana",
+    "genres": ["Jazz and blues", "Latin"],
+    "decades": ["70", "90", "00"],
+    "spotify": "27mRThsZ9K1BYmz0rioxwp"
+  },
+  {
+    "name": "Pérez Prado",
+    "city": "Matanzas",
+    "genres": ["Latin"],
+    "decades": ["50", "60"],
+    "spotify": "1ZKhPkCXXgtiGgALn4OYtT"
+  },
+  {
+    "name": "Juan Luis Guerra",
+    "city": "Santo Domingo",
+    "genres": ["Latin"],
+    "decades": ["80", "90", "00"],
+    "spotify": "22119GKONcwaofkpE1taDZ"
+  },
+  {
+    "name": "Johnny Ventura",
+    "city": "Santo Domingo",
+    "genres": ["Latin"],
+    "decades": ["60", "70", "80"],
+    "spotify": "7fvEDuYk5vkKKZGpv6Knus"
+  },
+  {
+    "name": "Aventura",
+    "city": "New York",
+    "genres": ["Latin"],
+    "decades": ["90", "00"],
+    "spotify": "1qto4hHid1P71emI6Fd8xi"
+  },
+  {
+    "name": "Shakira",
+    "city": "Barranquilla",
+    "genres": ["Latin", "Pop"],
+    "decades": ["90", "00", "10", "20"],
+    "spotify": "0EmeFodog0BfCgMzAIvKQp"
+  },
+  {
+    "name": "Joe Arroyo",
+    "city": "Cartagena",
+    "genres": ["Latin"],
+    "decades": ["70", "80", "90"],
+    "spotify": "7BFnoFhJjLWcsqmN3Hizqg"
+  },
+  {
+    "name": "Carlos Vives",
+    "city": "Santa Marta",
+    "genres": ["Latin"],
+    "decades": ["90", "00", "10"],
+    "spotify": "4vhNDa5ycK0ST968ek7kRr"
+  },
+  {
+    "name": "Juanes",
+    "city": "Medellín",
+    "genres": ["Latin", "Rock"],
+    "decades": ["00", "10"],
+    "spotify": "0UWZUmn7sybxMCqrw9tGa7"
+  },
+  {
+    "name": "Karol G",
+    "city": "Medellín",
+    "genres": ["Latin"],
+    "decades": ["10", "20"],
+    "spotify": "790FomKkXshlbRYZFtlgla"
+  },
+  {
+    "name": "Bomba Estéreo",
+    "city": "Bogotá",
+    "genres": ["Latin", "Electronic"],
+    "decades": ["00", "10", "20"],
+    "spotify": "5n9bMYfz9qss2VOW89EVs2"
+  },
+  {
+    "name": "Mercedes Sosa",
+    "city": "San Miguel de Tucumán",
+    "genres": ["Latin"],
+    "decades": ["60", "70", "80"],
+    "spotify": "2HvyR5FsU37QMqVzIbGwl7"
+  },
+  {
+    "name": "Astor Piazzolla",
+    "city": "Buenos Aires",
+    "genres": ["Latin", "Jazz and blues"],
+    "decades": ["50", "60", "70", "80"],
+    "spotify": "7dsugSamBB7enWE2IrlbFg"
+  },
+  {
+    "name": "Charly García",
+    "city": "Buenos Aires",
+    "genres": ["Rock", "Latin"],
+    "decades": ["70", "80", "90"],
+    "spotify": "3jO7X5KupvwmWTHGtHgcgo"
+  },
+  {
+    "name": "Los Fabulosos Cadillacs",
+    "city": "Buenos Aires",
+    "genres": ["Latin", "Rock"],
+    "decades": ["80", "90"],
+    "spotify": "2FS22haX3FYbyOsUAkuYqZ"
+  },
+  {
+    "name": "Violeta Parra",
+    "city": "Santiago",
+    "genres": ["Latin"],
+    "decades": ["50", "60"],
+    "spotify": "4ejp2yEDQIIJIy0iFpoI5B"
+  },
+  {
+    "name": "Víctor Jara",
+    "city": "Santiago",
+    "genres": ["Latin"],
+    "decades": ["60", "70"],
+    "spotify": "440MEFxEmF9othCXbz3Y6a"
+  },
+  {
+    "name": "Los Prisioneros",
+    "city": "Santiago",
+    "genres": ["Rock", "Latin"],
+    "decades": ["80", "90"],
+    "spotify": "2mSHY8JOR0nRi3mtHqVa04"
+  },
+  {
+    "name": "Ana Tijoux",
+    "city": "Santiago",
+    "genres": ["Hip hop", "Latin"],
+    "decades": ["00", "10"],
+    "spotify": "40JMTpVRUw90SrN4pFA6Mz"
+  },
+  {
+    "name": "Susana Baca",
+    "city": "Lima",
+    "genres": ["Latin"],
+    "decades": ["90", "00"],
+    "spotify": "1DiaZsjdOzFCdk7Dw9KIs0"
+  },
+  {
+    "name": "Juan Gabriel",
+    "city": "Ciudad Juárez",
+    "genres": ["Latin", "Pop"],
+    "decades": ["70", "80", "90"],
+    "spotify": "2MRBDr0crHWE5JwPceFncq"
+  },
+  {
+    "name": "Vicente Fernández",
+    "city": "Guadalajara",
+    "genres": ["Latin"],
+    "decades": ["70", "80", "90"],
+    "spotify": "4PPoI9LuYeFX8V674Z1R6l"
+  },
+  {
+    "name": "Maná",
+    "city": "Guadalajara",
+    "genres": ["Rock", "Latin"],
+    "decades": ["80", "90", "00"],
+    "spotify": "7okwEbXzyT2VffBmyQBWLz"
+  },
+  {
+    "name": "Peso Pluma",
+    "city": "Guadalajara",
+    "genres": ["Latin"],
+    "decades": ["20"],
+    "spotify": "12GqGscKJx3aE4t07u7eVZ"
+  },
+  {
+    "name": "Chavela Vargas",
+    "city": "Mexico City",
+    "genres": ["Latin"],
+    "decades": ["60", "70", "90"],
+    "spotify": "0WC6O2ZzUcDYvcmt2mGh8c"
+  },
+  {
+    "name": "Café Tacvba",
+    "city": "Mexico City",
+    "genres": ["Rock", "Latin"],
+    "decades": ["90", "00"],
+    "spotify": "09xj0S68Y1OU1vHMCZAIvz"
+  },
+  {
+    "name": "Natalia Lafourcade",
+    "city": "Mexico City",
+    "genres": ["Latin"],
+    "decades": ["00", "10", "20"],
+    "spotify": "1hcdI2N1023RvSwLzTtdsp"
+  },
+  {
+    "name": "Selena",
+    "city": "Corpus Christi",
+    "genres": ["Latin", "Pop"],
+    "decades": ["80", "90"],
+    "spotify": "6IE6z7DcZIT4Ml3Fh5Ivch"
+  },
+  {
+    "name": "Caetano Veloso",
+    "city": "Salvador",
+    "genres": ["Latin"],
+    "decades": ["60", "70", "80"],
+    "spotify": "7HGNYPmbDrMkylWqeFCOIQ"
+  },
+  {
+    "name": "Gilberto Gil",
+    "city": "Salvador",
+    "genres": ["Latin"],
+    "decades": ["60", "70", "80"],
+    "spotify": "7oEkUINVIj1Nr3Wnj8tzqr"
+  },
+  {
+    "name": "Gal Costa",
+    "city": "Salvador",
+    "genres": ["Latin"],
+    "decades": ["60", "70", "80"],
+    "spotify": "1b8kpp4DUwt1hWaxTiWQhD"
+  },
+  {
+    "name": "João Gilberto",
+    "city": "Rio de Janeiro",
+    "genres": ["Latin", "Jazz and blues"],
+    "decades": ["50", "60", "70"],
+    "spotify": "77ZUbcdoU5KCPHNUl8bgQy"
+  },
+  {
+    "name": "Jorge Ben Jor",
+    "city": "Rio de Janeiro",
+    "genres": ["Latin", "Soul and funk"],
+    "decades": ["60", "70"],
+    "spotify": "5JYtpnUKxAzXfHEYpOeeit"
+  },
+  {
+    "name": "Anitta",
+    "city": "Rio de Janeiro",
+    "genres": ["Latin", "Pop"],
+    "decades": ["10", "20"],
+    "spotify": "7FNnA9vBm6EKceENgCGRMb"
+  },
+  {
+    "name": "Elis Regina",
+    "city": "Porto Alegre",
+    "genres": ["Latin"],
+    "decades": ["60", "70"],
+    "spotify": "0yFvXd36g5sNKYDi0Kkvl8"
+  },
+  {
+    "name": "Milton Nascimento",
+    "city": "Belo Horizonte",
+    "genres": ["Latin"],
+    "decades": ["60", "70", "80"],
+    "spotify": "3Bnq7jiU506HcPjRgQ43TM"
+  },
+  {
+    "name": "Sepultura",
+    "city": "Belo Horizonte",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "6JW8wliOEwaDZ231ZY7cf4"
+  },
+  {
+    "name": "Chico Science & Nação Zumbi",
+    "city": "Recife",
+    "genres": ["Rock", "Latin"],
+    "decades": ["90"],
+    "spotify": "4Va55p3P2P96lIgzntievo"
+  },
+  {
+    "name": "Racionais MC's",
+    "city": "São Paulo",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "29CQLw9uLWsl8Qkz9holfr"
+  },
+  {
+    "name": "Oscar D'León",
+    "city": "Caracas",
+    "genres": ["Latin"],
+    "decades": ["70", "80", "90"],
+    "spotify": "1c84wItoiAe1pEbpJMqUmQ"
+  },
+  {
+    "name": "Los Amigos Invisibles",
+    "city": "Caracas",
+    "genres": ["Latin", "Soul and funk"],
+    "decades": ["90", "00"],
+    "spotify": "5x3mrCTZmkoTXURN7pWdGN"
+  },
+  {
+    "name": "Jorge Drexler",
+    "city": "Montevideo",
+    "genres": ["Latin"],
+    "decades": ["90", "00", "10"],
+    "spotify": "4ssUf5gLb1GBLxi1BhPrVt"
+  },
+  {
+    "name": "Calle 13",
+    "city": "San Juan",
+    "genres": ["Hip hop", "Latin"],
+    "decades": ["00", "10"],
+    "spotify": "0yNSzH5nZmHzeE2xn6Xshb"
+  },
+  {
+    "name": "Nicola Cruz",
+    "city": "Quito",
+    "genres": ["Electronic"],
+    "decades": ["10", "20"],
+    "spotify": "0OltT51j3hIkgaDJqqPzDn"
+  },
+  {
+    "name": "Rosalía",
+    "city": "Barcelona",
+    "genres": ["Latin", "Pop"],
+    "decades": ["10", "20"],
+    "spotify": "7ltDVBr6mKbRvohxheJ9h1"
+  },
+  {
+    "name": "Paco de Lucía",
+    "city": "Algeciras",
+    "genres": ["Latin"],
+    "decades": ["60", "70", "80", "90"],
+    "spotify": "3h8OjAdgYXVRoMZ8jFd6Uw"
+  },
+  {
+    "name": "Gipsy Kings",
+    "city": "Arles",
+    "genres": ["Latin"],
+    "decades": ["80", "90"],
+    "spotify": "3jc496ljiyrS3ECrD7QiqL"
+  },
+  {
+    "name": "King Sunny Adé",
+    "city": "Lagos",
+    "genres": ["African pop"],
+    "decades": ["70", "80"],
+    "spotify": "0eatcjNWvGuDEPNnjgPNn1"
+  },
+  {
+    "name": "Tony Allen",
+    "city": "Lagos",
+    "genres": ["African pop", "Jazz and blues"],
+    "decades": ["70", "00", "10"],
+    "spotify": "6JpZEemWmunccsrHXFUOgi"
+  },
+  {
+    "name": "Tems",
+    "city": "Lagos",
+    "genres": ["African pop"],
+    "decades": ["20"],
+    "spotify": "687cZJR45JO7jhk1LHIbgq"
+  },
+  {
+    "name": "Rema",
+    "city": "Benin City",
+    "genres": ["African pop"],
+    "decades": ["10", "20"],
+    "spotify": "46pWGuE3dSwY3bMMXGBvVS"
+  },
+  {
+    "name": "Ebo Taylor",
+    "city": "Accra",
+    "genres": ["African pop"],
+    "decades": ["70", "80", "10"],
+    "spotify": "2gR0iQTVBPHDKiNn1Kq8HI"
+  },
+  {
+    "name": "Sarkodie",
+    "city": "Tema",
+    "genres": ["Hip hop", "African pop"],
+    "decades": ["10", "20"],
+    "spotify": "01DTVE3KmoPogPZaOvMqO8"
+  },
+  {
+    "name": "Salif Keita",
+    "city": "Bamako",
+    "genres": ["African pop"],
+    "decades": ["70", "80", "90", "00"],
+    "spotify": "0VVnWF3KNaa5O7ESohKhAx"
+  },
+  {
+    "name": "Oumou Sangaré",
+    "city": "Bamako",
+    "genres": ["African pop"],
+    "decades": ["90", "00", "10"],
+    "spotify": "65CKKZilbcSKkAPC9a5Mvh"
+  },
+  {
+    "name": "Amadou & Mariam",
+    "city": "Bamako",
+    "genres": ["African pop"],
+    "decades": ["90", "00", "10"],
+    "spotify": "3KH7WsR2JZQ94Ik8SyabU6"
+  },
+  {
+    "name": "Ali Farka Touré",
+    "city": "Niafunké",
+    "genres": ["African pop", "Jazz and blues"],
+    "decades": ["80", "90", "00"],
+    "spotify": "3mNygoyrEKLgo6sx0MzwOL"
+  },
+  {
+    "name": "Tinariwen",
+    "city": "Kidal",
+    "genres": ["African pop", "Rock"],
+    "decades": ["00", "10", "20"],
+    "spotify": "2sf2owtFSCvz2MLfxmNdkb"
+  },
+  {
+    "name": "Mdou Moctar",
+    "city": "Agadez",
+    "genres": ["African pop", "Rock"],
+    "decades": ["10", "20"],
+    "spotify": "48dgx7iGqLQ3E5KO3pzd94"
+  },
+  {
+    "name": "Mory Kanté",
+    "city": "Conakry",
+    "genres": ["African pop"],
+    "decades": ["80", "90"],
+    "spotify": "0roLSs1WqlurDniSZ1pttN"
+  },
+  {
+    "name": "Bembeya Jazz National",
+    "city": "Conakry",
+    "genres": ["African pop"],
+    "decades": ["60", "70"],
+    "spotify": "1OGuNbASgvINcHfDtrDnj3"
+  },
+  {
+    "name": "Alpha Blondy",
+    "city": "Abidjan",
+    "genres": ["Reggae", "African pop"],
+    "decades": ["80", "90", "00"],
+    "spotify": "41ekW4MXG59xJMXR8dX1OG"
+  },
+  {
+    "name": "Magic System",
+    "city": "Abidjan",
+    "genres": ["African pop"],
+    "decades": ["90", "00", "10"],
+    "spotify": "6MvRVq0CtpQQlwnIiszV8F"
+  },
+  {
+    "name": "Baaba Maal",
+    "city": "Podor",
+    "genres": ["African pop"],
+    "decades": ["80", "90", "00"],
+    "spotify": "49z6oAiD2RpyUf5yLJs7Nf"
+  },
+  {
+    "name": "Orchestra Baobab",
+    "city": "Dakar",
+    "genres": ["African pop"],
+    "decades": ["70", "80", "00"],
+    "spotify": "7xT0arvCDupDU1YYy0BNv9"
+  },
+  {
+    "name": "Cesária Évora",
+    "city": "Mindelo",
+    "genres": ["African pop"],
+    "decades": ["90", "00"],
+    "spotify": "0Nks3cFWU2a7rooAlFQYgn"
+  },
+  {
+    "name": "Manu Dibango",
+    "city": "Douala",
+    "genres": ["African pop", "Jazz and blues"],
+    "decades": ["70", "80"],
+    "spotify": "30UIjoCGuL3Fa5BOc3ayNW"
+  },
+  {
+    "name": "Angélique Kidjo",
+    "city": "Cotonou",
+    "genres": ["African pop"],
+    "decades": ["90", "00", "10"],
+    "spotify": "51qUDJb5AtQX6jIL4VJx6M"
+  },
+  {
+    "name": "Franco Luambo",
+    "city": "Kinshasa",
+    "genres": ["African pop"],
+    "decades": ["50", "60", "70", "80"],
+    "spotify": "4LfIeBRMY0ej1yImkWFqwx"
+  },
+  {
+    "name": "Papa Wemba",
+    "city": "Kinshasa",
+    "genres": ["African pop"],
+    "decades": ["70", "80", "90"],
+    "spotify": "6a4cdntqTPN10fph5A8zRQ"
+  },
+  {
+    "name": "Koffi Olomide",
+    "city": "Kinshasa",
+    "genres": ["African pop"],
+    "decades": ["80", "90", "00"],
+    "spotify": "7e14Bh8oZXNRmZxjhhTARb"
+  },
+  {
+    "name": "Bonga",
+    "city": "Luanda",
+    "genres": ["African pop"],
+    "decades": ["70", "80"],
+    "spotify": "0I6bdBR4Q7uoc3HI1OgI8C"
+  },
+  {
+    "name": "Hugh Masekela",
+    "city": "Johannesburg",
+    "genres": ["African pop", "Jazz and blues"],
+    "decades": ["60", "70", "80"],
+    "spotify": "1b3F5FI7TX4IWTNA4P1kWp"
+  },
+  {
+    "name": "Mahotella Queens",
+    "city": "Johannesburg",
+    "genres": ["African pop"],
+    "decades": ["60", "70", "80"],
+    "spotify": "2IUmEbKT6wvT8Jv7AEaMIA"
+  },
+  {
+    "name": "Lucky Dube",
+    "city": "Johannesburg",
+    "genres": ["Reggae"],
+    "decades": ["80", "90", "00"],
+    "spotify": "308gQ5eCBIiSAHmi9tqlJ6"
+  },
+  {
+    "name": "Tyla",
+    "city": "Johannesburg",
+    "genres": ["African pop", "Pop"],
+    "decades": ["20"],
+    "spotify": "3SozjO3Lat463tQICI9LcE"
+  },
+  {
+    "name": "Ladysmith Black Mambazo",
+    "city": "Ladysmith",
+    "genres": ["African pop"],
+    "decades": ["70", "80", "90"],
+    "spotify": "3FdLhnmXynPvZkbILPpB6d"
+  },
+  {
+    "name": "Abdullah Ibrahim",
+    "city": "Cape Town",
+    "genres": ["Jazz and blues"],
+    "decades": ["60", "70", "80"],
+    "spotify": "39mb0I6tdTcCXkeigvzxOJ"
+  },
+  {
+    "name": "Brenda Fassie",
+    "city": "Cape Town",
+    "genres": ["African pop"],
+    "decades": ["80", "90"],
+    "spotify": "07Pw9XQo0hIwtKRrBwo0Rl"
+  },
+  {
+    "name": "Thomas Mapfumo",
+    "city": "Harare",
+    "genres": ["African pop"],
+    "decades": ["70", "80", "90"],
+    "spotify": "4kfGq6bSxmsRIfwfqytM7o"
+  },
+  {
+    "name": "Oliver Mtukudzi",
+    "city": "Harare",
+    "genres": ["African pop"],
+    "decades": ["80", "90", "00"],
+    "spotify": "0HC2dfJHpORLT21AxEiTXJ"
+  },
+  {
+    "name": "Mulatu Astatke",
+    "city": "Addis Ababa",
+    "genres": ["African pop", "Jazz and blues"],
+    "decades": ["60", "70", "00"],
+    "spotify": "7HGFXtBhRq3g1Ma3nH4Rgv"
+  },
+  {
+    "name": "Mahmoud Ahmed",
+    "city": "Addis Ababa",
+    "genres": ["African pop"],
+    "decades": ["60", "70"],
+    "spotify": "1QrSgIS6RU4dgNPxLQMoha"
+  },
+  {
+    "name": "Sauti Sol",
+    "city": "Nairobi",
+    "genres": ["African pop"],
+    "decades": ["00", "10"],
+    "spotify": "4Rj9lQm9oSiMlirgpsM6eo"
+  },
+  {
+    "name": "Diamond Platnumz",
+    "city": "Dar es Salaam",
+    "genres": ["African pop"],
+    "decades": ["10", "20"],
+    "spotify": "3cAisWS37sGCCtRgWfvrod"
+  },
+  {
+    "name": "Khaled",
+    "city": "Oran",
+    "genres": ["African pop"],
+    "decades": ["80", "90"],
+    "spotify": "28ztjHIXceRRntmTUfnmUX"
+  },
+  {
+    "name": "Rachid Taha",
+    "city": "Oran",
+    "genres": ["African pop", "Rock"],
+    "decades": ["90", "00"],
+    "spotify": "2URqJkDiySO0FRiAUq75FV"
+  },
+  {
+    "name": "Umm Kulthum",
+    "city": "Cairo",
+    "genres": ["Pop"],
+    "decades": ["50", "60", "70"],
+    "spotify": "52lsD82iOqGtyfEMqWgk4f"
+  },
+  {
+    "name": "Amr Diab",
+    "city": "Cairo",
+    "genres": ["Pop"],
+    "decades": ["80", "90", "00", "10"],
+    "spotify": "5abSRg0xN1NV3gLbuvX24M"
+  },
+  {
+    "name": "Miles Davis",
+    "city": "New York",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60", "70", "80"],
+    "spotify": "0kbYTNQb4Pb1rPbbaF0pT4"
+  },
+  {
+    "name": "Ella Fitzgerald",
+    "city": "New York",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "5V0MlUE1Bft0mbLlND7FJz"
+  },
+  {
+    "name": "John Coltrane",
+    "city": "Philadelphia",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "2hGh5VOeeqimQFxqXvfCUf"
+  },
+  {
+    "name": "Sun Ra",
+    "city": "Philadelphia",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60", "70"],
+    "spotify": "0tIODqvzGUoEaK26rK4pvX"
+  },
+  {
+    "name": "Duke Ellington",
+    "city": "Washington DC",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "4F7Q5NV6h5TSwCainz8S5A"
+  },
+  {
+    "name": "Billie Holiday",
+    "city": "Baltimore",
+    "genres": ["Jazz and blues"],
+    "decades": ["50"],
+    "spotify": "1YzCsTRb22dQkh9lghPIrp"
+  },
+  {
+    "name": "Nina Simone",
+    "city": "Tryon",
+    "genres": ["Jazz and blues", "Soul and funk"],
+    "decades": ["50", "60", "70"],
+    "spotify": "7G1GBhoKtEPnP86X2PvEYO"
+  },
+  {
+    "name": "Charles Mingus",
+    "city": "Los Angeles",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "1W8TbFzNS15VwsempfY12H"
+  },
+  {
+    "name": "Kamasi Washington",
+    "city": "Los Angeles",
+    "genres": ["Jazz and blues"],
+    "decades": ["10", "20"],
+    "spotify": "6HQYnRM4OzToCYPpVBInuU"
+  },
+  {
+    "name": "Art Blakey",
+    "city": "Pittsburgh",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "6QQuESLtKhAOcLW2TeWC2t"
+  },
+  {
+    "name": "Dave Brubeck",
+    "city": "San Francisco",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "3kUKwTJdH8FuWzF8p6Dg9E"
+  },
+  {
+    "name": "Herbie Hancock",
+    "city": "Chicago",
+    "genres": ["Jazz and blues", "Soul and funk"],
+    "decades": ["60", "70", "80"],
+    "spotify": "2ZvrvbQNrHKwjT7qfGFFUW"
+  },
+  {
+    "name": "Howlin' Wolf",
+    "city": "Chicago",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "0Wxy5Qka8BN9crcFkiAxSR"
+  },
+  {
+    "name": "Buddy Guy",
+    "city": "Chicago",
+    "genres": ["Jazz and blues"],
+    "decades": ["60", "70", "90"],
+    "spotify": "2gCsNOpiBaMNh20jQ5prf0"
+  },
+  {
+    "name": "Alice Coltrane",
+    "city": "Detroit",
+    "genres": ["Jazz and blues"],
+    "decades": ["60", "70"],
+    "spotify": "0oKYiTD5CdNbrofRvM1dIr"
+  },
+  {
+    "name": "John Lee Hooker",
+    "city": "Detroit",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60", "80"],
+    "spotify": "1yNOfXGQNGjAynk77wv85x"
+  },
+  {
+    "name": "B.B. King",
+    "city": "Memphis",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60", "70", "80"],
+    "spotify": "5xLSa7l4IV1gsQfhAMvl0U"
+  },
+  {
+    "name": "Pat Metheny",
+    "city": "Kansas City",
+    "genres": ["Jazz and blues"],
+    "decades": ["70", "80", "90"],
+    "spotify": "3t58jfUhoMLYVO14XaUFLA"
+  },
+  {
+    "name": "Wynton Marsalis",
+    "city": "New Orleans",
+    "genres": ["Jazz and blues"],
+    "decades": ["80", "90"],
+    "spotify": "375zxMmh2cSgUzFFnva0O7"
+  },
+  {
+    "name": "Lightnin' Hopkins",
+    "city": "Houston",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "6EZzVXM2uDRPmnHWq9yPDE"
+  },
+  {
+    "name": "Stevie Ray Vaughan",
+    "city": "Austin",
+    "genres": ["Jazz and blues", "Rock"],
+    "decades": ["80"],
+    "spotify": "5fsDcuclIe8ZiBD5P787K1"
+  },
+  {
+    "name": "R. L. Burnside",
+    "city": "Holly Springs",
+    "genres": ["Jazz and blues"],
+    "decades": ["90", "00"],
+    "spotify": "2drMeidRg4jc07neGOL0Ip"
+  },
+  {
+    "name": "Oscar Peterson",
+    "city": "Montreal",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60", "70"],
+    "spotify": "6zkX5fhrSD4tdVOmimR9wB"
+  },
+  {
+    "name": "Jan Garbarek",
+    "city": "Oslo",
+    "genres": ["Jazz and blues"],
+    "decades": ["70", "80", "90"],
+    "spotify": "7MEyCD4G0Zl6kmikEAZsym"
+  },
+  {
+    "name": "Esbjörn Svensson Trio",
+    "city": "Stockholm",
+    "genres": ["Jazz and blues"],
+    "decades": ["90", "00"],
+    "spotify": "3HJzLaMbS0jMabxS3wttGk"
+  },
+  {
+    "name": "Tomasz Stańko",
+    "city": "Kraków",
+    "genres": ["Jazz and blues"],
+    "decades": ["70", "90", "00"],
+    "spotify": "65WFsTQhFYVqbovrVZAOd7"
+  },
+  {
+    "name": "Ryo Fukui",
+    "city": "Sapporo",
+    "genres": ["Jazz and blues"],
+    "decades": ["70"],
+    "spotify": "6xziHeYBcmC2TA0cXsFpZC"
+  },
+  {
+    "name": "Hiromi",
+    "city": "Hamamatsu",
+    "genres": ["Jazz and blues"],
+    "decades": ["00", "10", "20"],
+    "spotify": "7DeuppKQdCVhuWrzzCBBpc"
+  },
+  {
+    "name": "Nubya Garcia",
+    "city": "London",
+    "genres": ["Jazz and blues"],
+    "decades": ["10", "20"],
+    "spotify": "6O5k8LLRfDK8v9jj1GazAQ"
+  },
+  {
+    "name": "Ezra Collective",
+    "city": "London",
+    "genres": ["Jazz and blues"],
+    "decades": ["10", "20"],
+    "spotify": "5BRAUN0yN8557PLRZIr02W"
+  },
+  {
+    "name": "Peter Tosh",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["70", "80"],
+    "spotify": "0oea1hwGMfUxZbLxJc1XUN"
+  },
+  {
+    "name": "Jimmy Cliff",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["60", "70", "80"],
+    "spotify": "3rJ3m1tM6vUgiWLjfV8sRf"
+  },
+  {
+    "name": "Lee \"Scratch\" Perry",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["60", "70", "80"],
+    "spotify": "1TsG4AumsMt1Tcq2nHpov9"
+  },
+  {
+    "name": "King Tubby",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["70", "80"],
+    "spotify": "1AMMMSq3rJdZtFGnBXEkz7"
+  },
+  {
+    "name": "Gregory Isaacs",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["70", "80"],
+    "spotify": "6QHu71f8LLeT8n0GzfbYFc"
+  },
+  {
+    "name": "Dennis Brown",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["70", "80"],
+    "spotify": "0UmBaQJflaHddKtf1lrA6F"
+  },
+  {
+    "name": "Black Uhuru",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["70", "80"],
+    "spotify": "5keeQyPKYRxUCKDMECTXG3"
+  },
+  {
+    "name": "Sister Nancy",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["80"],
+    "spotify": "21pMSs2JHWwwy2kp1QIIVB"
+  },
+  {
+    "name": "Shabba Ranks",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["80", "90"],
+    "spotify": "3j7Sw80qzL2FJlryUhI3wG"
+  },
+  {
+    "name": "Buju Banton",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["90", "00"],
+    "spotify": "4wLAjfeqAsV66AocWNcowA"
+  },
+  {
+    "name": "Sean Paul",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["90", "00", "10"],
+    "spotify": "3Isy6kedDrgPYoTS1dazA9"
+  },
+  {
+    "name": "Damian Marley",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["00", "10"],
+    "spotify": "3QJzdZJYIAcoET1GcfpNGi"
+  },
+  {
+    "name": "Burning Spear",
+    "city": "Saint Ann's Bay",
+    "genres": ["Reggae"],
+    "decades": ["70", "80", "90"],
+    "spotify": "6qaKS0nzGP4hfjl4aFZmEU"
+  },
+  {
+    "name": "Chronixx",
+    "city": "Spanish Town",
+    "genres": ["Reggae"],
+    "decades": ["10", "20"],
+    "spotify": "2oZcMYiKpjaA2Et5mU3RPP"
+  },
+  {
+    "name": "Koffee",
+    "city": "Spanish Town",
+    "genres": ["Reggae"],
+    "decades": ["10", "20"],
+    "spotify": "1gWjcmBsveEYMxOZ0VRi32"
+  },
+  {
+    "name": "Steel Pulse",
+    "city": "Birmingham",
+    "genres": ["Reggae"],
+    "decades": ["70", "80"],
+    "spotify": "6UL7BodGc5iVmQGlMwHR0g"
+  },
+  {
+    "name": "UB40",
+    "city": "Birmingham",
+    "genres": ["Reggae"],
+    "decades": ["80", "90"],
+    "spotify": "69MEO1AADKg1IZrq2XLzo5"
+  },
+  {
+    "name": "The Specials",
+    "city": "Coventry",
+    "genres": ["Reggae", "Punk"],
+    "decades": ["70", "80"],
+    "spotify": "6xnvNmSzmeOE1bLKnYXKW3"
+  },
+  {
+    "name": "Linton Kwesi Johnson",
+    "city": "London",
+    "genres": ["Reggae"],
+    "decades": ["70", "80"],
+    "spotify": "0bvRYuXRvd14RYEE7c0PRW"
+  },
+  {
+    "name": "Mad Professor",
+    "city": "London",
+    "genres": ["Reggae", "Electronic"],
+    "decades": ["80", "90"],
+    "spotify": "3hbnUwHvxyFxeJ9veCzOE7"
+  },
+  {
+    "name": "Gentleman",
+    "city": "Cologne",
+    "genres": ["Reggae"],
+    "decades": ["00", "10"],
+    "spotify": "5tlNJfV9UIpgnbWmvUEFu7"
+  },
+  {
+    "name": "Sublime",
+    "city": "Long Beach",
+    "genres": ["Reggae", "Punk"],
+    "decades": ["90"],
+    "spotify": "0EdvGhlC1FkGItLOWQzG4J"
+  },
+  {
+    "name": "Natiruts",
+    "city": "Brasília",
+    "genres": ["Reggae"],
+    "decades": ["90", "00", "10"],
+    "spotify": "4PhdYoQGH8s1xee81dqQOO"
+  },
+  {
+    "name": "Fat Freddy's Drop",
+    "city": "Wellington",
+    "genres": ["Reggae", "Soul and funk"],
+    "decades": ["00", "10"],
+    "spotify": "32lo0J8u6KZJTwBOIBrdYS"
+  },
+  {
+    "name": "Kyu Sakamoto",
+    "city": "Tokyo",
+    "genres": ["Pop"],
+    "decades": ["60"],
+    "spotify": "3WKkjW8B7x5UZmfC9pnDmN"
+  },
+  {
+    "name": "Mariya Takeuchi",
+    "city": "Tokyo",
+    "genres": ["Pop"],
+    "decades": ["80"],
+    "spotify": "3WwGRA2o4Ux1RRMYaYDh7N"
+  },
+  {
+    "name": "Hikaru Utada",
+    "city": "Tokyo",
+    "genres": ["Pop"],
+    "decades": ["90", "00", "10", "20"],
+    "spotify": "7lbSsjYACZHn1MSDXPxNF2"
+  },
+  {
+    "name": "Ryuichi Sakamoto",
+    "city": "Tokyo",
+    "genres": ["Electronic"],
+    "decades": ["70", "80", "90", "00"],
+    "spotify": "1tcgfoMTT1szjUeaikxRjA"
+  },
+  {
+    "name": "Nujabes",
+    "city": "Tokyo",
+    "genres": ["Hip hop"],
+    "decades": ["00"],
+    "spotify": "3Rq3YOF9YG9YfCWD4D56RZ"
+  },
+  {
+    "name": "Perfume",
+    "city": "Hiroshima",
+    "genres": ["Pop", "Electronic"],
+    "decades": ["00", "10"],
+    "spotify": "2XMxWKPKCxoLkSdpCViCnr"
+  },
+  {
+    "name": "Shonen Knife",
+    "city": "Osaka",
+    "genres": ["Punk"],
+    "decades": ["80", "90", "00"],
+    "spotify": "4ukJlDdlvuQOHZdD2NVsFD"
+  },
+  {
+    "name": "Epik High",
+    "city": "Seoul",
+    "genres": ["Hip hop"],
+    "decades": ["00", "10", "20"],
+    "spotify": "5snNHNlYT2UrtZo5HCJkiw"
+  },
+  {
+    "name": "IU",
+    "city": "Seoul",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "3HqSLMAZ3g3d5poNaI7GOU"
+  },
+  {
+    "name": "Teresa Teng",
+    "city": "Taipei",
+    "genres": ["Pop"],
+    "decades": ["70", "80"],
+    "spotify": "3ienC90A5I1X3irDyQoqWZ"
+  },
+  {
+    "name": "Jay Chou",
+    "city": "Taipei",
+    "genres": ["Pop"],
+    "decades": ["00", "10", "20"],
+    "spotify": "2elBjNSdBE2Y3f0j1mjrql"
+  },
+  {
+    "name": "Leslie Cheung",
+    "city": "Hong Kong",
+    "genres": ["Pop"],
+    "decades": ["80", "90"],
+    "spotify": "2g0QLUYku8AuPVK2udRV7i"
+  },
+  {
+    "name": "Faye Wong",
+    "city": "Beijing",
+    "genres": ["Pop"],
+    "decades": ["90", "00"],
+    "spotify": "3df3XLKuqTQ6iOSmi0K3Wp"
+  },
+  {
+    "name": "Cui Jian",
+    "city": "Beijing",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "1cUYiXxia1CUsYP51gsDeh"
+  },
+  {
+    "name": "The Hu",
+    "city": "Ulaanbaatar",
+    "genres": ["Rock"],
+    "decades": ["10", "20"],
+    "spotify": "0b2B3PwcYzQAhuJacmcYgc"
+  },
+  {
+    "name": "Sinn Sisamouth",
+    "city": "Phnom Penh",
+    "genres": ["Pop"],
+    "decades": ["50", "60", "70"],
+    "spotify": "5Vp49PDKCSLwmRI1qhb0oa"
+  },
+  {
+    "name": "Ros Serey Sothea",
+    "city": "Phnom Penh",
+    "genres": ["Pop", "Rock"],
+    "decades": ["60", "70"],
+    "spotify": "6aBWAoJJ2F6HD6mTr2aLZ0"
+  },
+  {
+    "name": "Carabao",
+    "city": "Bangkok",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "1LCwH85p61LDPxSg2uWUL9"
+  },
+  {
+    "name": "P. Ramlee",
+    "city": "George Town",
+    "genres": ["Pop"],
+    "decades": ["50", "60"],
+    "spotify": "26K7JxKTCD6kVOMNO3LdvD"
+  },
+  {
+    "name": "Siti Nurhaliza",
+    "city": "Kuala Lumpur",
+    "genres": ["Pop"],
+    "decades": ["90", "00"],
+    "spotify": "5d0bxRte3J74ZXyEGRL8uU"
+  },
+  {
+    "name": "Eraserheads",
+    "city": "Manila",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "7374lH6kwx9uQATYQ9H3Cp"
+  },
+  {
+    "name": "Lata Mangeshkar",
+    "city": "Mumbai",
+    "genres": ["Pop"],
+    "decades": ["50", "60", "70", "80"],
+    "spotify": "61JrslREXq98hurYL2hYoc"
+  },
+  {
+    "name": "Kishore Kumar",
+    "city": "Mumbai",
+    "genres": ["Pop"],
+    "decades": ["50", "60", "70", "80"],
+    "spotify": "0GF4shudTAFv8ak9eWdd4Y"
+  },
+  {
+    "name": "A. R. Rahman",
+    "city": "Chennai",
+    "genres": ["Pop"],
+    "decades": ["90", "00", "10"],
+    "spotify": "1mYsTxnqsietFxj1OgoGbG"
+  },
+  {
+    "name": "Nusrat Fateh Ali Khan",
+    "city": "Faisalabad",
+    "genres": ["Pop"],
+    "decades": ["80", "90"],
+    "spotify": "5HcunTidTUrOaf8V0iJcvl"
+  },
+  {
+    "name": "Nazia Hassan",
+    "city": "Karachi",
+    "genres": ["Pop", "Electronic"],
+    "decades": ["80"],
+    "spotify": "5hW7KULTxMzCDnqaV7LASR"
+  },
+  {
+    "name": "Googoosh",
+    "city": "Tehran",
+    "genres": ["Pop"],
+    "decades": ["70"],
+    "spotify": "07L6XZ7QaTsZLP8jwLoFgY"
+  },
+  {
+    "name": "Ofra Haza",
+    "city": "Tel Aviv",
+    "genres": ["Pop"],
+    "decades": ["80", "90"],
+    "spotify": "6tOL5L1TlmBLdFMeEoXgae"
+  },
+  {
+    "name": "Barış Manço",
+    "city": "Istanbul",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "3eVuump9qyK0YCQQo4mKbc"
+  },
+  {
+    "name": "Selda Bağcan",
+    "city": "Istanbul",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "2NGRETzxjeN4b9o3OGY6Yn"
+  },
+  {
+    "name": "Tarkan",
+    "city": "Istanbul",
+    "genres": ["Pop"],
+    "decades": ["90", "00"],
+    "spotify": "2yMN0IP20GOaN6q0p0zL5k"
+  },
+  {
+    "name": "Amália Rodrigues",
+    "city": "Lisbon",
+    "genres": ["Pop"],
+    "decades": ["50", "60", "70"],
+    "spotify": "0DBF33ctUe4yhxKP3eTcCt"
+  },
+  {
+    "name": "Édith Piaf",
+    "city": "Paris",
+    "genres": ["Pop"],
+    "decades": ["50", "60"],
+    "spotify": "1WPcVNert9hn7mHsPKDn7j"
+  },
+  {
+    "name": "Serge Gainsbourg",
+    "city": "Paris",
+    "genres": ["Pop"],
+    "decades": ["60", "70", "80"],
+    "spotify": "01C9OoXDvCKkGcf735Tcfo"
+  },
+  {
+    "name": "Françoise Hardy",
+    "city": "Paris",
+    "genres": ["Pop"],
+    "decades": ["60", "70"],
+    "spotify": "7x3f7c0fBanNlQwpx1255g"
+  },
+  {
+    "name": "MC Solaar",
+    "city": "Paris",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "3nU8TSIICYDbUqRpJISTRE"
+  },
+  {
+    "name": "IAM",
+    "city": "Marseille",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "56Q6weEROZ1RsVrTak8Bm7"
+  },
+  {
+    "name": "Jean-Michel Jarre",
+    "city": "Lyon",
+    "genres": ["Electronic"],
+    "decades": ["70", "80", "90"],
+    "spotify": "5MhLmv7GgyjbxGqiIGasvT"
+  },
+  {
+    "name": "Air",
+    "city": "Versailles",
+    "genres": ["Electronic"],
+    "decades": ["90", "00"],
+    "spotify": "1P6U1dCeHxPui5pIrGmndZ"
+  },
+  {
+    "name": "Gojira",
+    "city": "Bayonne",
+    "genres": ["Rock"],
+    "decades": ["00", "10", "20"],
+    "spotify": "0GDGKpJFhVpcjIGF8N6Ewt"
+  },
+  {
+    "name": "Jacques Brel",
+    "city": "Brussels",
+    "genres": ["Pop"],
+    "decades": ["50", "60"],
+    "spotify": "4RN2vlFWepLa46qQIU2PHs"
+  },
+  {
+    "name": "Stromae",
+    "city": "Brussels",
+    "genres": ["Pop", "Electronic"],
+    "decades": ["00", "10", "20"],
+    "spotify": "5j4HeCoUlzhfWtjAfM1acR"
+  },
+  {
+    "name": "Shocking Blue",
+    "city": "The Hague",
+    "genres": ["Rock"],
+    "decades": ["60", "70"],
+    "spotify": "5WimOFbBnCU5wI6t5PPpEk"
+  },
+  {
+    "name": "Altın Gün",
+    "city": "Amsterdam",
+    "genres": ["Rock"],
+    "decades": ["10", "20"],
+    "spotify": "37PL04N8kBWWW69jdrMMWT"
+  },
+  {
+    "name": "Tangerine Dream",
+    "city": "Berlin",
+    "genres": ["Electronic"],
+    "decades": ["70", "80"],
+    "spotify": "1BGN1IdyiSR0ZYrkoKNchl"
+  },
+  {
+    "name": "Rammstein",
+    "city": "Berlin",
+    "genres": ["Rock"],
+    "decades": ["90", "00", "10"],
+    "spotify": "6wWVKhxIU2cEi0K81v7HvP"
+  },
+  {
+    "name": "Can",
+    "city": "Cologne",
+    "genres": ["Rock"],
+    "decades": ["60", "70"],
+    "spotify": "4l8xPGtl6DHR2uvunqrl8r"
+  },
+  {
+    "name": "Scorpions",
+    "city": "Hanover",
+    "genres": ["Rock"],
+    "decades": ["70", "80", "90"],
+    "spotify": "27T030eWyCQRmDyuvr1kxY"
+  },
+  {
+    "name": "Giorgio Moroder",
+    "city": "Ortisei",
+    "genres": ["Electronic"],
+    "decades": ["70", "80"],
+    "spotify": "6jU2Tt13MmXYk0ZBv1KmfO"
+  },
+  {
+    "name": "Falco",
+    "city": "Vienna",
+    "genres": ["Pop"],
+    "decades": ["80"],
+    "spotify": "0hLd40hVpRDGENe4KGZLnW"
+  },
+  {
+    "name": "Mina",
+    "city": "Cremona",
+    "genres": ["Pop"],
+    "decades": ["60", "70"],
+    "spotify": "3HL1CyOnDLFJo1Rr8YBlKy"
+  },
+  {
+    "name": "Domenico Modugno",
+    "city": "Polignano a Mare",
+    "genres": ["Pop"],
+    "decades": ["50", "60"],
+    "spotify": "4llklDtTTyMYMY2LfFOkTI"
+  },
+  {
+    "name": "Måneskin",
+    "city": "Rome",
+    "genres": ["Rock"],
+    "decades": ["10", "20"],
+    "spotify": "0lAWpj5szCSwM4rUMHYmrr"
+  },
+  {
+    "name": "Nana Mouskouri",
+    "city": "Athens, Greece",
+    "genres": ["Pop"],
+    "decades": ["60", "70", "80"],
+    "spotify": "6p7iFdv6Wn9iaS7AwVLvod"
+  },
+  {
+    "name": "Vangelis",
+    "city": "Athens, Greece",
+    "genres": ["Electronic"],
+    "decades": ["70", "80"],
+    "spotify": "4P70aqttdpJ9vuYFDmf7f6"
+  },
+  {
+    "name": "Bijelo Dugme",
+    "city": "Sarajevo",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "6YrXP3uxNWpENU4zWRUSVx"
+  },
+  {
+    "name": "Laibach",
+    "city": "Trbovlje",
+    "genres": ["Electronic"],
+    "decades": ["80", "90"],
+    "spotify": "7l4LQfvN4yz8zbK4WY0AAg"
+  },
+  {
+    "name": "The Plastic People of the Universe",
+    "city": "Prague",
+    "genres": ["Rock"],
+    "decades": ["70"],
+    "spotify": "08o3tljcXO1Fj1dArg8gyi"
+  },
+  {
+    "name": "Czesław Niemen",
+    "city": "Warsaw",
+    "genres": ["Rock"],
+    "decades": ["60", "70"],
+    "spotify": "6VDUKPL50LjK2upB0R3SXE"
+  },
+  {
+    "name": "Okean Elzy",
+    "city": "Lviv",
+    "genres": ["Rock"],
+    "decades": ["90", "00", "10", "20"],
+    "spotify": "6NTzEgUmN1PIBIYEHhf1kS"
+  },
+  {
+    "name": "Molchat Doma",
+    "city": "Minsk",
+    "genres": ["Electronic"],
+    "decades": ["10", "20"],
+    "spotify": "1nVq0hKIVReeaiB3xJgKf0"
+  },
+  {
+    "name": "Kino",
+    "city": "Saint Petersburg",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "2jkl2xJVm71azWAgZKyf42"
+  },
+  {
+    "name": "Alla Pugacheva",
+    "city": "Moscow",
+    "genres": ["Pop"],
+    "decades": ["70", "80", "90"],
+    "spotify": "7lyhSLlB5fWJmU5eB6k84L"
+  },
+  {
+    "name": "Nina Kraviz",
+    "city": "Irkutsk",
+    "genres": ["Electronic"],
+    "decades": ["10", "20"],
+    "spotify": "1oZmFNkGAT93yD1xX4vTRE"
+  },
+  {
+    "name": "Nightwish",
+    "city": "Kitee",
+    "genres": ["Rock"],
+    "decades": ["90", "00", "10"],
+    "spotify": "2NPduAUeLVsfIauhRwuft1"
+  },
+  {
+    "name": "A-ha",
+    "city": "Oslo",
+    "genres": ["Pop"],
+    "decades": ["80", "90"],
+    "spotify": "2jzc5TC5TVFLXQlBNiIUzE"
+  },
+  {
+    "name": "Röyksopp",
+    "city": "Tromsø",
+    "genres": ["Electronic"],
+    "decades": ["00", "10"],
+    "spotify": "5nPOO9iTcrs9k6yFffPxjH"
+  },
+  {
+    "name": "Aqua",
+    "city": "Copenhagen",
+    "genres": ["Pop"],
+    "decades": ["90"],
+    "spotify": "6kBjAFKyd0he7LiA5GQ3Gz"
+  },
+  {
+    "name": "Refused",
+    "city": "Umeå",
+    "genres": ["Punk"],
+    "decades": ["90", "10"],
+    "spotify": "5sdxGvwxI1TkTA6Pu2jnTb"
+  },
+  {
+    "name": "Sigur Rós",
+    "city": "Reykjavík",
+    "genres": ["Rock"],
+    "decades": ["90", "00", "10"],
+    "spotify": "6UUrUCIZtQeOf8tC0WuzRy"
+  },
+  {
+    "name": "Enya",
+    "city": "Gweedore",
+    "genres": ["Pop"],
+    "decades": ["80", "90", "00"],
+    "spotify": "6uothxMWeLWIhsGeF7cyo4"
+  },
+  {
+    "name": "The Cranberries",
+    "city": "Limerick",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "7t0rwkOPGlDPEhaOcVtOt9"
+  },
+  {
+    "name": "Franz Ferdinand",
+    "city": "Glasgow",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "0XNa1vTidXlvJ2gHSsRi4A"
+  },
+  {
+    "name": "Boards of Canada",
+    "city": "Edinburgh",
+    "genres": ["Electronic"],
+    "decades": ["90", "00", "10"],
+    "spotify": "2VAvhf61GgLYmC6C8anyX1"
+  },
+  {
+    "name": "Shirley Bassey",
+    "city": "Cardiff",
+    "genres": ["Pop"],
+    "decades": ["50", "60", "70"],
+    "spotify": "090VebphoycdEyH165iMqc"
+  },
+  {
+    "name": "Manic Street Preachers",
+    "city": "Blackwood",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "2uH0RyPcX7fnCcT90HFDQX"
+  },
+  {
+    "name": "Aphex Twin",
+    "city": "Redruth",
+    "genres": ["Electronic"],
+    "decades": ["90", "00", "10"],
+    "spotify": "6kBDZFXuLrZgHnvmPu9NsG"
+  },
+  {
+    "name": "Depeche Mode",
+    "city": "Basildon",
+    "genres": ["Electronic"],
+    "decades": ["80", "90", "00"],
+    "spotify": "762310PdDnwsDxAQxzQkfX"
+  },
+  {
+    "name": "Radiohead",
+    "city": "Oxford",
+    "genres": ["Rock"],
+    "decades": ["90", "00", "10"],
+    "spotify": "4Z8W4fKeB5YxbusRsdQVPb"
+  },
+  {
+    "name": "Kylie Minogue",
+    "city": "Melbourne",
+    "genres": ["Pop"],
+    "decades": ["80", "90", "00", "10", "20"],
+    "spotify": "4RVnAU35WRWra6OZ3CbbMA"
+  },
+  {
+    "name": "Nick Cave and the Bad Seeds",
+    "city": "Melbourne",
+    "genres": ["Rock"],
+    "decades": ["80", "90", "00", "10"],
+    "spotify": "4UXJsSlnKd7ltsrHebV79Q"
+  },
+  {
+    "name": "King Gizzard & the Lizard Wizard",
+    "city": "Melbourne",
+    "genres": ["Rock"],
+    "decades": ["10", "20"],
+    "spotify": "6XYvaoDGE0VmRt83Jss9Sn"
+  },
+  {
+    "name": "Hiatus Kaiyote",
+    "city": "Melbourne",
+    "genres": ["Soul and funk"],
+    "decades": ["10", "20"],
+    "spotify": "43JlwunhXm1oqdKyOa2Z9Y"
+  },
+  {
+    "name": "Hilltop Hoods",
+    "city": "Adelaide",
+    "genres": ["Hip hop"],
+    "decades": ["00", "10", "20"],
+    "spotify": "7dlqUnjoF2U2DkNDMhcgG4"
+  },
+  {
+    "name": "Slim Dusty",
+    "city": "Kempsey",
+    "genres": ["Country"],
+    "decades": ["50", "60", "70", "80"],
+    "spotify": "0M4w6wFmaVFmP4lIndnEU5"
+  },
+  {
+    "name": "Midnight Oil",
+    "city": "Sydney",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "72KyoXzp0NOQij6OcmZUxk"
+  },
+  {
+    "name": "Flume",
+    "city": "Sydney",
+    "genres": ["Electronic"],
+    "decades": ["10", "20"],
+    "spotify": "6nxWCVXbOlEVRexSbLsTer"
+  },
+  {
+    "name": "Yothu Yindi",
+    "city": "Yirrkala",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "5sHPYevv4ykaH79HIHqBDP"
+  },
+  {
+    "name": "Gurrumul",
+    "city": "Galiwin'ku",
+    "genres": ["Pop"],
+    "decades": ["00", "10"],
+    "spotify": "41U5QueLMyYyJ3Hoe4kKX4"
+  },
+  {
+    "name": "Lorde",
+    "city": "Auckland",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "163tK9Wjr9P9DmM0AVK7lm"
+  },
+  {
+    "name": "The Clean",
+    "city": "Dunedin",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "6LRmgzRManplPQghd2BMqz"
+  },
+  {
+    "name": "Buddy Holly",
+    "city": "Lubbock",
+    "genres": ["Rock"],
+    "decades": ["50"],
+    "spotify": "3wYyutjgII8LJVVOLrGI0D"
+  },
+  {
+    "name": "Little Richard",
+    "city": "Macon",
+    "genres": ["Rock", "Soul and funk"],
+    "decades": ["50"],
+    "spotify": "4xls23Ye9WR9yy3yYMpAMm"
+  },
+  {
+    "name": "Fats Domino",
+    "city": "New Orleans",
+    "genres": ["Rock", "Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "09C0xjtosNAIXP36wTnWxd"
+  },
+  {
+    "name": "Ritchie Valens",
+    "city": "Los Angeles",
+    "genres": ["Rock", "Latin"],
+    "decades": ["50"],
+    "spotify": "5Y9xEAGW4GwGJgbiI6W85P"
+  },
+  {
+    "name": "Santana",
+    "city": "San Francisco",
+    "genres": ["Rock", "Latin"],
+    "decades": ["60", "70", "90"],
+    "spotify": "6GI52t8N5F02MxU0g5U69P"
+  },
+  {
+    "name": "Sly and the Family Stone",
+    "city": "San Francisco",
+    "genres": ["Soul and funk"],
+    "decades": ["60", "70"],
+    "spotify": "5m8H6zSadhu1j9Yi04VLqD"
+  },
+  {
+    "name": "Jimi Hendrix",
+    "city": "Seattle",
+    "genres": ["Rock"],
+    "decades": ["60"],
+    "spotify": "776Uo845nYHJpNaStv1Ds4"
+  },
+  {
+    "name": "Marvin Gaye",
+    "city": "Detroit",
+    "genres": ["Soul and funk"],
+    "decades": ["60", "70", "80"],
+    "spotify": "3koiLjNrgRTNbOwViDipeA"
+  },
+  {
+    "name": "Sam Cooke",
+    "city": "Chicago",
+    "genres": ["Soul and funk"],
+    "decades": ["50", "60"],
+    "spotify": "6hnWRPzGGKiapVX1UCdEAC"
+  },
+  {
+    "name": "Curtis Mayfield",
+    "city": "Chicago",
+    "genres": ["Soul and funk"],
+    "decades": ["60", "70"],
+    "spotify": "2AV6XDIs32ofIJhkkDevjm"
+  },
+  {
+    "name": "Earth, Wind & Fire",
+    "city": "Chicago",
+    "genres": ["Soul and funk"],
+    "decades": ["70", "80"],
+    "spotify": "4QQgXkCYTt3BlENzhyNETg"
+  },
+  {
+    "name": "Isaac Hayes",
+    "city": "Memphis",
+    "genres": ["Soul and funk"],
+    "decades": ["60", "70"],
+    "spotify": "3IKV7o6WPphDB7cCWXaG3E"
+  },
+  {
+    "name": "Chic",
+    "city": "New York",
+    "genres": ["Soul and funk"],
+    "decades": ["70", "80"],
+    "spotify": "0Xf8oDAJYd2D0k3NLI19OV"
+  },
+  {
+    "name": "Donna Summer",
+    "city": "Boston",
+    "genres": ["Pop", "Electronic"],
+    "decades": ["70", "80"],
+    "spotify": "2eogQKWWoohI3BSnoG7E2U"
+  },
+  {
+    "name": "Michael Jackson",
+    "city": "Gary",
+    "genres": ["Pop", "Soul and funk"],
+    "decades": ["70", "80", "90"],
+    "spotify": "3fMbdgg4jU18AjLCKBhRSm"
+  },
+  {
+    "name": "Whitney Houston",
+    "city": "Newark",
+    "genres": ["Pop", "Soul and funk"],
+    "decades": ["80", "90"],
+    "spotify": "6XpaIBNiVzIetEPCWDvAFP"
+  },
+  {
+    "name": "Madonna",
+    "city": "New York",
+    "genres": ["Pop"],
+    "decades": ["80", "90", "00"],
+    "spotify": "6tbjWDEIzxoDsBA1FuhfPW"
+  },
+  {
+    "name": "Beyoncé",
+    "city": "Houston",
+    "genres": ["Pop", "Soul and funk"],
+    "decades": ["00", "10", "20"],
+    "spotify": "6vWDO969PvNqNYHIOW5v0m"
+  },
+  {
+    "name": "Taylor Swift",
+    "city": "Nashville",
+    "genres": ["Pop", "Country"],
+    "decades": ["00", "10", "20"],
+    "spotify": "06HL4z0CvFAxyc27GXpf02"
+  },
+  {
+    "name": "Billie Eilish",
+    "city": "Los Angeles",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "6qqNVTkY8uBg9cP3Jd7DAH"
+  },
+  {
+    "name": "Erykah Badu",
+    "city": "Dallas",
+    "genres": ["Soul and funk"],
+    "decades": ["90", "00", "10"],
+    "spotify": "7IfculRW2WXyzNQ8djX8WX"
+  },
+  {
+    "name": "D'Angelo",
+    "city": "Richmond",
+    "genres": ["Soul and funk"],
+    "decades": ["90", "00", "10"],
+    "spotify": "336vr2M3Va0FjyvB55lJEd"
+  },
+  {
+    "name": "Khruangbin",
+    "city": "Houston",
+    "genres": ["Soul and funk"],
+    "decades": ["10", "20"],
+    "spotify": "2mVVjNmdjXZZDvhgQWiakk"
+  },
+  {
+    "name": "Grandmaster Flash and the Furious Five",
+    "city": "New York",
+    "genres": ["Hip hop"],
+    "decades": ["80"],
+    "spotify": "5hQCwevTf03u1rECrRMeop"
+  },
+  {
+    "name": "The Sugarhill Gang",
+    "city": "Englewood",
+    "genres": ["Hip hop"],
+    "decades": ["70", "80"],
+    "spotify": "7zliF6Q946WznVk3ZMYhZX"
+  },
+  {
+    "name": "A Tribe Called Quest",
+    "city": "New York",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "09hVIj6vWgoCDtT03h8ZCa"
+  },
+  {
+    "name": "Leonard Cohen",
+    "city": "Montreal",
+    "genres": ["Rock"],
+    "decades": ["60", "70", "80"],
+    "spotify": "5l8VQNuIg0turYE1VtM9zV"
+  },
+  {
+    "name": "Arcade Fire",
+    "city": "Montreal",
+    "genres": ["Rock"],
+    "decades": ["00", "10", "20"],
+    "spotify": "3kjuyTCjPG1WMFCiyc5IuB"
+  },
+  {
+    "name": "Rush",
+    "city": "Toronto",
+    "genres": ["Rock"],
+    "decades": ["70", "80", "90"],
+    "spotify": "2Hkut4rAAyrQxRdof7FVJq"
+  },
+  {
+    "name": "Neil Young",
+    "city": "Winnipeg",
+    "genres": ["Rock"],
+    "decades": ["60", "70", "90"],
+    "spotify": "6v8FB84lnmJs434UJf2Mrm"
+  },
+  {
+    "name": "Joni Mitchell",
+    "city": "Saskatoon",
+    "genres": ["Rock", "Pop"],
+    "decades": ["60", "70"],
+    "spotify": "5hW4L92KnC6dX9t7tYM4Ve"
+  },
+  {
+    "name": "Shania Twain",
+    "city": "Timmins",
+    "genres": ["Country", "Pop"],
+    "decades": ["90", "00"],
+    "spotify": "5e4Dhzv426EvQe3aDb64jL"
+  },
+  {
+    "name": "The Tragically Hip",
+    "city": "Kingston, Ontario",
+    "genres": ["Rock"],
+    "decades": ["80", "90", "00"],
+    "spotify": "0YMeriqrS3zgsX24nfY0F0"
+  },
+  {
+    "name": "Rihanna",
+    "city": "Bridgetown",
+    "genres": ["Pop"],
+    "decades": ["00", "10"],
+    "spotify": "5pKCCKE2ajJHZ9KAiaK11H"
+  },
+  {
+    "name": "Television",
+    "city": "New York",
+    "genres": ["Punk", "Rock"],
+    "decades": ["70"],
+    "spotify": "0S7Zur2g8YhqlzqtlYStli"
+  },
+  {
+    "name": "New York Dolls",
+    "city": "New York",
+    "genres": ["Punk", "Rock"],
+    "decades": ["70"],
+    "spotify": "0WhGV9lzljq2QKJ8ipw6jx"
+  },
+  {
+    "name": "Richard Hell",
+    "city": "New York",
+    "genres": ["Punk"],
+    "decades": ["70", "80"],
+    "spotify": "121Q6oslYCMBYZHhOFL1RB"
+  },
+  {
+    "name": "Talking Heads",
+    "city": "New York",
+    "genres": ["Rock", "Punk"],
+    "decades": ["70", "80"],
+    "spotify": "2x9SpqnPi8rlE9pjHBwmSC"
+  },
+  {
+    "name": "Agnostic Front",
+    "city": "New York",
+    "genres": ["Punk"],
+    "decades": ["80", "90"],
+    "spotify": "3zDvanHxaETiHltPkKKYhT"
+  },
+  {
+    "name": "Misfits",
+    "city": "Lodi",
+    "genres": ["Punk"],
+    "decades": ["70", "80"],
+    "spotify": "1cXi8ALPQCBHZbf0EgP4Ey"
+  },
+  {
+    "name": "The Dictators",
+    "city": "New York",
+    "genres": ["Punk"],
+    "decades": ["70"],
+    "spotify": "2Ohpu0UE5PFDgfhUxEi0Fy"
+  },
+  {
+    "name": "Dead Boys",
+    "city": "Cleveland",
+    "genres": ["Punk"],
+    "decades": ["70"],
+    "spotify": "4RjtLUZNqLtMpRKIOaVokc"
+  },
+  {
+    "name": "Pere Ubu",
+    "city": "Cleveland",
+    "genres": ["Punk", "Rock"],
+    "decades": ["70", "80"],
+    "spotify": "3V4FPipSnuYjtHnnAw9cZd"
+  },
+  {
+    "name": "Devo",
+    "city": "Akron",
+    "genres": ["Punk", "Electronic"],
+    "decades": ["70", "80"],
+    "spotify": "0UKfenbZb15sqhfPC6zbt3"
+  },
+  {
+    "name": "Germs",
+    "city": "Los Angeles",
+    "genres": ["Punk"],
+    "decades": ["70"],
+    "spotify": "39zgKjGWsiZzJ9h6gbrPFY"
+  },
+  {
+    "name": "X",
+    "city": "Los Angeles",
+    "genres": ["Punk"],
+    "decades": ["70", "80"],
+    "spotify": "54NqjhP2rT524Mi2GicG4K"
+  },
+  {
+    "name": "Circle Jerks",
+    "city": "Los Angeles",
+    "genres": ["Punk"],
+    "decades": ["80"],
+    "spotify": "4ubY8RYfXkcEqgjEMDuLYl"
+  },
+  {
+    "name": "Descendents",
+    "city": "Manhattan Beach",
+    "genres": ["Punk"],
+    "decades": ["80", "90"],
+    "spotify": "1FGH4Bh7g9W6V4fUcKZWp5"
+  },
+  {
+    "name": "Bad Religion",
+    "city": "Los Angeles",
+    "genres": ["Punk"],
+    "decades": ["80", "90", "00"],
+    "spotify": "2yJwXpWAQOOl5XFzbCxLs9"
+  },
+  {
+    "name": "Social Distortion",
+    "city": "Fullerton",
+    "genres": ["Punk"],
+    "decades": ["80", "90"],
+    "spotify": "16nn7kCHPWIB6uK09GQCNI"
+  },
+  {
+    "name": "The Offspring",
+    "city": "Garden Grove",
+    "genres": ["Punk"],
+    "decades": ["90", "00"],
+    "spotify": "5LfGQac0EIXyAN8aUwmNAQ"
+  },
+  {
+    "name": "NOFX",
+    "city": "Los Angeles",
+    "genres": ["Punk"],
+    "decades": ["90", "00"],
+    "spotify": "4S2yOnmsWW97dT87yVoaSZ"
+  },
+  {
+    "name": "Blink-182",
+    "city": "San Diego",
+    "genres": ["Punk"],
+    "decades": ["90", "00"],
+    "spotify": "6FBDaR13swtiWwGhX1WQsP"
+  },
+  {
+    "name": "Rancid",
+    "city": "Berkeley",
+    "genres": ["Punk"],
+    "decades": ["90", "00"],
+    "spotify": "6xTk3EK5T9UzudENVvu9YB"
+  },
+  {
+    "name": "Bikini Kill",
+    "city": "Olympia",
+    "genres": ["Punk"],
+    "decades": ["90"],
+    "spotify": "0gvHPdYxlU94W7V5MSIlFe"
+  },
+  {
+    "name": "Sleater-Kinney",
+    "city": "Olympia",
+    "genres": ["Punk", "Rock"],
+    "decades": ["90", "00"],
+    "spotify": "4wLIbcoqmqI4WZHDiBxeCB"
+  },
+  {
+    "name": "Fugazi",
+    "city": "Washington DC",
+    "genres": ["Punk"],
+    "decades": ["80", "90"],
+    "spotify": "62sC6lUEWRjbFqXpMmOk4G"
+  },
+  {
+    "name": "Hüsker Dü",
+    "city": "Minneapolis",
+    "genres": ["Punk"],
+    "decades": ["80"],
+    "spotify": "16bN8mhtDFdegWbg0z3s10"
+  },
+  {
+    "name": "The Replacements",
+    "city": "Minneapolis",
+    "genres": ["Punk", "Rock"],
+    "decades": ["80"],
+    "spotify": "4WPY0N74T3KUja57xMQTZ3"
+  },
+  {
+    "name": "Dropkick Murphys",
+    "city": "Boston",
+    "genres": ["Punk"],
+    "decades": ["90", "00"],
+    "spotify": "7w9jdhcgHNdiPeNPUoFSlx"
+  },
+  {
+    "name": "Rise Against",
+    "city": "Chicago",
+    "genres": ["Punk"],
+    "decades": ["00", "10"],
+    "spotify": "6Wr3hh341P84m3EI8qdn9O"
+  },
+  {
+    "name": "Against Me!",
+    "city": "Gainesville",
+    "genres": ["Punk"],
+    "decades": ["00", "10"],
+    "spotify": "29lz7gs8edwnnfuXW4FhMl"
+  },
+  {
+    "name": "D.O.A.",
+    "city": "Vancouver",
+    "genres": ["Punk"],
+    "decades": ["70", "80"],
+    "spotify": "3g92p1YpivbOqVLiYVd4Yk"
+  },
+  {
+    "name": "Sham 69",
+    "city": "London",
+    "genres": ["Punk"],
+    "decades": ["70"],
+    "spotify": "29XJ6qIJAQdRSw64f47aJe"
+  },
+  {
+    "name": "Generation X",
+    "city": "London",
+    "genres": ["Punk"],
+    "decades": ["70"],
+    "spotify": "1inWec2E2UgfzMAhwjgTXe"
+  },
+  {
+    "name": "The Slits",
+    "city": "London",
+    "genres": ["Punk", "Reggae"],
+    "decades": ["70", "80"],
+    "spotify": "5O0RrEgz4NLCPLrDZiPggz"
+  },
+  {
+    "name": "Wire",
+    "city": "London",
+    "genres": ["Punk"],
+    "decades": ["70", "80"],
+    "spotify": "2i8ynmFv4qgRksyDlBgi6d"
+  },
+  {
+    "name": "The Jam",
+    "city": "Woking",
+    "genres": ["Punk", "Rock"],
+    "decades": ["70", "80"],
+    "spotify": "2P560DaOMNDUACoH8ZhOCR"
+  },
+  {
+    "name": "The Stranglers",
+    "city": "Guildford",
+    "genres": ["Punk", "Rock"],
+    "decades": ["70", "80"],
+    "spotify": "0RUEHcBiENFEqxgicqS2ig"
+  },
+  {
+    "name": "Crass",
+    "city": "Epping",
+    "genres": ["Punk"],
+    "decades": ["70", "80"],
+    "spotify": "054P3YpUCLmd6a8HwdWDXE"
+  },
+  {
+    "name": "The Adverts",
+    "city": "London",
+    "genres": ["Punk"],
+    "decades": ["70"],
+    "spotify": "3LttNNESJjyvswWk4Asvha"
+  },
+  {
+    "name": "UK Subs",
+    "city": "London",
+    "genres": ["Punk"],
+    "decades": ["70", "80"],
+    "spotify": "4wsg78KGu80m8Xk37PY2uG"
+  },
+  {
+    "name": "Discharge",
+    "city": "Stoke-on-Trent",
+    "genres": ["Punk"],
+    "decades": ["80"],
+    "spotify": "5SRhOM75OnwuXH8BmCxD5a"
+  },
+  {
+    "name": "Gang of Four",
+    "city": "Leeds",
+    "genres": ["Punk"],
+    "decades": ["70", "80"],
+    "spotify": "3AmWjMXXtBJOmNGpUFSOAl"
+  },
+  {
+    "name": "The Fall",
+    "city": "Manchester",
+    "genres": ["Punk"],
+    "decades": ["70", "80", "90"],
+    "spotify": "6WoTvA9qinpHtSRJuldYh6"
+  },
+  {
+    "name": "The Exploited",
+    "city": "Edinburgh",
+    "genres": ["Punk"],
+    "decades": ["80"],
+    "spotify": "6NB4b8lltHCjOhW7vQZkAy"
+  },
+  {
+    "name": "Idles",
+    "city": "Bristol",
+    "genres": ["Punk"],
+    "decades": ["10", "20"],
+    "spotify": "75mafsNqNE1WSEVxIKuY5C"
+  },
+  {
+    "name": "Fontaines D.C.",
+    "city": "Dublin",
+    "genres": ["Punk", "Rock"],
+    "decades": ["10", "20"],
+    "spotify": "3SXwqSqAoBz9WCI9PDQzY6"
+  },
+  {
+    "name": "Amyl and the Sniffers",
+    "city": "Melbourne",
+    "genres": ["Punk"],
+    "decades": ["10", "20"],
+    "spotify": "3NqV2DJoAWsjl787bWaHW7"
+  },
+  {
+    "name": "Radio Birdman",
+    "city": "Sydney",
+    "genres": ["Punk"],
+    "decades": ["70"],
+    "spotify": "4cpMQdcPKsbw2SaTjGazQf"
+  },
+  {
+    "name": "Die Ärzte",
+    "city": "Berlin",
+    "genres": ["Punk"],
+    "decades": ["80", "90", "00"],
+    "spotify": "0cbL6CYnRqpAxf1evwUVQD"
+  },
+  {
+    "name": "Nina Hagen",
+    "city": "Berlin",
+    "genres": ["Punk"],
+    "decades": ["70", "80"],
+    "spotify": "7xZHrltZh8zIRvjimgABvj"
+  },
+  {
+    "name": "KSMB",
+    "city": "Stockholm",
+    "genres": ["Punk"],
+    "decades": ["80"],
+    "spotify": "5umOft7CgVOutNpa0rGX71"
+  },
+  {
+    "name": "Millencolin",
+    "city": "Örebro",
+    "genres": ["Punk"],
+    "decades": ["90", "00"],
+    "spotify": "74xFFXkvOq9dPDigOWTHiX"
+  },
+  {
+    "name": "Kaizers Orchestra",
+    "city": "Bryne",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "1s1DnVoBDfp3jxjjew8cBR"
+  },
+  {
+    "name": "Turbonegro",
+    "city": "Oslo",
+    "genres": ["Punk"],
+    "decades": ["90", "00"],
+    "spotify": "191rVxQbbZ05wcICUSvLkz"
+  },
+  {
+    "name": "La Polla Records",
+    "city": "Agurain",
+    "genres": ["Punk"],
+    "decades": ["80", "90"],
+    "spotify": "3vHlZN6pTa2zOl2eVxiEdJ"
+  },
+  {
+    "name": "Eskorbuto",
+    "city": "Santurtzi",
+    "genres": ["Punk"],
+    "decades": ["80"],
+    "spotify": "3AXQ8iTveAp1uA5NlbK8qb"
+  },
+  {
+    "name": "Ska-P",
+    "city": "Madrid",
+    "genres": ["Punk", "Reggae"],
+    "decades": ["90", "00"],
+    "spotify": "2fiiGUBgPsIKDCE0bTthnl"
+  },
+  {
+    "name": "Attaque 77",
+    "city": "Buenos Aires",
+    "genres": ["Punk"],
+    "decades": ["90", "00"],
+    "spotify": "5rI6C5mJm6GYXbGHhpHTu9"
+  },
+  {
+    "name": "Los Violadores",
+    "city": "Buenos Aires",
+    "genres": ["Punk"],
+    "decades": ["80"],
+    "spotify": "4EkrhlCS2DbFxvC3Uhq6p2"
+  },
+  {
+    "name": "Ratos de Porão",
+    "city": "São Paulo",
+    "genres": ["Punk"],
+    "decades": ["80", "90"],
+    "spotify": "3d2xlrGC9JGD7ycsf0e8mF"
+  },
+  {
+    "name": "The Stalin",
+    "city": "Tokyo",
+    "genres": ["Punk"],
+    "decades": ["80"],
+    "spotify": "5TKNYhMlkJGhKIHPRjqFhb"
+  },
+  {
+    "name": "Hi-Standard",
+    "city": "Tokyo",
+    "genres": ["Punk"],
+    "decades": ["90"],
+    "spotify": "5bqCpmhZzNzRzzKSbbDkeH"
+  },
+  {
+    "name": "Pussy Riot",
+    "city": "Moscow",
+    "genres": ["Punk"],
+    "decades": ["10", "20"],
+    "spotify": "2hThsqaVEAWhWPBXnaOfB9"
+  },
+  {
+    "name": "Led Zeppelin",
+    "city": "London",
+    "genres": ["Rock"],
+    "decades": ["60", "70"],
+    "spotify": "36QJpDe2go2KgaRleHCDTp"
+  },
+  {
+    "name": "Queen",
+    "city": "London",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "1dfeR4HaWDbWqFHLkxsg1d"
+  },
+  {
+    "name": "Cream",
+    "city": "London",
+    "genres": ["Rock"],
+    "decades": ["60"],
+    "spotify": "74oJ4qxwOZvX6oSsu1DGnw"
+  },
+  {
+    "name": "Fleetwood Mac",
+    "city": "London",
+    "genres": ["Rock"],
+    "decades": ["60", "70", "80"],
+    "spotify": "08GQAI4eElDnROBrJRGE0X"
+  },
+  {
+    "name": "Deep Purple",
+    "city": "Hertford",
+    "genres": ["Rock"],
+    "decades": ["60", "70"],
+    "spotify": "568ZhdwyaiCyOGJRtNYhWf"
+  },
+  {
+    "name": "Genesis",
+    "city": "Godalming",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "3CkvROUTQ6nRi9yQOcsB50"
+  },
+  {
+    "name": "Yes",
+    "city": "London",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "7AC976RDJzL2asmZuz7qil"
+  },
+  {
+    "name": "King Crimson",
+    "city": "London",
+    "genres": ["Rock"],
+    "decades": ["60", "70"],
+    "spotify": "7M1FPw29m5FbicYzS2xdpi"
+  },
+  {
+    "name": "Iron Maiden",
+    "city": "London",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "6mdiAmATAx73kdxrNrnlao"
+  },
+  {
+    "name": "Motörhead",
+    "city": "London",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "1DFr97A9HnbV3SKTJFu62M"
+  },
+  {
+    "name": "Judas Priest",
+    "city": "Birmingham",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "2tRsMl4eGxwoNabM08Dm4I"
+  },
+  {
+    "name": "Electric Light Orchestra",
+    "city": "Birmingham",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "7jefIIksOi1EazgRTfW2Pk"
+  },
+  {
+    "name": "Duran Duran",
+    "city": "Birmingham",
+    "genres": ["Pop", "Rock"],
+    "decades": ["80"],
+    "spotify": "0lZoBs4Pzo7R89JM9lxwoT"
+  },
+  {
+    "name": "Def Leppard",
+    "city": "Sheffield",
+    "genres": ["Rock"],
+    "decades": ["80"],
+    "spotify": "6H1RjVyNruCmrBEWRbD0VZ"
+  },
+  {
+    "name": "Pulp",
+    "city": "Sheffield",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "36E7oYfz3LLRto6l2WmDcD"
+  },
+  {
+    "name": "Blur",
+    "city": "London",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "7MhMgCo0Bl0Kukl93PZbYS"
+  },
+  {
+    "name": "Coldplay",
+    "city": "London",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "4gzpq5DPGxSnKTe4SA8HAU"
+  },
+  {
+    "name": "The Cure",
+    "city": "Crawley",
+    "genres": ["Rock"],
+    "decades": ["70", "80", "90"],
+    "spotify": "7bu3H8JO7d0UbMoVzbo70s"
+  },
+  {
+    "name": "The Police",
+    "city": "London",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "5NGO30tJxFlKixkPSgXcFE"
+  },
+  {
+    "name": "Dire Straits",
+    "city": "London",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "0WwSkZ7LtFUFjGjMZBMt6T"
+  },
+  {
+    "name": "T. Rex",
+    "city": "London",
+    "genres": ["Rock"],
+    "decades": ["70"],
+    "spotify": "3dBVyJ7JuOMt4GE9607Qin"
+  },
+  {
+    "name": "Roxy Music",
+    "city": "London",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "3fhOTtm0LBJ3Ojn4hIljLo"
+  },
+  {
+    "name": "Muse",
+    "city": "Teignmouth",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "12Chz98pHFMPJEknJQMWvI"
+  },
+  {
+    "name": "Portishead",
+    "city": "Bristol",
+    "genres": ["Electronic"],
+    "decades": ["90"],
+    "spotify": "6liAMWkVf5LH7YR9yfFy1Y"
+  },
+  {
+    "name": "The Animals",
+    "city": "Newcastle upon Tyne",
+    "genres": ["Rock"],
+    "decades": ["60"],
+    "spotify": "3ICflSq6ZgYAIrm2CTkfVP"
+  },
+  {
+    "name": "Sting",
+    "city": "Newcastle upon Tyne",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "0Ty63ceoRnnJKVEYP0VQpk"
+  },
+  {
+    "name": "Echo & the Bunnymen",
+    "city": "Liverpool",
+    "genres": ["Rock"],
+    "decades": ["80"],
+    "spotify": "0fgYKF9Avljex0L9Wt5b8Z"
+  },
+  {
+    "name": "The Stone Roses",
+    "city": "Manchester",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "1lYT0A0LV5DUfxr6doRP3d"
+  },
+  {
+    "name": "Simple Minds",
+    "city": "Glasgow",
+    "genres": ["Rock"],
+    "decades": ["80"],
+    "spotify": "6hN9F0iuULZYWXppob22Aj"
+  },
+  {
+    "name": "Primal Scream",
+    "city": "Glasgow",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "3wury2nd8idV4GecUg5xze"
+  },
+  {
+    "name": "Mogwai",
+    "city": "Glasgow",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "34UhPkLbtFKRq3nmfFgejG"
+  },
+  {
+    "name": "Biffy Clyro",
+    "city": "Kilmarnock",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "1km0R7wy712AzLkA1WjKET"
+  },
+  {
+    "name": "Snow Patrol",
+    "city": "Dundee",
+    "genres": ["Rock"],
+    "decades": ["00"],
+    "spotify": "3rIZMv9rysU7JkLzEaC5Jp"
+  },
+  {
+    "name": "Van Morrison",
+    "city": "Belfast",
+    "genres": ["Rock", "Soul and funk"],
+    "decades": ["60", "70"],
+    "spotify": "44NX2ffIYHr6D4n7RaZF7A"
+  },
+  {
+    "name": "Thin Lizzy",
+    "city": "Dublin",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "6biWAmrHyiMkX49LkycGqQ"
+  },
+  {
+    "name": "My Bloody Valentine",
+    "city": "Dublin",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "3G3Gdm0ZRAOxLrbyjfhii5"
+  },
+  {
+    "name": "Rory Gallagher",
+    "city": "Cork",
+    "genres": ["Rock", "Jazz and blues"],
+    "decades": ["70", "80"],
+    "spotify": "1kcWyDvrlPUbyxkIoM6pAV"
+  },
+  {
+    "name": "Super Furry Animals",
+    "city": "Cardiff",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "0FOcXqJgJ1oq9XfzYTDZmZ"
+  },
+  {
+    "name": "Bob Dylan",
+    "city": "Hibbing",
+    "genres": ["Rock"],
+    "decades": ["60", "70"],
+    "spotify": "74ASZWbe4lXaubB36ztrGX"
+  },
+  {
+    "name": "The Doors",
+    "city": "Los Angeles",
+    "genres": ["Rock"],
+    "decades": ["60", "70"],
+    "spotify": "22WZ7M8sxp5THdruNY3gXt"
+  },
+  {
+    "name": "Eagles",
+    "city": "Los Angeles",
+    "genres": ["Rock", "Country"],
+    "decades": ["70"],
+    "spotify": "0ECwFtbIWEVNwjlrfc6xoL"
+  },
+  {
+    "name": "The Byrds",
+    "city": "Los Angeles",
+    "genres": ["Rock", "Country"],
+    "decades": ["60"],
+    "spotify": "1PCZpxHJz7WAMF8EEq8bfc"
+  },
+  {
+    "name": "Guns N' Roses",
+    "city": "Los Angeles",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "3qm84nBOXUEQ2vnTfUTTFC"
+  },
+  {
+    "name": "Mötley Crüe",
+    "city": "Los Angeles",
+    "genres": ["Rock"],
+    "decades": ["80"],
+    "spotify": "0cc6vw3VN8YlIcvr1v7tBL"
+  },
+  {
+    "name": "Van Halen",
+    "city": "Pasadena",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "2cnMpRsOVqtPMfq7YiFE6K"
+  },
+  {
+    "name": "Red Hot Chili Peppers",
+    "city": "Los Angeles",
+    "genres": ["Rock", "Soul and funk"],
+    "decades": ["80", "90", "00"],
+    "spotify": "0L8ExT028jH3ddEcZwqJJ5"
+  },
+  {
+    "name": "Rage Against the Machine",
+    "city": "Los Angeles",
+    "genres": ["Rock", "Hip hop"],
+    "decades": ["90"],
+    "spotify": "2d0hyoQ5ynDBnkvAbJKORj"
+  },
+  {
+    "name": "Tool",
+    "city": "Los Angeles",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "2yEwvVSSSUkcLeSTNyHKh8"
+  },
+  {
+    "name": "Linkin Park",
+    "city": "Agoura Hills",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "6XyY86QOPPrYVGvF9ch6wz"
+  },
+  {
+    "name": "System of a Down",
+    "city": "Glendale",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "5eAWCfyUhZtHHtBdNk56l1"
+  },
+  {
+    "name": "Queens of the Stone Age",
+    "city": "Palm Desert",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "4pejUc4iciQfgdX6OKulQn"
+  },
+  {
+    "name": "No Doubt",
+    "city": "Anaheim",
+    "genres": ["Rock", "Reggae"],
+    "decades": ["90", "00"],
+    "spotify": "0cQbJU1aAzvbEmTuljWLlF"
+  },
+  {
+    "name": "Metallica",
+    "city": "San Francisco",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "2ye2Wgw4gimLv2eAKyk1NB"
+  },
+  {
+    "name": "Grateful Dead",
+    "city": "San Francisco",
+    "genres": ["Rock", "Country"],
+    "decades": ["60", "70"],
+    "spotify": "4TMHGUX5WI7OOm53PqSDAT"
+  },
+  {
+    "name": "Jefferson Airplane",
+    "city": "San Francisco",
+    "genres": ["Rock"],
+    "decades": ["60"],
+    "spotify": "2qFr8w5sWUITRlzZ9kZotF"
+  },
+  {
+    "name": "Creedence Clearwater Revival",
+    "city": "El Cerrito",
+    "genres": ["Rock", "Country"],
+    "decades": ["60", "70"],
+    "spotify": "3IYUhFvPQItj6xySrBmZkd"
+  },
+  {
+    "name": "Journey",
+    "city": "San Francisco",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "0rvjqX7ttXeg3mTy8Xscbt"
+  },
+  {
+    "name": "Pavement",
+    "city": "Stockton",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "3inCNiUr4R6XQ3W43s9Aqi"
+  },
+  {
+    "name": "Pearl Jam",
+    "city": "Seattle",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "1w5Kfo2jwwIPruYS2UWh56"
+  },
+  {
+    "name": "Soundgarden",
+    "city": "Seattle",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "5xUf6j4upBrXZPg6AI4MRK"
+  },
+  {
+    "name": "Alice in Chains",
+    "city": "Seattle",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "64tNsm6TnZe2zpcMVMOoHL"
+  },
+  {
+    "name": "Foo Fighters",
+    "city": "Seattle",
+    "genres": ["Rock"],
+    "decades": ["90", "00", "10"],
+    "spotify": "7jy3rLJdDQY21OgRLCZ9sD"
+  },
+  {
+    "name": "Heart",
+    "city": "Seattle",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "34jw2BbxjoYalTp8cJFCPv"
+  },
+  {
+    "name": "Fleet Foxes",
+    "city": "Seattle",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "4EVpmkEwrLYEg6jIsiPMIb"
+  },
+  {
+    "name": "Modest Mouse",
+    "city": "Issaquah",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "1yAwtBaoHLEDWAnWR87hBT"
+  },
+  {
+    "name": "The Decemberists",
+    "city": "Portland",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "7ITd48RbLVpUfheE7B86o2"
+  },
+  {
+    "name": "Elliott Smith",
+    "city": "Portland",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "2ApaG60P4r0yhBoDCGD8YG"
+  },
+  {
+    "name": "Bruce Springsteen",
+    "city": "Asbury Park",
+    "genres": ["Rock"],
+    "decades": ["70", "80", "00"],
+    "spotify": "3eqjTLE0HfPfh78zjh6TqT"
+  },
+  {
+    "name": "Bon Jovi",
+    "city": "Sayreville",
+    "genres": ["Rock"],
+    "decades": ["80", "90", "00"],
+    "spotify": "58lV9VcRSjABbAbfWS6skp"
+  },
+  {
+    "name": "Yo La Tengo",
+    "city": "Hoboken",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "5hAhrnb0Ch4ODwWu4tsbpi"
+  },
+  {
+    "name": "Simon & Garfunkel",
+    "city": "New York",
+    "genres": ["Rock"],
+    "decades": ["60", "70"],
+    "spotify": "70cRZdQywnSFp9pnc2WTCE"
+  },
+  {
+    "name": "Billy Joel",
+    "city": "Hicksville",
+    "genres": ["Rock", "Pop"],
+    "decades": ["70", "80"],
+    "spotify": "6zFYqv1mOsgBRQbae3JJ9e"
+  },
+  {
+    "name": "Kiss",
+    "city": "New York",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "07XSN3sPlIlB2L2XNcTwJw"
+  },
+  {
+    "name": "Sonic Youth",
+    "city": "New York",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "5UqTO8smerMvxHYA5xsXb6"
+  },
+  {
+    "name": "Lou Reed",
+    "city": "New York",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "42TFhl7WlMRXiNqzSrnzPL"
+  },
+  {
+    "name": "The Strokes",
+    "city": "New York",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "0epOFNiUfyON9EYx7Tpr6V"
+  },
+  {
+    "name": "Yeah Yeah Yeahs",
+    "city": "New York",
+    "genres": ["Rock"],
+    "decades": ["00"],
+    "spotify": "3TNt4aUIxgfy9aoaft5Jj2"
+  },
+  {
+    "name": "Interpol",
+    "city": "New York",
+    "genres": ["Rock"],
+    "decades": ["00"],
+    "spotify": "3WaJSfKnzc65VDgmj2zU8B"
+  },
+  {
+    "name": "Vampire Weekend",
+    "city": "New York",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "5BvJzeQpmsdsFp4HGUYUEx"
+  },
+  {
+    "name": "LCD Soundsystem",
+    "city": "New York",
+    "genres": ["Electronic", "Rock"],
+    "decades": ["00", "10"],
+    "spotify": "066X20Nz7iquqkkCW6Jxy6"
+  },
+  {
+    "name": "Aerosmith",
+    "city": "Boston",
+    "genres": ["Rock"],
+    "decades": ["70", "80", "90"],
+    "spotify": "7Ey4PD4MYsKc5I2dolUwbH"
+  },
+  {
+    "name": "Pixies",
+    "city": "Boston",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "6zvul52xwTWzilBZl6BUbT"
+  },
+  {
+    "name": "Boston",
+    "city": "Boston",
+    "genres": ["Rock"],
+    "decades": ["70"],
+    "spotify": "29kkCKKGXheHuoO829FxWK"
+  },
+  {
+    "name": "Tom Petty and the Heartbreakers",
+    "city": "Gainesville",
+    "genres": ["Rock"],
+    "decades": ["70", "80", "90"],
+    "spotify": "4tX2TplrkIP4v05BNC903e"
+  },
+  {
+    "name": "Lynyrd Skynyrd",
+    "city": "Jacksonville",
+    "genres": ["Rock"],
+    "decades": ["70"],
+    "spotify": "4MVyzYMgTwdP7Z49wAZHx0"
+  },
+  {
+    "name": "Limp Bizkit",
+    "city": "Jacksonville",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "165ZgPlLkK7bf5bDoFc6Sb"
+  },
+  {
+    "name": "The Allman Brothers Band",
+    "city": "Macon",
+    "genres": ["Rock", "Jazz and blues"],
+    "decades": ["70"],
+    "spotify": "4wQ3PyMz3WwJGI5uEqHUVR"
+  },
+  {
+    "name": "The B-52's",
+    "city": "Athens",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "3gdbcIdNypBsYNu3iiCjtN"
+  },
+  {
+    "name": "Neutral Milk Hotel",
+    "city": "Ruston",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "2ooIqOf4X2uz4mMptXCtie"
+  },
+  {
+    "name": "Mastodon",
+    "city": "Atlanta",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "1Dvfqq39HxvCJ3GvfeIFuT"
+  },
+  {
+    "name": "Kings of Leon",
+    "city": "Nashville",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "2qk9voo8llSGYcZ6xrBzKx"
+  },
+  {
+    "name": "Paramore",
+    "city": "Franklin",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "74XFHRwlV6OrjEM0A2NCMF"
+  },
+  {
+    "name": "Alabama Shakes",
+    "city": "Athens, Alabama",
+    "genres": ["Rock", "Soul and funk"],
+    "decades": ["10"],
+    "spotify": "16GcWuvvybAoaHr0NqT8Eh"
+  },
+  {
+    "name": "Roy Orbison",
+    "city": "Wink",
+    "genres": ["Rock"],
+    "decades": ["50", "60", "80"],
+    "spotify": "0JDkhL4rjiPNEp92jAgJnS"
+  },
+  {
+    "name": "Janis Joplin",
+    "city": "Port Arthur",
+    "genres": ["Rock", "Jazz and blues"],
+    "decades": ["60"],
+    "spotify": "4NgfOZCL9Ml67xzM0xzIvC"
+  },
+  {
+    "name": "ZZ Top",
+    "city": "Houston",
+    "genres": ["Rock", "Jazz and blues"],
+    "decades": ["70", "80"],
+    "spotify": "2AM4ilv6UzW0uMRuqKtDgN"
+  },
+  {
+    "name": "Pantera",
+    "city": "Arlington",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "14pVkFUHDL207LzLHtSA18"
+  },
+  {
+    "name": "St. Vincent",
+    "city": "Dallas",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "7bcbShaqKdcyjnmv4Ix8j6"
+  },
+  {
+    "name": "Spoon",
+    "city": "Austin",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "0K1q0nXQ8is36PzOKAMbNe"
+  },
+  {
+    "name": "The Flaming Lips",
+    "city": "Oklahoma City",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "16eRpMNXSQ15wuJoeqguaB"
+  },
+  {
+    "name": "Wilco",
+    "city": "Chicago",
+    "genres": ["Rock", "Country"],
+    "decades": ["90", "00"],
+    "spotify": "2QoU3awHVdcHS8LrZEKvSM"
+  },
+  {
+    "name": "The Smashing Pumpkins",
+    "city": "Chicago",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "40Yq4vzPs9VNUrIBG5Jr2i"
+  },
+  {
+    "name": "Cheap Trick",
+    "city": "Rockford",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "1LB8qB5BPb3MHQrfkvifXU"
+  },
+  {
+    "name": "Slipknot",
+    "city": "Des Moines",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "05fG473iIaoy82BF1aGhL8"
+  },
+  {
+    "name": "Bon Iver",
+    "city": "Eau Claire",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "4LEiUm1SRbFMgfqnQTwUbQ"
+  },
+  {
+    "name": "Violent Femmes",
+    "city": "Milwaukee",
+    "genres": ["Rock", "Punk"],
+    "decades": ["80"],
+    "spotify": "0rpMdBzQXf7aYRnu5fDBJy"
+  },
+  {
+    "name": "Bob Seger",
+    "city": "Detroit",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "485uL27bPomh29R4JmQehQ"
+  },
+  {
+    "name": "Alice Cooper",
+    "city": "Phoenix",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "3EhbVgyfGd7HkpsagwL9GS"
+  },
+  {
+    "name": "The White Stripes",
+    "city": "Detroit",
+    "genres": ["Rock"],
+    "decades": ["00"],
+    "spotify": "4F84IBURUo98rz4r61KF70"
+  },
+  {
+    "name": "Iggy Pop",
+    "city": "Ann Arbor",
+    "genres": ["Rock", "Punk"],
+    "decades": ["70", "80"],
+    "spotify": "33EUXrFKGjpUSGacqEHhU4"
+  },
+  {
+    "name": "The Black Keys",
+    "city": "Akron",
+    "genres": ["Rock", "Jazz and blues"],
+    "decades": ["00", "10"],
+    "spotify": "7mnBLXK823vNxN3UWB7Gfz"
+  },
+  {
+    "name": "Nine Inch Nails",
+    "city": "Cleveland",
+    "genres": ["Rock", "Electronic"],
+    "decades": ["90", "00"],
+    "spotify": "0X380XXQSNBYuleKzav5UO"
+  },
+  {
+    "name": "The National",
+    "city": "Cincinnati",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "2cCUtGK9sDU2EoElnk0GNB"
+  },
+  {
+    "name": "Guided by Voices",
+    "city": "Dayton",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "4oV5EVJ0XFWsJKoOvdRPvl"
+  },
+  {
+    "name": "Twenty One Pilots",
+    "city": "Columbus",
+    "genres": ["Rock", "Pop"],
+    "decades": ["10"],
+    "spotify": "3YQKmKGau1PzlVlkL1iodx"
+  },
+  {
+    "name": "John Mellencamp",
+    "city": "Seymour",
+    "genres": ["Rock"],
+    "decades": ["80"],
+    "spotify": "3lPQ2Fk5JOwGWAF3ORFCqH"
+  },
+  {
+    "name": "My Morning Jacket",
+    "city": "Louisville",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "43O3c6wewpzPKwVaGEEtBM"
+  },
+  {
+    "name": "The Killers",
+    "city": "Las Vegas",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "0C0XlULifJtAgn6ZNCW2eu"
+  },
+  {
+    "name": "Imagine Dragons",
+    "city": "Las Vegas",
+    "genres": ["Rock", "Pop"],
+    "decades": ["10"],
+    "spotify": "53XhwfbYqKCa1cC15pYq2q"
+  },
+  {
+    "name": "Death Cab for Cutie",
+    "city": "Bellingham",
+    "genres": ["Rock"],
+    "decades": ["00"],
+    "spotify": "0YrtvWJMgSdVrk3SfNjTbx"
+  },
+  {
+    "name": "The War on Drugs",
+    "city": "Philadelphia",
+    "genres": ["Rock"],
+    "decades": ["10"],
+    "spotify": "6g0mn3tzAds6aVeUYRsryU"
+  },
+  {
+    "name": "The Band",
+    "city": "Toronto",
+    "genres": ["Rock", "Country"],
+    "decades": ["60", "70"],
+    "spotify": "4vpDg7Y7fU982Ds30zawDA"
+  },
+  {
+    "name": "Broken Social Scene",
+    "city": "Toronto",
+    "genres": ["Rock"],
+    "decades": ["00"],
+    "spotify": "7lOJ7WXyopaxri0dbOiZkd"
+  },
+  {
+    "name": "Alanis Morissette",
+    "city": "Ottawa",
+    "genres": ["Rock", "Pop"],
+    "decades": ["90"],
+    "spotify": "6ogn9necmbUdCppmNnGOdi"
+  },
+  {
+    "name": "Bryan Adams",
+    "city": "Vancouver",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "3Z02hBLubJxuFJfhacLSDc"
+  },
+  {
+    "name": "Nickelback",
+    "city": "Hanna",
+    "genres": ["Rock"],
+    "decades": ["00"],
+    "spotify": "6deZN1bslXzeGvOLaLMOIF"
+  },
+  {
+    "name": "The Guess Who",
+    "city": "Winnipeg",
+    "genres": ["Rock"],
+    "decades": ["60", "70"],
+    "spotify": "0cQuYRSzlItquYxsQKDvVc"
+  },
+  {
+    "name": "Godspeed You! Black Emperor",
+    "city": "Montreal",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "4svpOyfmQKuWpHLjgy4cdK"
+  },
+  {
+    "name": "Voivod",
+    "city": "Jonquière",
+    "genres": ["Rock"],
+    "decades": ["80"],
+    "spotify": "0lFiKrJUofJpnrAJnMsnQ3"
+  },
+  {
+    "name": "Faust",
+    "city": "Hamburg",
+    "genres": ["Rock", "Electronic"],
+    "decades": ["70"],
+    "spotify": "4yBBNmdvVaoPEnr2lt14q7"
+  },
+  {
+    "name": "Einstürzende Neubauten",
+    "city": "Berlin",
+    "genres": ["Rock", "Electronic"],
+    "decades": ["80", "90"],
+    "spotify": "7KomCxZv6D5qCVvefwMnwB"
+  },
+  {
+    "name": "Tokio Hotel",
+    "city": "Magdeburg",
+    "genres": ["Rock", "Pop"],
+    "decades": ["00"],
+    "spotify": "46aNfN89JrOQTCy97GoCHa"
+  },
+  {
+    "name": "Accept",
+    "city": "Solingen",
+    "genres": ["Rock"],
+    "decades": ["80"],
+    "spotify": "3JDIAtVrJdQ7GFOX26LYpv"
+  },
+  {
+    "name": "Opeth",
+    "city": "Stockholm",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "0ybFZ2Ab08V8hueghSXm6E"
+  },
+  {
+    "name": "Ghost",
+    "city": "Linköping",
+    "genres": ["Rock"],
+    "decades": ["10", "20"],
+    "spotify": "1Qp56T7n950O3EGMsSl81D"
+  },
+  {
+    "name": "Europe",
+    "city": "Upplands Väsby",
+    "genres": ["Rock"],
+    "decades": ["80"],
+    "spotify": "7Js6Lde8thlIHXggv2SCBz"
+  },
+  {
+    "name": "The Hives",
+    "city": "Fagersta",
+    "genres": ["Rock", "Punk"],
+    "decades": ["00"],
+    "spotify": "4DToQR3aKrHQSSRzSz8Nzt"
+  },
+  {
+    "name": "The Cardigans",
+    "city": "Jönköping",
+    "genres": ["Pop", "Rock"],
+    "decades": ["90"],
+    "spotify": "1tqZaCwM57UFKjWoYwMLrw"
+  },
+  {
+    "name": "In Flames",
+    "city": "Gothenburg",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "57ylwQTnFnIhJh4nu4rxCs"
+  },
+  {
+    "name": "HIM",
+    "city": "Helsinki",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "74aLweE8FHHf4yN5TWv1GM"
+  },
+  {
+    "name": "Hanoi Rocks",
+    "city": "Helsinki",
+    "genres": ["Rock", "Punk"],
+    "decades": ["80"],
+    "spotify": "5CW2x4YosugZJZZCWA0kBI"
+  },
+  {
+    "name": "Children of Bodom",
+    "city": "Espoo",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "1xUhNgw4eJDZfvumIpcz1B"
+  },
+  {
+    "name": "Mayhem",
+    "city": "Oslo",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "0dR10i73opHXuRuLbgxltM"
+  },
+  {
+    "name": "Volbeat",
+    "city": "Copenhagen",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "0L5fC7Ogm2YwgqVCRcF1bT"
+  },
+  {
+    "name": "Mew",
+    "city": "Hørsholm",
+    "genres": ["Rock"],
+    "decades": ["00"],
+    "spotify": "6kDMoHTcBICPILP2aclPWZ"
+  },
+  {
+    "name": "Of Monsters and Men",
+    "city": "Reykjavík",
+    "genres": ["Rock"],
+    "decades": ["10"],
+    "spotify": "4dwdTW1Lfiq0cM8nBAqIIz"
+  },
+  {
+    "name": "Noir Désir",
+    "city": "Bordeaux",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "4ksCwAPgMi8rkQwwR3nMos"
+  },
+  {
+    "name": "Téléphone",
+    "city": "Paris",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "3fQq9bb2ZKNv24V1A4vwBK"
+  },
+  {
+    "name": "Golden Earring",
+    "city": "The Hague",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "1iTlOqIrZy8DlvCPJY2sjS"
+  },
+  {
+    "name": "Focus",
+    "city": "Amsterdam",
+    "genres": ["Rock"],
+    "decades": ["70"],
+    "spotify": "0ifzzRKdmtgaHy9cfnnyCR"
+  },
+  {
+    "name": "dEUS",
+    "city": "Antwerp",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "3zMir00BoCKhwNTjlT61KN"
+  },
+  {
+    "name": "Héroes del Silencio",
+    "city": "Zaragoza",
+    "genres": ["Rock", "Latin"],
+    "decades": ["80", "90"],
+    "spotify": "3qAPxVwIQRBuz5ImPUxpZT"
+  },
+  {
+    "name": "Extremoduro",
+    "city": "Plasencia",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "3bgsNtcf5d5h9jbQbohfBK"
+  },
+  {
+    "name": "Mecano",
+    "city": "Madrid",
+    "genres": ["Pop"],
+    "decades": ["80", "90"],
+    "spotify": "5BMgsAFg8rZQc3tqs5BB8G"
+  },
+  {
+    "name": "Xutos & Pontapés",
+    "city": "Lisbon",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "1lQnDEcvFAWaUjbyZiHKih"
+  },
+  {
+    "name": "Vasco Rossi",
+    "city": "Zocca",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "5l4nhyz8876RhgE2d18h65"
+  },
+  {
+    "name": "Premiata Forneria Marconi",
+    "city": "Milan",
+    "genres": ["Rock"],
+    "decades": ["70"],
+    "spotify": "1MD5pgVzlusqGyuSTcTxvu"
+  },
+  {
+    "name": "Goblin",
+    "city": "Rome",
+    "genres": ["Rock", "Electronic"],
+    "decades": ["70"],
+    "spotify": "7H92g6n1BvyzvQwaERZKZl"
+  },
+  {
+    "name": "Krokus",
+    "city": "Solothurn",
+    "genres": ["Rock"],
+    "decades": ["80"],
+    "spotify": "4YveAIZNQZBiWbt7iWsvCa"
+  },
+  {
+    "name": "Yello",
+    "city": "Zürich",
+    "genres": ["Electronic"],
+    "decades": ["80"],
+    "spotify": "3xgj17ZsWxxU86S4qlWvOi"
+  },
+  {
+    "name": "Omega",
+    "city": "Budapest",
+    "genres": ["Rock"],
+    "decades": ["70"],
+    "spotify": "2jFXKAH9A9H8lVnJkkLxXl"
+  },
+  {
+    "name": "Azra",
+    "city": "Zagreb",
+    "genres": ["Rock"],
+    "decades": ["80"],
+    "spotify": "7yvHtuNexUtCcH3gz9yjVw"
+  },
+  {
+    "name": "Maanam",
+    "city": "Kraków",
+    "genres": ["Rock"],
+    "decades": ["80"],
+    "spotify": "4MiKufcWLuX6KDLzqhUgQD"
+  },
+  {
+    "name": "Behemoth",
+    "city": "Gdańsk",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "1MK0sGeyTNkbefYGj673e9"
+  },
+  {
+    "name": "Aquarium",
+    "city": "Saint Petersburg",
+    "genres": ["Rock"],
+    "decades": ["80"],
+    "spotify": "3nAumcukmBxn8y7Su8RagW"
+  },
+  {
+    "name": "Gogol Bordello",
+    "city": "New York",
+    "genres": ["Punk", "Rock"],
+    "decades": ["00"],
+    "spotify": "2SVw939fwuqSobLjF8u78b"
+  },
+  {
+    "name": "Erkin Koray",
+    "city": "Istanbul",
+    "genres": ["Rock"],
+    "decades": ["70"],
+    "spotify": "4o3Nv2BAyoZkyGaRXv4rT3"
+  },
+  {
+    "name": "Los Bunkers",
+    "city": "Concepción",
+    "genres": ["Rock"],
+    "decades": ["00"],
+    "spotify": "3RTAXX6KGdljBsOIupyZgT"
+  },
+  {
+    "name": "Los Jaivas",
+    "city": "Viña del Mar",
+    "genres": ["Rock", "Latin"],
+    "decades": ["70", "80"],
+    "spotify": "750f5Yoi20mYBe2EoVqWiT"
+  },
+  {
+    "name": "Gustavo Cerati",
+    "city": "Buenos Aires",
+    "genres": ["Rock", "Latin"],
+    "decades": ["90", "00"],
+    "spotify": "1QOmebWGB6FdFtW7Bo3F0W"
+  },
+  {
+    "name": "Luis Alberto Spinetta",
+    "city": "Buenos Aires",
+    "genres": ["Rock", "Latin"],
+    "decades": ["70", "80"],
+    "spotify": "1MuQ2m2tg7naeRGAOxYZer"
+  },
+  {
+    "name": "Fito Páez",
+    "city": "Rosario",
+    "genres": ["Rock", "Latin"],
+    "decades": ["80", "90"],
+    "spotify": "1bZNv4q3OxYq7mmnLha7Tu"
+  },
+  {
+    "name": "Aterciopelados",
+    "city": "Bogotá",
+    "genres": ["Rock", "Latin"],
+    "decades": ["90"],
+    "spotify": "3MqjsWDLhq8SyY6N3PE8yW"
+  },
+  {
+    "name": "Molotov",
+    "city": "Mexico City",
+    "genres": ["Rock", "Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "27Owkm4TGlMqb0BqaEt3PW"
+  },
+  {
+    "name": "Caifanes",
+    "city": "Mexico City",
+    "genres": ["Rock", "Latin"],
+    "decades": ["80", "90"],
+    "spotify": "1GImnM7WYVp95431ypofy9"
+  },
+  {
+    "name": "Legião Urbana",
+    "city": "Brasília",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "6tw6EpC9RgmSRZiZg0n22t"
+  },
+  {
+    "name": "Titãs",
+    "city": "São Paulo",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "2euX7vCVnJy3TVEGfc0RCl"
+  },
+  {
+    "name": "Rita Lee",
+    "city": "São Paulo",
+    "genres": ["Rock", "Latin"],
+    "decades": ["70", "80"],
+    "spotify": "7dnT2FUXhjirperXaH22IJ"
+  },
+  {
+    "name": "Angra",
+    "city": "São Paulo",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "7IAXZaLTb6nkJr8RmVPn5y"
+  },
+  {
+    "name": "X Japan",
+    "city": "Tateyama",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "4VrqQQy6X0hlMtqY5gp6Wx"
+  },
+  {
+    "name": "B'z",
+    "city": "Tokyo",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "7i9bNUSGORP5MIgrii3cJc"
+  },
+  {
+    "name": "Boris",
+    "city": "Tokyo",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "3EgMK920cIH5aLxFnJ6zSi"
+  },
+  {
+    "name": "One Ok Rock",
+    "city": "Tokyo",
+    "genres": ["Rock"],
+    "decades": ["10"],
+    "spotify": "7k73EtZwoPs516ZxE72KsO"
+  },
+  {
+    "name": "BABYMETAL",
+    "city": "Tokyo",
+    "genres": ["Rock", "Pop"],
+    "decades": ["10", "20"],
+    "spotify": "630wzNP2OL7fl4Xl0GnMWq"
+  },
+  {
+    "name": "Radwimps",
+    "city": "Yokohama",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "1EowJ1WwkMzkCkRomFhui7"
+  },
+  {
+    "name": "Mayday",
+    "city": "Taipei",
+    "genres": ["Rock"],
+    "decades": ["00", "10"],
+    "spotify": "16s0YTFcyjP4kgFwt7ktrY"
+  },
+  {
+    "name": "Slank",
+    "city": "Jakarta",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "7FD5lGpmOvZeKY0Ziw0hf9"
+  },
+  {
+    "name": "Indian Ocean",
+    "city": "Delhi",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "0Xbdgzdm7k9BJ5gUgmAkpy"
+  },
+  {
+    "name": "Junoon",
+    "city": "Karachi",
+    "genres": ["Rock"],
+    "decades": ["90"],
+    "spotify": "6nyfDdTwCLGrbCFikT8PTK"
+  },
+  {
+    "name": "INXS",
+    "city": "Sydney",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "1eClJfHLoDI4rZe5HxzBFv"
+  },
+  {
+    "name": "Cold Chisel",
+    "city": "Adelaide",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "1VcbchGlIfo3Gylxc3F076"
+  },
+  {
+    "name": "Silverchair",
+    "city": "Newcastle, Australia",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "4iudEcmuPlYNdbP3e1bdn1"
+  },
+  {
+    "name": "Crowded House",
+    "city": "Melbourne",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "7ohlPA8dRBtCf92zaZCaaB"
+  },
+  {
+    "name": "Men at Work",
+    "city": "Melbourne",
+    "genres": ["Rock"],
+    "decades": ["80"],
+    "spotify": "0f3EsoviYnRKTkmayI3cux"
+  },
+  {
+    "name": "The Go-Betweens",
+    "city": "Brisbane",
+    "genres": ["Rock"],
+    "decades": ["80"],
+    "spotify": "4HCubdy7diarb4KZo8etrq"
+  },
+  {
+    "name": "Powderfinger",
+    "city": "Brisbane",
+    "genres": ["Rock"],
+    "decades": ["90", "00"],
+    "spotify": "6LBCQo20ri3tsvbsWWLmr6"
+  },
+  {
+    "name": "Courtney Barnett",
+    "city": "Melbourne",
+    "genres": ["Rock"],
+    "decades": ["10"],
+    "spotify": "4OOlG5eBXSkSAAEeKjJb5Y"
+  },
+  {
+    "name": "Split Enz",
+    "city": "Auckland",
+    "genres": ["Rock"],
+    "decades": ["70", "80"],
+    "spotify": "0Upmz8QvuLAkKAfRlJYWTL"
+  },
+  {
+    "name": "Unknown Mortal Orchestra",
+    "city": "Auckland",
+    "genres": ["Rock", "Soul and funk"],
+    "decades": ["10"],
+    "spotify": "1LeVJ5GPeYDOVUjxx1y7Rp"
+  },
+  {
+    "name": "The Chills",
+    "city": "Dunedin",
+    "genres": ["Rock"],
+    "decades": ["80", "90"],
+    "spotify": "6soJo0dtX31T30OxtS4A39"
+  },
+  {
+    "name": "Public Enemy",
+    "city": "Roosevelt",
+    "genres": ["Hip hop"],
+    "decades": ["80", "90"],
+    "spotify": "6Mo9PoU6svvhgEum7wh2Nd"
+  },
+  {
+    "name": "Eric B. & Rakim",
+    "city": "New York",
+    "genres": ["Hip hop"],
+    "decades": ["80"],
+    "spotify": "6jHG1YQkqgojdEzerwvrVv"
+  },
+  {
+    "name": "Boogie Down Productions",
+    "city": "New York",
+    "genres": ["Hip hop"],
+    "decades": ["80"],
+    "spotify": "4toEjJSZu1rbfX2hfVdZFA"
+  },
+  {
+    "name": "De La Soul",
+    "city": "Amityville",
+    "genres": ["Hip hop"],
+    "decades": ["80", "90"],
+    "spotify": "1Z8ODXyhEBi3WynYw0Rya6"
+  },
+  {
+    "name": "Mobb Deep",
+    "city": "New York",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "6O2zJ0tId7g07yzHtX0yap"
+  },
+  {
+    "name": "Busta Rhymes",
+    "city": "New York",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "1YfEcTuGvBQ8xSD1f53UnK"
+  },
+  {
+    "name": "Big Pun",
+    "city": "New York",
+    "genres": ["Hip hop", "Latin"],
+    "decades": ["90"],
+    "spotify": "2Xu7q46Hf02xOoEIm4E1Qs"
+  },
+  {
+    "name": "DMX",
+    "city": "Yonkers",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "1HwM5zlC5qNWhJtM00yXzG"
+  },
+  {
+    "name": "50 Cent",
+    "city": "New York",
+    "genres": ["Hip hop"],
+    "decades": ["00"],
+    "spotify": "3q7HBObVc0L8jNeTe5Gofh"
+  },
+  {
+    "name": "MF Doom",
+    "city": "New York",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "2pAWfrd7WFF3XhVt9GooDL"
+  },
+  {
+    "name": "Nicki Minaj",
+    "city": "New York",
+    "genres": ["Hip hop", "Pop"],
+    "decades": ["10"],
+    "spotify": "0hCNtLu0JehylgoiP8L4Gh"
+  },
+  {
+    "name": "Cardi B",
+    "city": "New York",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "4kYSro6naA4h99UJvo89HB"
+  },
+  {
+    "name": "A$AP Rocky",
+    "city": "New York",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "13ubrt8QOOCPljQ2FL1Kca"
+  },
+  {
+    "name": "Joey Bada$$",
+    "city": "New York",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "2P5sC9cVZDToPxyomzF1UH"
+  },
+  {
+    "name": "Salt-N-Pepa",
+    "city": "New York",
+    "genres": ["Hip hop"],
+    "decades": ["80", "90"],
+    "spotify": "7wqtxqI3eo7Gn1P7SpP6cQ"
+  },
+  {
+    "name": "Naughty by Nature",
+    "city": "East Orange",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "4Otx4bRLSfpah5kX8hdgDC"
+  },
+  {
+    "name": "Redman",
+    "city": "Newark",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "7xTKLpo7UCzXSnlH7fOIoM"
+  },
+  {
+    "name": "Fugees",
+    "city": "South Orange",
+    "genres": ["Hip hop", "Reggae"],
+    "decades": ["90"],
+    "spotify": "2WKdxPFRD7IqZvlIAvhMgY"
+  },
+  {
+    "name": "Lauryn Hill",
+    "city": "South Orange",
+    "genres": ["Soul and funk", "Hip hop"],
+    "decades": ["90"],
+    "spotify": "2Mu5NfyYm8n5iTomuKAEHl"
+  },
+  {
+    "name": "The Roots",
+    "city": "Philadelphia",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "78xUyw6FkVZrRAtziFdtdu"
+  },
+  {
+    "name": "Meek Mill",
+    "city": "Philadelphia",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "20sxb77xiYeusSH8cVdatc"
+  },
+  {
+    "name": "Lil Uzi Vert",
+    "city": "Philadelphia",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "4O15NlyKLIASxsJ0PrXPfz"
+  },
+  {
+    "name": "Mac Miller",
+    "city": "Pittsburgh",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "4LLpKhyESsyAXpc4laK94U"
+  },
+  {
+    "name": "Wiz Khalifa",
+    "city": "Pittsburgh",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "137W8MRPWKqSmrBGDBFSop"
+  },
+  {
+    "name": "Bone Thugs-N-Harmony",
+    "city": "Cleveland",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "0fe2BuRYk2C2pgOJbABEgD"
+  },
+  {
+    "name": "Kid Cudi",
+    "city": "Cleveland",
+    "genres": ["Hip hop"],
+    "decades": ["00", "10"],
+    "spotify": "0fA0VVWsXO9YnASrzqfmYu"
+  },
+  {
+    "name": "J Dilla",
+    "city": "Detroit",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "0IVcLMMbm05VIjnzPkGCyp"
+  },
+  {
+    "name": "Danny Brown",
+    "city": "Detroit",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "7aA592KWirLsnfb5ulGWvU"
+  },
+  {
+    "name": "Big Sean",
+    "city": "Detroit",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "0c173mlxpT3dSFRgMO8XPh"
+  },
+  {
+    "name": "Common",
+    "city": "Chicago",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "2GHclqNVjqGuiE5mA7BEoc"
+  },
+  {
+    "name": "Lupe Fiasco",
+    "city": "Chicago",
+    "genres": ["Hip hop"],
+    "decades": ["00"],
+    "spotify": "01QTIT5P1pFP3QnnFSdsJf"
+  },
+  {
+    "name": "Chance the Rapper",
+    "city": "Chicago",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "1anyVhU62p31KFi8MEzkbf"
+  },
+  {
+    "name": "Chief Keef",
+    "city": "Chicago",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "15iVAtD3s3FsQR4w1v6M0P"
+  },
+  {
+    "name": "Juice WRLD",
+    "city": "Chicago",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "4MCBfE4596Uoi2O4DtmEMz"
+  },
+  {
+    "name": "Atmosphere",
+    "city": "Minneapolis",
+    "genres": ["Hip hop"],
+    "decades": ["00"],
+    "spotify": "1GAS0rb4L8VTPvizAx2O9J"
+  },
+  {
+    "name": "Lizzo",
+    "city": "Minneapolis",
+    "genres": ["Pop", "Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "56oDRnqbIiwx4mymNEv7dS"
+  },
+  {
+    "name": "Tech N9ne",
+    "city": "Kansas City",
+    "genres": ["Hip hop"],
+    "decades": ["00", "10"],
+    "spotify": "6UBA15slIuadJ8h2lPRPos"
+  },
+  {
+    "name": "Dr. Dre",
+    "city": "Compton",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "6DPYiyq5kWVQS4RGwxzPC7"
+  },
+  {
+    "name": "Ice Cube",
+    "city": "Los Angeles",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "3Mcii5XWf6E0lrY3Uky4cA"
+  },
+  {
+    "name": "Cypress Hill",
+    "city": "South Gate",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "4P0dddbxPil35MNN9G2MEX"
+  },
+  {
+    "name": "Tyler, the Creator",
+    "city": "Hawthorne",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "4V8LLVI7PbaPR0K2TGSxFF"
+  },
+  {
+    "name": "The Pharcyde",
+    "city": "Los Angeles",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "7yk35uHNQclPXFGFoTU44w"
+  },
+  {
+    "name": "Nipsey Hussle",
+    "city": "Los Angeles",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "0EeQBlQJFiAfJeVN2vT9s0"
+  },
+  {
+    "name": "Warren G",
+    "city": "Long Beach",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "2B4ZHz4QDWJTXPFPgO5peE"
+  },
+  {
+    "name": "2Pac",
+    "city": "Oakland",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "1ZwdS5xdxEREPySFridCfh"
+  },
+  {
+    "name": "Too $hort",
+    "city": "Oakland",
+    "genres": ["Hip hop"],
+    "decades": ["80", "90"],
+    "spotify": "4sb7rZNN93BSS6Gqgepo4v"
+  },
+  {
+    "name": "E-40",
+    "city": "Vallejo",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "3crnzLy8R4lVwaigKEOz7V"
+  },
+  {
+    "name": "Digital Underground",
+    "city": "Oakland",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "7jocoSCuCtpCxCI6IbP8ye"
+  },
+  {
+    "name": "Macklemore",
+    "city": "Seattle",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "3JhNCzhSMTxs9WLGJJxWOY"
+  },
+  {
+    "name": "Sir Mix-a-Lot",
+    "city": "Seattle",
+    "genres": ["Hip hop"],
+    "decades": ["80", "90"],
+    "spotify": "3TQ9JTBI2n2hfo7aRONEYV"
+  },
+  {
+    "name": "Travis Scott",
+    "city": "Houston",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "0Y5tJX1MQlPlqiwlOH1tJY"
+  },
+  {
+    "name": "Scarface",
+    "city": "Houston",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "19KwjzvIL92r29IINtlPNP"
+  },
+  {
+    "name": "DJ Screw",
+    "city": "Houston",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "6TC6ZeVdvCuBSn32h5Msul"
+  },
+  {
+    "name": "Post Malone",
+    "city": "Grapevine",
+    "genres": ["Hip hop", "Pop"],
+    "decades": ["10", "20"],
+    "spotify": "246dkjvS1zLTtiykXe5h60"
+  },
+  {
+    "name": "Migos",
+    "city": "Lawrenceville",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "6oMuImdp5ZcFhWP0ESe6mG"
+  },
+  {
+    "name": "Gucci Mane",
+    "city": "Atlanta",
+    "genres": ["Hip hop"],
+    "decades": ["00", "10"],
+    "spotify": "13y7CgLHjMVRMDqxdx0Xdo"
+  },
+  {
+    "name": "Young Thug",
+    "city": "Atlanta",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "50co4Is1HCEo8bhOyUWKpn"
+  },
+  {
+    "name": "21 Savage",
+    "city": "Atlanta",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "1URnnhqYAYcrqrcwql10ft"
+  },
+  {
+    "name": "Lil Nas X",
+    "city": "Lithia Springs",
+    "genres": ["Hip hop", "Pop"],
+    "decades": ["10", "20"],
+    "spotify": "7jVv8c5Fj3E9VhNjxT4snq"
+  },
+  {
+    "name": "Childish Gambino",
+    "city": "Stone Mountain",
+    "genres": ["Hip hop", "Soul and funk"],
+    "decades": ["10"],
+    "spotify": "73sIBHcqh3Z3NyqHKZ7FOL"
+  },
+  {
+    "name": "Rick Ross",
+    "city": "Miami",
+    "genres": ["Hip hop"],
+    "decades": ["00", "10"],
+    "spotify": "1sBkRIssrMs1AbVkOJbc7a"
+  },
+  {
+    "name": "2 Live Crew",
+    "city": "Miami",
+    "genres": ["Hip hop"],
+    "decades": ["80", "90"],
+    "spotify": "58Dx4HPzeOO3dbpD9YYEes"
+  },
+  {
+    "name": "Pitbull",
+    "city": "Miami",
+    "genres": ["Hip hop", "Pop"],
+    "decades": ["00", "10"],
+    "spotify": "0TnOYISbd1XYRBk9myaseg"
+  },
+  {
+    "name": "Kodak Black",
+    "city": "Pompano Beach",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "46SHBwWsqBkxI7EeeBEQG7"
+  },
+  {
+    "name": "J. Cole",
+    "city": "Fayetteville",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "6l3HvQ5sa6mXTsMTB19rO5"
+  },
+  {
+    "name": "DaBaby",
+    "city": "Charlotte",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "4r63FhuTkUYltbVAg5TQnk"
+  },
+  {
+    "name": "Pusha T",
+    "city": "Virginia Beach",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "0ONHkAv9pCAFxb0zJwDNTy"
+  },
+  {
+    "name": "Pharrell Williams",
+    "city": "Virginia Beach",
+    "genres": ["Pop", "Hip hop"],
+    "decades": ["00", "10"],
+    "spotify": "2RdwBSPQiwcmiDo9kixcl8"
+  },
+  {
+    "name": "Master P",
+    "city": "New Orleans",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "7zICaxnDB9ZprDSiFpvbbW"
+  },
+  {
+    "name": "8Ball & MJG",
+    "city": "Memphis",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "7iUhmKPNkkPPS6FCQxqtNq"
+  },
+  {
+    "name": "GloRilla",
+    "city": "Memphis",
+    "genres": ["Hip hop"],
+    "decades": ["20"],
+    "spotify": "2qoQgPAilErOKCwE2Y8wOG"
+  },
+  {
+    "name": "David Banner",
+    "city": "Jackson",
+    "genres": ["Hip hop"],
+    "decades": ["00"],
+    "spotify": "7jFaoqWPhYLrKzjzlpXmUO"
+  },
+  {
+    "name": "K'naan",
+    "city": "Mogadishu",
+    "genres": ["Hip hop", "African pop"],
+    "decades": ["00"],
+    "spotify": "7pGyQZx9thVa8GxMBeXscB"
+  },
+  {
+    "name": "Stormzy",
+    "city": "London",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "2SrSdSvpminqmStGELCSNd"
+  },
+  {
+    "name": "Dave",
+    "city": "London",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "6Ip8FS7vWT1uKkJSweANQK"
+  },
+  {
+    "name": "Little Simz",
+    "city": "London",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "6eXZu6O7nAUA5z6vLV8NKI"
+  },
+  {
+    "name": "Wiley",
+    "city": "London",
+    "genres": ["Hip hop", "Electronic"],
+    "decades": ["00", "10"],
+    "spotify": "7k9T7lZlHjRAM1bb0r9Rm3"
+  },
+  {
+    "name": "Kano",
+    "city": "London",
+    "genres": ["Hip hop"],
+    "decades": ["00", "10"],
+    "spotify": "50nN8IFD4xA67fI4jYbLV4"
+  },
+  {
+    "name": "Roots Manuva",
+    "city": "London",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "4sSSkVtrCTzENCgm2vokiY"
+  },
+  {
+    "name": "Central Cee",
+    "city": "London",
+    "genres": ["Hip hop"],
+    "decades": ["20"],
+    "spotify": "5H4yInM5zmHqpKIoMNAx4r"
+  },
+  {
+    "name": "The Streets",
+    "city": "Birmingham",
+    "genres": ["Hip hop"],
+    "decades": ["00"],
+    "spotify": "4GvOygVQquMaPm8oAc0vXi"
+  },
+  {
+    "name": "Slowthai",
+    "city": "Northampton",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "3r1XkJ7vCs8kHBSzGvPLdP"
+  },
+  {
+    "name": "Loyle Carner",
+    "city": "London",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "4oDjh8wNW5vDHyFRrDYC4k"
+  },
+  {
+    "name": "Aitch",
+    "city": "Manchester",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "2PJEagPIxaBugeMjIyKVXF"
+  },
+  {
+    "name": "Suprême NTM",
+    "city": "Saint-Denis",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "4ko6Ysxtvx9EY9GEFslrIz"
+  },
+  {
+    "name": "Booba",
+    "city": "Boulogne-Billancourt",
+    "genres": ["Hip hop"],
+    "decades": ["00", "10"],
+    "spotify": "58wXmynHaAWI5hwlPZP3qL"
+  },
+  {
+    "name": "Orelsan",
+    "city": "Caen",
+    "genres": ["Hip hop"],
+    "decades": ["00", "10"],
+    "spotify": "4FpJcNgOvIpSBeJgRg3OfN"
+  },
+  {
+    "name": "PNL",
+    "city": "Corbeil-Essonnes",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "3NH8t45zOTqzlZgBvZRjvB"
+  },
+  {
+    "name": "Aya Nakamura",
+    "city": "Aulnay-sous-Bois",
+    "genres": ["Pop", "African pop"],
+    "decades": ["10", "20"],
+    "spotify": "7IlRNXHjoOCgEAWN5qYksg"
+  },
+  {
+    "name": "Jul",
+    "city": "Marseille",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "3IW7ScrzXmPvZhB27hmfgy"
+  },
+  {
+    "name": "Bushido",
+    "city": "Berlin",
+    "genres": ["Hip hop"],
+    "decades": ["00"],
+    "spotify": "3c96G4d2lUOxhomM2mby5S"
+  },
+  {
+    "name": "Sido",
+    "city": "Berlin",
+    "genres": ["Hip hop"],
+    "decades": ["00"],
+    "spotify": "4Yttlv9ndGjCDCVLqM7ACq"
+  },
+  {
+    "name": "Die Fantastischen Vier",
+    "city": "Stuttgart",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "748dDObrUoBetes0pLj788"
+  },
+  {
+    "name": "Fettes Brot",
+    "city": "Hamburg",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "3RRODs1rHC2ktLqyDDfgPH"
+  },
+  {
+    "name": "Fabri Fibra",
+    "city": "Senigallia",
+    "genres": ["Hip hop"],
+    "decades": ["00", "10"],
+    "spotify": "7u710e44HW3K7A5eTnRqHC"
+  },
+  {
+    "name": "Sfera Ebbasta",
+    "city": "Milan",
+    "genres": ["Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "23TFHmajVfBtlRx5MXqgoz"
+  },
+  {
+    "name": "Mala Rodríguez",
+    "city": "Seville",
+    "genres": ["Hip hop", "Latin"],
+    "decades": ["00", "10"],
+    "spotify": "3Ces1OJeGOVGcUB0wPaPXJ"
+  },
+  {
+    "name": "Looptroop Rockers",
+    "city": "Västerås",
+    "genres": ["Hip hop"],
+    "decades": ["00"],
+    "spotify": "53bap4fIHfhPGNrU4STPpe"
+  },
+  {
+    "name": "Yung Lean",
+    "city": "Stockholm",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "67lytN32YpUxiSeWlKfHJ3"
+  },
+  {
+    "name": "Oxxxymiron",
+    "city": "Saint Petersburg",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "1gCOYbJNUa1LBVO5rlx0jB"
+  },
+  {
+    "name": "Kaliber 44",
+    "city": "Katowice",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "2UTeT9IOjc4x9MeQWA0Hrx"
+  },
+  {
+    "name": "Sagopa Kajmer",
+    "city": "Samsun",
+    "genres": ["Hip hop"],
+    "decades": ["00"],
+    "spotify": "1KXTegXtnCPKXjRaX1llcD"
+  },
+  {
+    "name": "Cartel de Santa",
+    "city": "Santa Catarina",
+    "genres": ["Hip hop"],
+    "decades": ["00", "10"],
+    "spotify": "07PdYoE4jVRF6Ut40GgVSP"
+  },
+  {
+    "name": "Control Machete",
+    "city": "Monterrey",
+    "genres": ["Hip hop"],
+    "decades": ["90"],
+    "spotify": "628gUkswCfCS1hIOOHmIpK"
+  },
+  {
+    "name": "Residente",
+    "city": "San Juan",
+    "genres": ["Hip hop", "Latin"],
+    "decades": ["10", "20"],
+    "spotify": "5GcWBUX00IPuWVGMIRK1sS"
+  },
+  {
+    "name": "Vico C",
+    "city": "San Juan",
+    "genres": ["Hip hop", "Latin"],
+    "decades": ["80", "90"],
+    "spotify": "0GutRVONcyyBj1WduodFc6"
+  },
+  {
+    "name": "Marcelo D2",
+    "city": "Rio de Janeiro",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "1vEN3d3dJbmdHQpXD6AIkL"
+  },
+  {
+    "name": "Emicida",
+    "city": "São Paulo",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "2d9LRvQJnAXRijqIJDDs2K"
+  },
+  {
+    "name": "Criolo",
+    "city": "São Paulo",
+    "genres": ["Hip hop", "Latin"],
+    "decades": ["10"],
+    "spotify": "37ZflmHTdxkSLQuT8w9NBs"
+  },
+  {
+    "name": "Bizarrap",
+    "city": "Ramos Mejía",
+    "genres": ["Hip hop", "Electronic"],
+    "decades": ["10", "20"],
+    "spotify": "716NhGYqD1jl2wI1Qkgq36"
+  },
+  {
+    "name": "Trueno",
+    "city": "Buenos Aires",
+    "genres": ["Hip hop", "Latin"],
+    "decades": ["20"],
+    "spotify": "2x7PC78TmgqpEIjaGAZ0Oz"
+  },
+  {
+    "name": "Tiger JK",
+    "city": "Seoul",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "11S00dFcvNvJahis8MTGMD"
+  },
+  {
+    "name": "Jay Park",
+    "city": "Seattle",
+    "genres": ["Hip hop", "Pop"],
+    "decades": ["10"],
+    "spotify": "4XDi67ZENZcbfKnvMnTYsI"
+  },
+  {
+    "name": "Rip Slyme",
+    "city": "Tokyo",
+    "genres": ["Hip hop"],
+    "decades": ["00"],
+    "spotify": "5kgH3qVSSDPPmKnQfrkblH"
+  },
+  {
+    "name": "Rhymester",
+    "city": "Tokyo",
+    "genres": ["Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "2S6A6zkTKElCA0BJku4FBZ"
+  },
+  {
+    "name": "Higher Brothers",
+    "city": "Chengdu",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "07ZhipyrvoyNoJejeyM0PQ"
+  },
+  {
+    "name": "Rich Brian",
+    "city": "Jakarta",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "2IDLDx25HU1nQMKde4n61a"
+  },
+  {
+    "name": "Raftaar",
+    "city": "Delhi",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "5UdFr0GeO7jKIaNIJgwB36"
+  },
+  {
+    "name": "The Kid Laroi",
+    "city": "Sydney",
+    "genres": ["Hip hop", "Pop"],
+    "decades": ["20"],
+    "spotify": "2tIP7SsRs7vjIcLrU85W8J"
+  },
+  {
+    "name": "Sampa the Great",
+    "city": "Lusaka",
+    "genres": ["Hip hop", "African pop"],
+    "decades": ["10", "20"],
+    "spotify": "7fw0E8WHdG3r9SuPBcGmWk"
+  },
+  {
+    "name": "Nasty C",
+    "city": "Durban",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "2gzWmhOZhDN6gXL49JW9qj"
+  },
+  {
+    "name": "Die Antwoord",
+    "city": "Cape Town",
+    "genres": ["Hip hop", "Electronic"],
+    "decades": ["10"],
+    "spotify": "6urkHDoIVO1WO8vNIwcJmM"
+  },
+  {
+    "name": "M.anifest",
+    "city": "Accra",
+    "genres": ["Hip hop", "African pop"],
+    "decades": ["10"],
+    "spotify": "1DHw3LmhwuCZUaHtMhMpGX"
+  },
+  {
+    "name": "Khaligraph Jones",
+    "city": "Nairobi",
+    "genres": ["Hip hop"],
+    "decades": ["10"],
+    "spotify": "1xxXRVpuEm3X3p1QEm61Az"
+  },
+  {
+    "name": "Ray Charles",
+    "city": "Albany",
+    "genres": ["Soul and funk", "Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "1eYhYunlNJlDoQhtYBvPsi"
+  },
+  {
+    "name": "Sam & Dave",
+    "city": "Miami",
+    "genres": ["Soul and funk"],
+    "decades": ["60"],
+    "spotify": "2BVYdY4PyfCF9z4NrkhEB2"
+  },
+  {
+    "name": "Wilson Pickett",
+    "city": "Prattville",
+    "genres": ["Soul and funk"],
+    "decades": ["60"],
+    "spotify": "0N5PyKJzS3M1XNlaCL7bbE"
+  },
+  {
+    "name": "Percy Sledge",
+    "city": "Leighton",
+    "genres": ["Soul and funk"],
+    "decades": ["60"],
+    "spotify": "3rRmDmzPcAFwcUDvG5gBqO"
+  },
+  {
+    "name": "The Temptations",
+    "city": "Detroit",
+    "genres": ["Soul and funk"],
+    "decades": ["60", "70"],
+    "spotify": "3RwQ26hR2tJtA8F9p2n7jG"
+  },
+  {
+    "name": "The Supremes",
+    "city": "Detroit",
+    "genres": ["Soul and funk", "Pop"],
+    "decades": ["60"],
+    "spotify": "57bUPid8xztkieZfS7OlEV"
+  },
+  {
+    "name": "Diana Ross",
+    "city": "Detroit",
+    "genres": ["Soul and funk", "Pop"],
+    "decades": ["70", "80"],
+    "spotify": "3MdG05syQeRYPPcClLaUGl"
+  },
+  {
+    "name": "Smokey Robinson",
+    "city": "Detroit",
+    "genres": ["Soul and funk"],
+    "decades": ["60", "70"],
+    "spotify": "0h9smro0z3HqUbD94jotU8"
+  },
+  {
+    "name": "Four Tops",
+    "city": "Detroit",
+    "genres": ["Soul and funk"],
+    "decades": ["60"],
+    "spotify": "7fIvjotigTGWqjIz6EP1i4"
+  },
+  {
+    "name": "Funkadelic",
+    "city": "Plainfield",
+    "genres": ["Soul and funk", "Rock"],
+    "decades": ["70"],
+    "spotify": "450o9jw6AtiQlQkHCdH6Ru"
+  },
+  {
+    "name": "Parliament",
+    "city": "Plainfield",
+    "genres": ["Soul and funk"],
+    "decades": ["70"],
+    "spotify": "5SMVzTJyKFJ7TUb46DglcH"
+  },
+  {
+    "name": "Gladys Knight & the Pips",
+    "city": "Atlanta",
+    "genres": ["Soul and funk"],
+    "decades": ["60", "70"],
+    "spotify": "0TF2NxkJZPQoX1H53rEFM1"
+  },
+  {
+    "name": "Etta James",
+    "city": "Los Angeles",
+    "genres": ["Soul and funk", "Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "0iOVhN3tnSvgDbcg25JoJb"
+  },
+  {
+    "name": "Barry White",
+    "city": "Los Angeles",
+    "genres": ["Soul and funk"],
+    "decades": ["70"],
+    "spotify": "3rfgbfpPSfXY40lzRK7Syt"
+  },
+  {
+    "name": "Bill Withers",
+    "city": "Slab Fork",
+    "genres": ["Soul and funk"],
+    "decades": ["70"],
+    "spotify": "1ThoqLcyIYvZn7iWbj8fsj"
+  },
+  {
+    "name": "War",
+    "city": "Long Beach",
+    "genres": ["Soul and funk"],
+    "decades": ["70"],
+    "spotify": "3ICyfoySNDZqtBVmaBT84I"
+  },
+  {
+    "name": "Tower of Power",
+    "city": "Oakland",
+    "genres": ["Soul and funk"],
+    "decades": ["70"],
+    "spotify": "0JCxGVxsISZzJHJPUOtceB"
+  },
+  {
+    "name": "The Staple Singers",
+    "city": "Chicago",
+    "genres": ["Soul and funk"],
+    "decades": ["60", "70"],
+    "spotify": "7xGGqA85UIWX1GoTVM4itC"
+  },
+  {
+    "name": "Minnie Riperton",
+    "city": "Chicago",
+    "genres": ["Soul and funk"],
+    "decades": ["70"],
+    "spotify": "2i1IdHG5w0wiSmJGoqAGlj"
+  },
+  {
+    "name": "Donny Hathaway",
+    "city": "St. Louis",
+    "genres": ["Soul and funk"],
+    "decades": ["70"],
+    "spotify": "0HU0U9kdXEHZVxUNbuQe8S"
+  },
+  {
+    "name": "Ike & Tina Turner",
+    "city": "St. Louis",
+    "genres": ["Soul and funk"],
+    "decades": ["60", "70"],
+    "spotify": "1ZikppG9dPedbIgMfnfx8k"
+  },
+  {
+    "name": "Tina Turner",
+    "city": "Nutbush",
+    "genres": ["Pop", "Soul and funk"],
+    "decades": ["80"],
+    "spotify": "1zuJe6b1roixEKMOtyrEak"
+  },
+  {
+    "name": "Booker T. & the M.G.'s",
+    "city": "Memphis",
+    "genres": ["Soul and funk"],
+    "decades": ["60"],
+    "spotify": "2vDV0T8sxx2ENnKXds75e5"
+  },
+  {
+    "name": "The Isley Brothers",
+    "city": "Cincinnati",
+    "genres": ["Soul and funk"],
+    "decades": ["60", "70"],
+    "spotify": "53QzNeFpzAaXYnrDBbDrIp"
+  },
+  {
+    "name": "Ohio Players",
+    "city": "Dayton",
+    "genres": ["Soul and funk"],
+    "decades": ["70"],
+    "spotify": "6m30rs1IQqnWqV5nKMpU7U"
+  },
+  {
+    "name": "Zapp",
+    "city": "Hamilton, Ohio",
+    "genres": ["Soul and funk"],
+    "decades": ["80"],
+    "spotify": "449TvpEMrcycZhqANdqXvU"
+  },
+  {
+    "name": "The Meters",
+    "city": "New Orleans",
+    "genres": ["Soul and funk"],
+    "decades": ["60", "70"],
+    "spotify": "2JRvXPGWiINrnJljNJhG5s"
+  },
+  {
+    "name": "Allen Toussaint",
+    "city": "New Orleans",
+    "genres": ["Soul and funk"],
+    "decades": ["60", "70"],
+    "spotify": "63aP18bg2ABSOqSNQcAMNy"
+  },
+  {
+    "name": "Dr. John",
+    "city": "New Orleans",
+    "genres": ["Soul and funk", "Jazz and blues"],
+    "decades": ["60", "70"],
+    "spotify": "320TrJub4arztwXRm7kqVO"
+  },
+  {
+    "name": "Harold Melvin & the Blue Notes",
+    "city": "Philadelphia",
+    "genres": ["Soul and funk"],
+    "decades": ["70"],
+    "spotify": "438JBZR1AR0l04AzcYW9gy"
+  },
+  {
+    "name": "Teddy Pendergrass",
+    "city": "Philadelphia",
+    "genres": ["Soul and funk"],
+    "decades": ["70", "80"],
+    "spotify": "68kACMx6A3D2BYiO056MeQ"
+  },
+  {
+    "name": "Patti LaBelle",
+    "city": "Philadelphia",
+    "genres": ["Soul and funk"],
+    "decades": ["70", "80"],
+    "spotify": "0ty0xha1dbprYIUAQufkFn"
+  },
+  {
+    "name": "Boyz II Men",
+    "city": "Philadelphia",
+    "genres": ["Soul and funk", "Pop"],
+    "decades": ["90"],
+    "spotify": "6O74knDqdv3XaWtkII7Xjp"
+  },
+  {
+    "name": "Kool & the Gang",
+    "city": "Jersey City",
+    "genres": ["Soul and funk"],
+    "decades": ["70", "80"],
+    "spotify": "3VNITwohbvU5Wuy5PC6dsI"
+  },
+  {
+    "name": "Luther Vandross",
+    "city": "New York",
+    "genres": ["Soul and funk"],
+    "decades": ["80"],
+    "spotify": "19y5MFBH7gohEdGwKM7QsP"
+  },
+  {
+    "name": "Alicia Keys",
+    "city": "New York",
+    "genres": ["Soul and funk", "Pop"],
+    "decades": ["00", "10"],
+    "spotify": "3DiDSECUqqY1AuBP8qtaIa"
+  },
+  {
+    "name": "Mary J. Blige",
+    "city": "Yonkers",
+    "genres": ["Soul and funk", "Hip hop"],
+    "decades": ["90", "00"],
+    "spotify": "1XkoF8ryArs86LZvFOkbyr"
+  },
+  {
+    "name": "Aaliyah",
+    "city": "Detroit",
+    "genres": ["Soul and funk", "Pop"],
+    "decades": ["90"],
+    "spotify": "0urTpYCsixqZwgNTkPJOJ4"
+  },
+  {
+    "name": "Sharon Jones & the Dap-Kings",
+    "city": "New York",
+    "genres": ["Soul and funk"],
+    "decades": ["00", "10"],
+    "spotify": "6LufpoVlIYKQCu9Gjpk8B7"
+  },
+  {
+    "name": "Charles Bradley",
+    "city": "New York",
+    "genres": ["Soul and funk"],
+    "decades": ["10"],
+    "spotify": "462T0buQ5ScBUQCRpodDRf"
+  },
+  {
+    "name": "Commodores",
+    "city": "Tuskegee",
+    "genres": ["Soul and funk"],
+    "decades": ["70", "80"],
+    "spotify": "6twIAGnYuIT1pncMAsXnEm"
+  },
+  {
+    "name": "Lionel Richie",
+    "city": "Tuskegee",
+    "genres": ["Soul and funk", "Pop"],
+    "decades": ["80"],
+    "spotify": "3gMaNLQm7D9MornNILzdSl"
+  },
+  {
+    "name": "The Gap Band",
+    "city": "Tulsa",
+    "genres": ["Soul and funk"],
+    "decades": ["80"],
+    "spotify": "4TwHRCIu3Xg9fjS3l7owkp"
+  },
+  {
+    "name": "Rick James",
+    "city": "Buffalo",
+    "genres": ["Soul and funk"],
+    "decades": ["70", "80"],
+    "spotify": "0FrpdcVlJQqibaz5HfBUrL"
+  },
+  {
+    "name": "Janet Jackson",
+    "city": "Gary",
+    "genres": ["Pop", "Soul and funk"],
+    "decades": ["80", "90"],
+    "spotify": "4qwGe91Bz9K2T8jXTZ815W"
+  },
+  {
+    "name": "The Jackson 5",
+    "city": "Gary",
+    "genres": ["Soul and funk", "Pop"],
+    "decades": ["60", "70"],
+    "spotify": "2iE18Oxc8YSumAU232n4rW"
+  },
+  {
+    "name": "Toni Braxton",
+    "city": "Severn",
+    "genres": ["Soul and funk"],
+    "decades": ["90"],
+    "spotify": "3X458ddYA2YcVWuVIGGOYe"
+  },
+  {
+    "name": "Usher",
+    "city": "Atlanta",
+    "genres": ["Soul and funk", "Pop"],
+    "decades": ["90", "00"],
+    "spotify": "23zg3TcAtWQy7J6upgbUnj"
+  },
+  {
+    "name": "TLC",
+    "city": "Atlanta",
+    "genres": ["Soul and funk", "Pop"],
+    "decades": ["90"],
+    "spotify": "0TImkz4nPqjegtVSMZnMRq"
+  },
+  {
+    "name": "Destiny's Child",
+    "city": "Houston",
+    "genres": ["Soul and funk", "Pop"],
+    "decades": ["90", "00"],
+    "spotify": "1Y8cdNmUJH7yBTd9yOvr5i"
+  },
+  {
+    "name": "Solange",
+    "city": "Houston",
+    "genres": ["Soul and funk"],
+    "decades": ["00", "10"],
+    "spotify": "2auiVi8sUZo17dLy1HwrTU"
+  },
+  {
+    "name": "Leon Bridges",
+    "city": "Fort Worth",
+    "genres": ["Soul and funk"],
+    "decades": ["10"],
+    "spotify": "3qnGvpP8Yth1AqSBMqON5x"
+  },
+  {
+    "name": "Anderson .Paak",
+    "city": "Oxnard",
+    "genres": ["Soul and funk", "Hip hop"],
+    "decades": ["10", "20"],
+    "spotify": "3jK9MiCrA42lLAdMGUZpwa"
+  },
+  {
+    "name": "Frank Ocean",
+    "city": "New Orleans",
+    "genres": ["Soul and funk"],
+    "decades": ["10"],
+    "spotify": "2h93pZq0e7k5yf4dywlkpM"
+  },
+  {
+    "name": "SZA",
+    "city": "Maplewood",
+    "genres": ["Soul and funk"],
+    "decades": ["10", "20"],
+    "spotify": "7tYKF4w9nC0nq9CsPZTHyP"
+  },
+  {
+    "name": "Janelle Monáe",
+    "city": "Kansas City, Kansas",
+    "genres": ["Soul and funk", "Pop"],
+    "decades": ["10"],
+    "spotify": "6ueGR6SWhUJfvEhqkvMsVs"
+  },
+  {
+    "name": "Vulfpeck",
+    "city": "Ann Arbor",
+    "genres": ["Soul and funk"],
+    "decades": ["10"],
+    "spotify": "7pXu47GoqSYRajmBCjxdD6"
+  },
+  {
+    "name": "Steve Lacy",
+    "city": "Compton",
+    "genres": ["Soul and funk"],
+    "decades": ["10", "20"],
+    "spotify": "57vWImR43h4CaDao012Ofp"
+  },
+  {
+    "name": "Miguel",
+    "city": "Los Angeles",
+    "genres": ["Soul and funk"],
+    "decades": ["10"],
+    "spotify": "360IAlyVv4PCEVjgyMZrxK"
+  },
+  {
+    "name": "The Weeknd",
+    "city": "Toronto",
+    "genres": ["Pop", "Soul and funk"],
+    "decades": ["10", "20"],
+    "spotify": "1Xyo4u8uXC1ZmMpatF05PJ"
+  },
+  {
+    "name": "Daniel Caesar",
+    "city": "Oshawa",
+    "genres": ["Soul and funk"],
+    "decades": ["10", "20"],
+    "spotify": "20wkVLutqVOYrc0kxFs7rA"
+  },
+  {
+    "name": "Sade",
+    "city": "London",
+    "genres": ["Soul and funk"],
+    "decades": ["80", "90"],
+    "spotify": "47zz7sob9NUcODy0BTDvKx"
+  },
+  {
+    "name": "Soul II Soul",
+    "city": "London",
+    "genres": ["Soul and funk", "Electronic"],
+    "decades": ["80", "90"],
+    "spotify": "2sIx6SmAMw9IBySG3Uj0jf"
+  },
+  {
+    "name": "Jamiroquai",
+    "city": "London",
+    "genres": ["Soul and funk"],
+    "decades": ["90", "00"],
+    "spotify": "6J7biCazzYhU3gM9j1wfid"
+  },
+  {
+    "name": "Seal",
+    "city": "London",
+    "genres": ["Soul and funk", "Pop"],
+    "decades": ["90"],
+    "spotify": "5GtMEZEeFFsuHY8ad4kOxv"
+  },
+  {
+    "name": "The Brand New Heavies",
+    "city": "London",
+    "genres": ["Soul and funk"],
+    "decades": ["90"],
+    "spotify": "3DEveX6KVzhPDqq2VRuN14"
+  },
+  {
+    "name": "Michael Kiwanuka",
+    "city": "London",
+    "genres": ["Soul and funk"],
+    "decades": ["10"],
+    "spotify": "0bzfPKdbXL5ezYW2z3UGQj"
+  },
+  {
+    "name": "Jorja Smith",
+    "city": "Walsall",
+    "genres": ["Soul and funk"],
+    "decades": ["10", "20"],
+    "spotify": "1CoZyIx7UvdxT5c8UkMzHd"
+  },
+  {
+    "name": "Joss Stone",
+    "city": "Dover",
+    "genres": ["Soul and funk"],
+    "decades": ["00"],
+    "spotify": "7bvcQXJHkFiN1ppIN3q4fi"
+  },
+  {
+    "name": "Dusty Springfield",
+    "city": "London",
+    "genres": ["Pop", "Soul and funk"],
+    "decades": ["60"],
+    "spotify": "5zaXYwewAXedKNCff45U5l"
+  },
+  {
+    "name": "Simply Red",
+    "city": "Manchester",
+    "genres": ["Soul and funk", "Pop"],
+    "decades": ["80", "90"],
+    "spotify": "1fa0cOhromAZdq2xRA4vv8"
+  },
+  {
+    "name": "Corinne Bailey Rae",
+    "city": "Leeds",
+    "genres": ["Soul and funk"],
+    "decades": ["00"],
+    "spotify": "29WzbAQtDnBJF09es0uddn"
+  },
+  {
+    "name": "Average White Band",
+    "city": "Dundee",
+    "genres": ["Soul and funk"],
+    "decades": ["70"],
+    "spotify": "3tx8fyu3c4OBP5nejYtUOb"
+  },
+  {
+    "name": "Hot Chocolate",
+    "city": "London",
+    "genres": ["Soul and funk"],
+    "decades": ["70"],
+    "spotify": "2k25Qm8ChsJQg5kJnCKTkV"
+  },
+  {
+    "name": "Tim Maia",
+    "city": "Rio de Janeiro",
+    "genres": ["Soul and funk", "Latin"],
+    "decades": ["70"],
+    "spotify": "0jOs0wnXCu1bGGP7kh5uIu"
+  },
+  {
+    "name": "Seu Jorge",
+    "city": "Rio de Janeiro",
+    "genres": ["Latin", "Soul and funk"],
+    "decades": ["00"],
+    "spotify": "0i1s9WcIu0PrUvHzALgofo"
+  },
+  {
+    "name": "Marcos Valle",
+    "city": "Rio de Janeiro",
+    "genres": ["Latin", "Soul and funk"],
+    "decades": ["60", "70"],
+    "spotify": "5I0EPnV9gwrZYTbScjnaOk"
+  },
+  {
+    "name": "Aṣa",
+    "city": "Lagos",
+    "genres": ["Soul and funk", "African pop"],
+    "decades": ["00", "10"],
+    "spotify": "0upXUo04k4k8bGVSkmgrSc"
+  },
+  {
+    "name": "Selah Sue",
+    "city": "Leuven",
+    "genres": ["Soul and funk"],
+    "decades": ["10"],
+    "spotify": "5Oc4knEQaid8K7AFqO5lHu"
+  },
+  {
+    "name": "Charlie Parker",
+    "city": "Kansas City",
+    "genres": ["Jazz and blues"],
+    "decades": ["50"],
+    "spotify": "4Ww5mwS7BWYjoZTUIrMHfC"
+  },
+  {
+    "name": "Count Basie",
+    "city": "Kansas City",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "2jFZlvIea42ZvcCw4OeEdA"
+  },
+  {
+    "name": "Bill Evans",
+    "city": "Plainfield",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60", "70"],
+    "spotify": "4jXfFzeP66Zy67HM2mvIIF"
+  },
+  {
+    "name": "Sonny Rollins",
+    "city": "New York",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "1VEzN9lxvG6KPR3QQGsebR"
+  },
+  {
+    "name": "Ornette Coleman",
+    "city": "Fort Worth",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "47odibUtrN3lnWx0p0pk2P"
+  },
+  {
+    "name": "Cannonball Adderley",
+    "city": "Tampa",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "5v74mT11KGJqadf9sLw4dA"
+  },
+  {
+    "name": "Wes Montgomery",
+    "city": "Indianapolis",
+    "genres": ["Jazz and blues"],
+    "decades": ["60"],
+    "spotify": "03YhcM6fxypfwckPCQV8pQ"
+  },
+  {
+    "name": "Freddie Hubbard",
+    "city": "Indianapolis",
+    "genres": ["Jazz and blues"],
+    "decades": ["60", "70"],
+    "spotify": "0fTHKjepK5HWOrb2rkS5Em"
+  },
+  {
+    "name": "Wayne Shorter",
+    "city": "Newark",
+    "genres": ["Jazz and blues"],
+    "decades": ["60", "70"],
+    "spotify": "0ZqhrTXYPA9DZR527ZnFdO"
+  },
+  {
+    "name": "Sarah Vaughan",
+    "city": "Newark",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "1bgyxtWjZwA5PQlDsvs9b8"
+  },
+  {
+    "name": "Stan Getz",
+    "city": "Philadelphia",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "0FMucZsEnCxs5pqBjHjIc8"
+  },
+  {
+    "name": "Lee Morgan",
+    "city": "Philadelphia",
+    "genres": ["Jazz and blues"],
+    "decades": ["60"],
+    "spotify": "38C3okxv3fyyOIQUVPCdGX"
+  },
+  {
+    "name": "McCoy Tyner",
+    "city": "Philadelphia",
+    "genres": ["Jazz and blues"],
+    "decades": ["60", "70"],
+    "spotify": "2EsmKkHsXK0WMNGOtIhbxr"
+  },
+  {
+    "name": "Chick Corea",
+    "city": "Chelsea",
+    "genres": ["Jazz and blues"],
+    "decades": ["60", "70"],
+    "spotify": "5olDKSsFhhmwh8UCWwKtpq"
+  },
+  {
+    "name": "Keith Jarrett",
+    "city": "Allentown",
+    "genres": ["Jazz and blues"],
+    "decades": ["70", "80"],
+    "spotify": "0F3Aew9DSd6fb6192K1K0Y"
+  },
+  {
+    "name": "Quincy Jones",
+    "city": "Chicago",
+    "genres": ["Jazz and blues", "Soul and funk"],
+    "decades": ["60", "70", "80"],
+    "spotify": "3rxIQc9kWT6Ueg4BhnOwRK"
+  },
+  {
+    "name": "Ahmad Jamal",
+    "city": "Pittsburgh",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "6gc6oo3u2f7SqTd4mhe81O"
+  },
+  {
+    "name": "George Benson",
+    "city": "Pittsburgh",
+    "genres": ["Jazz and blues", "Soul and funk"],
+    "decades": ["70", "80"],
+    "spotify": "4N8BwYTEC6XqykGvXXlmfv"
+  },
+  {
+    "name": "Nat King Cole",
+    "city": "Montgomery",
+    "genres": ["Jazz and blues", "Pop"],
+    "decades": ["50", "60"],
+    "spotify": "7v4imS0moSyGdXyLgVTIV7"
+  },
+  {
+    "name": "Frank Sinatra",
+    "city": "Hoboken",
+    "genres": ["Pop", "Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "1Mxqyy3pSjf8kZZL4QVxS0"
+  },
+  {
+    "name": "Norah Jones",
+    "city": "Grapevine",
+    "genres": ["Jazz and blues"],
+    "decades": ["00"],
+    "spotify": "2Kx7MNY7cI1ENniW7vT30N"
+  },
+  {
+    "name": "Robert Glasper",
+    "city": "Houston",
+    "genres": ["Jazz and blues"],
+    "decades": ["00", "10"],
+    "spotify": "5cM1PvItlR21WUyBnsdMcn"
+  },
+  {
+    "name": "Esperanza Spalding",
+    "city": "Portland",
+    "genres": ["Jazz and blues"],
+    "decades": ["00", "10"],
+    "spotify": "5bepW5vcdRzheNc0F8lHJ5"
+  },
+  {
+    "name": "Diana Krall",
+    "city": "Nanaimo",
+    "genres": ["Jazz and blues"],
+    "decades": ["90", "00"],
+    "spotify": "5z1VAFwT35EVvCp1XlZZuL"
+  },
+  {
+    "name": "Gil Scott-Heron",
+    "city": "New York",
+    "genres": ["Soul and funk", "Jazz and blues"],
+    "decades": ["70", "80"],
+    "spotify": "0kEfub5RzlZOB2zGomqVSU"
+  },
+  {
+    "name": "Snarky Puppy",
+    "city": "Denton",
+    "genres": ["Jazz and blues"],
+    "decades": ["10"],
+    "spotify": "7ENzCHnmJUr20nUjoZ0zZ1"
+  },
+  {
+    "name": "Thundercat",
+    "city": "Los Angeles",
+    "genres": ["Jazz and blues", "Soul and funk"],
+    "decades": ["10"],
+    "spotify": "4frXpPxQQZwbCu3eTGnZEw"
+  },
+  {
+    "name": "Trombone Shorty",
+    "city": "New Orleans",
+    "genres": ["Jazz and blues"],
+    "decades": ["10"],
+    "spotify": "37ZvFp654tY74Z1D2TLOGR"
+  },
+  {
+    "name": "Professor Longhair",
+    "city": "New Orleans",
+    "genres": ["Jazz and blues"],
+    "decades": ["50"],
+    "spotify": "2RyY5yFlJh6jIPfMDhHgyD"
+  },
+  {
+    "name": "Koko Taylor",
+    "city": "Chicago",
+    "genres": ["Jazz and blues"],
+    "decades": ["60", "70"],
+    "spotify": "04qIJRFjTmvW5I1DMyGE1R"
+  },
+  {
+    "name": "Albert King",
+    "city": "St. Louis",
+    "genres": ["Jazz and blues"],
+    "decades": ["60", "70"],
+    "spotify": "5aygfDCEaX5KTZOxSCpT9o"
+  },
+  {
+    "name": "T-Bone Walker",
+    "city": "Dallas",
+    "genres": ["Jazz and blues"],
+    "decades": ["50"],
+    "spotify": "6nPKmEbQmR8jGZEm7ArOFX"
+  },
+  {
+    "name": "Bobby \"Blue\" Bland",
+    "city": "Memphis",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "48nwxUvPJZkm8uPa7xMzmj"
+  },
+  {
+    "name": "Bonnie Raitt",
+    "city": "Burbank",
+    "genres": ["Jazz and blues", "Rock"],
+    "decades": ["70", "90"],
+    "spotify": "4KDyYWR7IpxZ7xrdYbKrqY"
+  },
+  {
+    "name": "Robert Cray",
+    "city": "Tacoma",
+    "genres": ["Jazz and blues"],
+    "decades": ["80", "90"],
+    "spotify": "6eMlKSBFAoXVJLoeHmwKEj"
+  },
+  {
+    "name": "Gary Clark Jr.",
+    "city": "Austin",
+    "genres": ["Jazz and blues", "Rock"],
+    "decades": ["10"],
+    "spotify": "01aC2ikO4Xgb2LUpf9JfKp"
+  },
+  {
+    "name": "Taj Mahal",
+    "city": "Springfield",
+    "genres": ["Jazz and blues"],
+    "decades": ["60", "70"],
+    "spotify": "1aTDTChWWyiJH3SEnYrdVp"
+  },
+  {
+    "name": "Mississippi Fred McDowell",
+    "city": "Como",
+    "genres": ["Jazz and blues"],
+    "decades": ["60"],
+    "spotify": "0elA30wLp3RmiPaGtU2jhQ"
+  },
+  {
+    "name": "Joe Bonamassa",
+    "city": "New Hartford",
+    "genres": ["Jazz and blues"],
+    "decades": ["00", "10"],
+    "spotify": "2SNzxY1OsSCHBLVi77mpPQ"
+  },
+  {
+    "name": "John Mayall",
+    "city": "Manchester",
+    "genres": ["Jazz and blues"],
+    "decades": ["60"],
+    "spotify": "5s4z3mRAE7nxE3jjft8J3h"
+  },
+  {
+    "name": "Eric Clapton",
+    "city": "Ripley",
+    "genres": ["Rock", "Jazz and blues"],
+    "decades": ["70", "80", "90"],
+    "spotify": "6PAt558ZEZl0DmdXlnjMgD"
+  },
+  {
+    "name": "Sons of Kemet",
+    "city": "London",
+    "genres": ["Jazz and blues"],
+    "decades": ["10"],
+    "spotify": "3pvRbmrqOyFxB2Eext4Dki"
+  },
+  {
+    "name": "Jamie Cullum",
+    "city": "London",
+    "genres": ["Jazz and blues", "Pop"],
+    "decades": ["00"],
+    "spotify": "3XxxEq6BREC57nCWXbQZ7o"
+  },
+  {
+    "name": "GoGo Penguin",
+    "city": "Manchester",
+    "genres": ["Jazz and blues"],
+    "decades": ["10"],
+    "spotify": "19f2JXwlRU26376TCKmp6L"
+  },
+  {
+    "name": "Stéphane Grappelli",
+    "city": "Paris",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60", "70"],
+    "spotify": "6AfbDYupHV5e6nse9W6tKG"
+  },
+  {
+    "name": "Michel Petrucciani",
+    "city": "Montélimar",
+    "genres": ["Jazz and blues"],
+    "decades": ["80", "90"],
+    "spotify": "13kHQ586h4Lm9iwVyS2b3K"
+  },
+  {
+    "name": "Ibrahim Maalouf",
+    "city": "Beirut",
+    "genres": ["Jazz and blues"],
+    "decades": ["00", "10"],
+    "spotify": "0NSO0g40h9CTj13hKPskeb"
+  },
+  {
+    "name": "Avishai Cohen",
+    "city": "Jerusalem",
+    "genres": ["Jazz and blues"],
+    "decades": ["00", "10"],
+    "spotify": "5wu05jGsVMAFHYMYHqCB9l"
+  },
+  {
+    "name": "Enrico Rava",
+    "city": "Turin",
+    "genres": ["Jazz and blues"],
+    "decades": ["70", "80"],
+    "spotify": "0NLlZlYs28ClkYXasvqmjy"
+  },
+  {
+    "name": "Toots Thielemans",
+    "city": "Brussels",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "60"],
+    "spotify": "0KyolDFb1RjJQb4qXZKCqo"
+  },
+  {
+    "name": "Melody Gardot",
+    "city": "Philadelphia",
+    "genres": ["Jazz and blues"],
+    "decades": ["00", "10"],
+    "spotify": "2P1puQXmG48EVLBrHbum1J"
+  },
+  {
+    "name": "Nils Petter Molvær",
+    "city": "Sula",
+    "genres": ["Jazz and blues", "Electronic"],
+    "decades": ["90", "00"],
+    "spotify": "2r1f1zkIjuQ7ETeJHsXpsc"
+  },
+  {
+    "name": "Leszek Możdżer",
+    "city": "Gdańsk",
+    "genres": ["Jazz and blues"],
+    "decades": ["00"],
+    "spotify": "4iJve8QGQMl0PpIDmRG73G"
+  },
+  {
+    "name": "Toshiko Akiyoshi",
+    "city": "Tokyo",
+    "genres": ["Jazz and blues"],
+    "decades": ["50", "70"],
+    "spotify": "3HnrKwN3HT9BXwyrDWQCFx"
+  },
+  {
+    "name": "Casiopea",
+    "city": "Tokyo",
+    "genres": ["Jazz and blues"],
+    "decades": ["80"],
+    "spotify": "0lRXEutklZUeNdWIJA1NI0"
+  },
+  {
+    "name": "T-Square",
+    "city": "Tokyo",
+    "genres": ["Jazz and blues"],
+    "decades": ["80"],
+    "spotify": "7BwOjwl5mKpGVIvzvqEcie"
+  },
+  {
+    "name": "Sadao Watanabe",
+    "city": "Utsunomiya",
+    "genres": ["Jazz and blues"],
+    "decades": ["60", "70"],
+    "spotify": "2hGDAhezELu9olOncSWZYI"
+  },
+  {
+    "name": "Arturo Sandoval",
+    "city": "Havana",
+    "genres": ["Jazz and blues", "Latin"],
+    "decades": ["80", "90"],
+    "spotify": "0MGQZNEMaEICyku3cSDrnJ"
+  },
+  {
+    "name": "Gato Barbieri",
+    "city": "Rosario",
+    "genres": ["Jazz and blues", "Latin"],
+    "decades": ["60", "70"],
+    "spotify": "7dXBi98p0mN5JCpBnU0XEm"
+  },
+  {
+    "name": "Nduduzo Makhathini",
+    "city": "Johannesburg",
+    "genres": ["Jazz and blues"],
+    "decades": ["10", "20"],
+    "spotify": "6EvFcDtvFuVugEtZNslkft"
+  },
+  {
+    "name": "Jeff Mills",
+    "city": "Detroit",
+    "genres": ["Electronic"],
+    "decades": ["90", "00"],
+    "spotify": "2eIDAcLKnWc4D350YyzvgS"
+  },
+  {
+    "name": "Carl Craig",
+    "city": "Detroit",
+    "genres": ["Electronic", "House"],
+    "decades": ["90", "00"],
+    "spotify": "17dbJyUCrxh4I7iyUrjaHU"
+  },
+  {
+    "name": "DJ Sneak",
+    "city": "Chicago",
+    "genres": ["House"],
+    "decades": ["90"],
+    "spotify": "5He9yPmPv0Du9hASUlTUjr"
+  },
+  {
+    "name": "Paul Johnson",
+    "city": "Chicago",
+    "genres": ["House"],
+    "decades": ["90"],
+    "spotify": "4BqZuFqHJ8CLn3ig0f1m0G"
+  },
+  {
+    "name": "Louie Vega",
+    "city": "New York",
+    "genres": ["House"],
+    "decades": ["90", "00"],
+    "spotify": "0xfbcFef5r50EMc8OPtD6z"
+  },
+  {
+    "name": "Robin S.",
+    "city": "New York",
+    "genres": ["House"],
+    "decades": ["90"],
+    "spotify": "2WvLeseDGPX1slhmxI59G3"
+  },
+  {
+    "name": "CeCe Peniston",
+    "city": "Phoenix",
+    "genres": ["House", "Pop"],
+    "decades": ["90"],
+    "spotify": "5UoVLCWzOKMIJ9iioof9OD"
+  },
+  {
+    "name": "Black Box",
+    "city": "Reggio Emilia",
+    "genres": ["House"],
+    "decades": ["80", "90"],
+    "spotify": "6tsRo8ErXzpHk3tQeH6GBW"
+  },
+  {
+    "name": "Eiffel 65",
+    "city": "Turin",
+    "genres": ["House", "Pop"],
+    "decades": ["90"],
+    "spotify": "64rxQRJsLgZwHHyWKB8fiF"
+  },
+  {
+    "name": "Benny Benassi",
+    "city": "Reggio Emilia",
+    "genres": ["House"],
+    "decades": ["00"],
+    "spotify": "4Ws2otunReOa6BbwxxpCt6"
+  },
+  {
+    "name": "David Guetta",
+    "city": "Paris",
+    "genres": ["House", "Pop"],
+    "decades": ["00", "10"],
+    "spotify": "1Cs0zKBU1kc0i8ypK3B9ai"
+  },
+  {
+    "name": "Laurent Garnier",
+    "city": "Paris",
+    "genres": ["House", "Electronic"],
+    "decades": ["90"],
+    "spotify": "3y1SoTOdrmRNTBVph5T0VZ"
+  },
+  {
+    "name": "Justice",
+    "city": "Paris",
+    "genres": ["Electronic", "House"],
+    "decades": ["00", "10"],
+    "spotify": "1gR0gsQYfi6joyO1dlp76N"
+  },
+  {
+    "name": "Étienne de Crécy",
+    "city": "Versailles",
+    "genres": ["House"],
+    "decades": ["90", "00"],
+    "spotify": "78YRbJhMi5kXKruiQGCJo7"
+  },
+  {
+    "name": "M83",
+    "city": "Antibes",
+    "genres": ["Electronic"],
+    "decades": ["00", "10"],
+    "spotify": "63MQldklfxkjYDoUE4Tppz"
+  },
+  {
+    "name": "Avicii",
+    "city": "Stockholm",
+    "genres": ["House", "Pop"],
+    "decades": ["10"],
+    "spotify": "1vCWHaC5f2uS3yhpwWbIA6"
+  },
+  {
+    "name": "Eric Prydz",
+    "city": "Täby",
+    "genres": ["House"],
+    "decades": ["00", "10"],
+    "spotify": "5sm0jQ1mq0dusiLtDJ2b4R"
+  },
+  {
+    "name": "Axwell",
+    "city": "Lund",
+    "genres": ["House"],
+    "decades": ["00", "10"],
+    "spotify": "1xNmvlEiICkRlRGqlNFZ43"
+  },
+  {
+    "name": "Kygo",
+    "city": "Bergen",
+    "genres": ["House", "Pop"],
+    "decades": ["10"],
+    "spotify": "23fqKkggKUBHNkbKtXEls4"
+  },
+  {
+    "name": "Todd Terje",
+    "city": "Oslo",
+    "genres": ["House", "Electronic"],
+    "decades": ["00", "10"],
+    "spotify": "49gaZqfow2v8EEQmjGyEIw"
+  },
+  {
+    "name": "Tiësto",
+    "city": "Breda",
+    "genres": ["Electronic", "House"],
+    "decades": ["00", "10"],
+    "spotify": "2o5jDhtHVPhrJdv3cEQ99Z"
+  },
+  {
+    "name": "Armin van Buuren",
+    "city": "Leiden",
+    "genres": ["Electronic"],
+    "decades": ["00", "10"],
+    "spotify": "0SfsnGyD8FpIN4U4WCkBZ5"
+  },
+  {
+    "name": "Martin Garrix",
+    "city": "Amstelveen",
+    "genres": ["House"],
+    "decades": ["10"],
+    "spotify": "60d24wfXkVzDSfLS6hyCjZ"
+  },
+  {
+    "name": "2 Unlimited",
+    "city": "Amsterdam",
+    "genres": ["Electronic"],
+    "decades": ["90"],
+    "spotify": "18JD8DVlD1fakDAw7E9LFC"
+  },
+  {
+    "name": "Technotronic",
+    "city": "Aalst",
+    "genres": ["House"],
+    "decades": ["80", "90"],
+    "spotify": "2Cd98zHVdZeOCisc6Gi2sB"
+  },
+  {
+    "name": "Paul Kalkbrenner",
+    "city": "Berlin",
+    "genres": ["Electronic"],
+    "decades": ["00", "10"],
+    "spotify": "0rasA5Z5h1ITtHelCpfu9R"
+  },
+  {
+    "name": "Robin Schulz",
+    "city": "Osnabrück",
+    "genres": ["House"],
+    "decades": ["10"],
+    "spotify": "3t5xRXzsuZmMDkQzgOX35S"
+  },
+  {
+    "name": "Zedd",
+    "city": "Kaiserslautern",
+    "genres": ["House", "Pop"],
+    "decades": ["10"],
+    "spotify": "2qxJFvFYMEDqd7ui6kSAcq"
+  },
+  {
+    "name": "Klaus Schulze",
+    "city": "Berlin",
+    "genres": ["Electronic"],
+    "decades": ["70", "80"],
+    "spotify": "3U2U4TR03ZuStsizrv0EJB"
+  },
+  {
+    "name": "Neu!",
+    "city": "Düsseldorf",
+    "genres": ["Electronic", "Rock"],
+    "decades": ["70"],
+    "spotify": "2CqEOngQOOMstJupNn6Hmf"
+  },
+  {
+    "name": "Alphaville",
+    "city": "Münster",
+    "genres": ["Pop", "Electronic"],
+    "decades": ["80"],
+    "spotify": "0xliTEbFfy5HQHvsTknTkX"
+  },
+  {
+    "name": "Modern Talking",
+    "city": "Berlin",
+    "genres": ["Pop"],
+    "decades": ["80"],
+    "spotify": "79bxUQsBIXO8nVLB9fYKf7"
+  },
+  {
+    "name": "Boney M.",
+    "city": "Offenbach",
+    "genres": ["Pop"],
+    "decades": ["70"],
+    "spotify": "54R6Y0I7jGUCveDTtI21nb"
+  },
+  {
+    "name": "Milli Vanilli",
+    "city": "Munich",
+    "genres": ["Pop"],
+    "decades": ["80"],
+    "spotify": "3vRclCt9VnNhYIxFMQCxuM"
+  },
+  {
+    "name": "Moderat",
+    "city": "Berlin",
+    "genres": ["Electronic"],
+    "decades": ["10"],
+    "spotify": "2exkZbmNqMKnT8LRWuxWgy"
+  },
+  {
+    "name": "New Order",
+    "city": "Manchester",
+    "genres": ["Electronic", "Rock"],
+    "decades": ["80", "90"],
+    "spotify": "0yNLKJebCb8Aueb54LYya3"
+  },
+  {
+    "name": "The Chemical Brothers",
+    "city": "Manchester",
+    "genres": ["Electronic"],
+    "decades": ["90", "00"],
+    "spotify": "1GhPHrq36VKCY3ucVaZCfo"
+  },
+  {
+    "name": "The Prodigy",
+    "city": "Braintree",
+    "genres": ["Electronic"],
+    "decades": ["90", "00"],
+    "spotify": "4k1ELeJKT1ISyDv8JivPpB"
+  },
+  {
+    "name": "Underworld",
+    "city": "Cardiff",
+    "genres": ["Electronic"],
+    "decades": ["90"],
+    "spotify": "1PXHzxRDiLnjqNrRn2Xbsa"
+  },
+  {
+    "name": "Orbital",
+    "city": "Sevenoaks",
+    "genres": ["Electronic"],
+    "decades": ["90"],
+    "spotify": "3csPCeXsj2wezyvkRFzvmV"
+  },
+  {
+    "name": "Pet Shop Boys",
+    "city": "London",
+    "genres": ["Pop", "Electronic"],
+    "decades": ["80", "90"],
+    "spotify": "2ycnb8Er79LoH2AsR5ldjh"
+  },
+  {
+    "name": "Eurythmics",
+    "city": "London",
+    "genres": ["Pop", "Electronic"],
+    "decades": ["80"],
+    "spotify": "0NKDgy9j66h3DLnN8qu1bB"
+  },
+  {
+    "name": "Four Tet",
+    "city": "London",
+    "genres": ["Electronic"],
+    "decades": ["00", "10"],
+    "spotify": "7Eu1txygG6nJttLHbZdQOh"
+  },
+  {
+    "name": "Burial",
+    "city": "London",
+    "genres": ["Electronic"],
+    "decades": ["00"],
+    "spotify": "0uCCBpmg6MrPb1KY2msceF"
+  },
+  {
+    "name": "Goldie",
+    "city": "Walsall",
+    "genres": ["Electronic"],
+    "decades": ["90"],
+    "spotify": "2SYqJ3uDLLXZNyZdLKBy4M"
+  },
+  {
+    "name": "Fatboy Slim",
+    "city": "Brighton",
+    "genres": ["Electronic", "House"],
+    "decades": ["90", "00"],
+    "spotify": "4Y7tXHSEejGu1vQ9bwDdXW"
+  },
+  {
+    "name": "Calvin Harris",
+    "city": "Dumfries",
+    "genres": ["House", "Pop"],
+    "decades": ["00", "10"],
+    "spotify": "7CajNmpbOovFoOoasH2HaY"
+  },
+  {
+    "name": "Hot Chip",
+    "city": "London",
+    "genres": ["Electronic", "Pop"],
+    "decades": ["00", "10"],
+    "spotify": "37uLId6Z5ZXCx19vuruvv5"
+  },
+  {
+    "name": "Bicep",
+    "city": "Belfast",
+    "genres": ["House", "Electronic"],
+    "decades": ["10", "20"],
+    "spotify": "73A3bLnfnz5BoQjb4gNCga"
+  },
+  {
+    "name": "Gorgon City",
+    "city": "London",
+    "genres": ["House"],
+    "decades": ["10"],
+    "spotify": "4VNQWV2y1E97Eqo2D5UTjx"
+  },
+  {
+    "name": "Duke Dumont",
+    "city": "London",
+    "genres": ["House"],
+    "decades": ["10"],
+    "spotify": "61lyPtntblHJvA7FMMhi7E"
+  },
+  {
+    "name": "Gary Numan",
+    "city": "London",
+    "genres": ["Electronic"],
+    "decades": ["70", "80"],
+    "spotify": "5KQMtyPE8DCQNUzoNqlEsE"
+  },
+  {
+    "name": "Orchestral Manoeuvres in the Dark",
+    "city": "Meols",
+    "genres": ["Electronic", "Pop"],
+    "decades": ["80"],
+    "spotify": "7wJ9NwdRWtN92NunmXuwBk"
+  },
+  {
+    "name": "Soft Cell",
+    "city": "Leeds",
+    "genres": ["Electronic", "Pop"],
+    "decades": ["80"],
+    "spotify": "6aq8T2RcspxVOGgMrTzjWc"
+  },
+  {
+    "name": "Moby",
+    "city": "New York",
+    "genres": ["Electronic"],
+    "decades": ["90", "00"],
+    "spotify": "3OsRAKCvk37zwYcnzRf5XF"
+  },
+  {
+    "name": "The Crystal Method",
+    "city": "Las Vegas",
+    "genres": ["Electronic"],
+    "decades": ["90"],
+    "spotify": "5eKLa1xyHLq8ERWmT1CRHj"
+  },
+  {
+    "name": "Skrillex",
+    "city": "Los Angeles",
+    "genres": ["Electronic"],
+    "decades": ["10"],
+    "spotify": "5he5w2lnU9x7JFhnwcekXX"
+  },
+  {
+    "name": "Flying Lotus",
+    "city": "Los Angeles",
+    "genres": ["Electronic", "Hip hop"],
+    "decades": ["00", "10"],
+    "spotify": "29XOeO6KIWxGthejQqn793"
+  },
+  {
+    "name": "Diplo",
+    "city": "Philadelphia",
+    "genres": ["Electronic"],
+    "decades": ["00", "10"],
+    "spotify": "5fMUXHkw8R8eOP2RNVYEZX"
+  },
+  {
+    "name": "Marshmello",
+    "city": "Philadelphia",
+    "genres": ["Electronic", "Pop"],
+    "decades": ["10"],
+    "spotify": "64KEffDW9EtZ1y2vBYgq8T"
+  },
+  {
+    "name": "Porter Robinson",
+    "city": "Chapel Hill",
+    "genres": ["Electronic"],
+    "decades": ["10"],
+    "spotify": "3dz0NnIZhtKKeXZxLOxCam"
+  },
+  {
+    "name": "Deadmau5",
+    "city": "Niagara Falls",
+    "genres": ["House"],
+    "decades": ["00", "10"],
+    "spotify": "2CIMQHirSU0MQqyYHq0eOx"
+  },
+  {
+    "name": "Grimes",
+    "city": "Vancouver",
+    "genres": ["Electronic", "Pop"],
+    "decades": ["10"],
+    "spotify": "053q0ukIDRgzwTr4vNSwab"
+  },
+  {
+    "name": "Crystal Castles",
+    "city": "Toronto",
+    "genres": ["Electronic"],
+    "decades": ["00"],
+    "spotify": "7K3zpFXBvPcvzhj7zlGJdO"
+  },
+  {
+    "name": "Trentemøller",
+    "city": "Copenhagen",
+    "genres": ["Electronic"],
+    "decades": ["00", "10"],
+    "spotify": "4O71i7ke5iIBX6RNSFoZbS"
+  },
+  {
+    "name": "Kölsch",
+    "city": "Copenhagen",
+    "genres": ["House"],
+    "decades": ["10"],
+    "spotify": "2D9Oe8R9UhbMvFAsMJpXj0"
+  },
+  {
+    "name": "GusGus",
+    "city": "Reykjavík",
+    "genres": ["House", "Electronic"],
+    "decades": ["90", "00"],
+    "spotify": "5sL9uDMwceYHPknnCLAAwJ"
+  },
+  {
+    "name": "Infected Mushroom",
+    "city": "Haifa",
+    "genres": ["Electronic"],
+    "decades": ["00"],
+    "spotify": "6S2tas4z6DyIklBajDqJxI"
+  },
+  {
+    "name": "Mr. Oizo",
+    "city": "Paris",
+    "genres": ["House", "Electronic"],
+    "decades": ["90", "00"],
+    "spotify": "0b9ukmbg0MO5eMlorcgOwz"
+  },
+  {
+    "name": "Fred Falke",
+    "city": "Toulouse",
+    "genres": ["House"],
+    "decades": ["00"],
+    "spotify": "0AfNNw1LS2i9KW4icd7inD"
+  },
+  {
+    "name": "DJ Maphorisa",
+    "city": "Pretoria",
+    "genres": ["House", "African pop"],
+    "decades": ["10", "20"],
+    "spotify": "0mMqD2uqwvCjFvlzo6ayGi"
+  },
+  {
+    "name": "Kabza De Small",
+    "city": "Pretoria",
+    "genres": ["House"],
+    "decades": ["10", "20"],
+    "spotify": "1bNjWBFWsAAzZSR59lRdpR"
+  },
+  {
+    "name": "Major League DJz",
+    "city": "Johannesburg",
+    "genres": ["House"],
+    "decades": ["10", "20"],
+    "spotify": "0N3AcLTAS3vcx93PxN2Agb"
+  },
+  {
+    "name": "Alok",
+    "city": "Goiânia",
+    "genres": ["House"],
+    "decades": ["10"],
+    "spotify": "0NGAZxHanS9e0iNHpR8f2W"
+  },
+  {
+    "name": "Vintage Culture",
+    "city": "Mundo Novo",
+    "genres": ["House"],
+    "decades": ["10", "20"],
+    "spotify": "28uJnu5EsrGml2tBd7y8ts"
+  },
+  {
+    "name": "Hernán Cattáneo",
+    "city": "Buenos Aires",
+    "genres": ["House"],
+    "decades": ["00", "10"],
+    "spotify": "4mpJaw5y17CIN08qqe8EfB"
+  },
+  {
+    "name": "Susumu Yokota",
+    "city": "Tokyo",
+    "genres": ["House", "Electronic"],
+    "decades": ["90", "00"],
+    "spotify": "3ND5NWoKzlelYDDyWqSQpQ"
+  },
+  {
+    "name": "Satoshi Tomiie",
+    "city": "Tokyo",
+    "genres": ["House"],
+    "decades": ["80", "90"],
+    "spotify": "3TrAOZvW0MzZeKZRFnU7Ul"
+  },
+  {
+    "name": "Isao Tomita",
+    "city": "Tokyo",
+    "genres": ["Electronic"],
+    "decades": ["70"],
+    "spotify": "6wvkwvDNBOQ9FXRQGfBxIv"
+  },
+  {
+    "name": "Peking Duk",
+    "city": "Canberra",
+    "genres": ["House"],
+    "decades": ["10"],
+    "spotify": "0UZ1nu3kcdNlCoiKRjmSSY"
+  },
+  {
+    "name": "Fisher",
+    "city": "Gold Coast",
+    "genres": ["House"],
+    "decades": ["10", "20"],
+    "spotify": "1VJ0briNOlXRtJUAzoUJdt"
+  },
+  {
+    "name": "The Avalanches",
+    "city": "Melbourne",
+    "genres": ["Electronic"],
+    "decades": ["00", "10"],
+    "spotify": "3C8RpaI3Go0yFF9whvKoED"
+  },
+  {
+    "name": "Cut Copy",
+    "city": "Melbourne",
+    "genres": ["Electronic", "Pop"],
+    "decades": ["00"],
+    "spotify": "4EENT7N7rCBwrddM3s0vFS"
+  },
+  {
+    "name": "Dom Dolla",
+    "city": "Melbourne",
+    "genres": ["House"],
+    "decades": ["10", "20"],
+    "spotify": "205i7E8fNVfojowcQSfK9m"
+  },
+  {
+    "name": "Britney Spears",
+    "city": "Kentwood",
+    "genres": ["Pop"],
+    "decades": ["90", "00"],
+    "spotify": "26dSoYclwsYLMAKD3tpOr4"
+  },
+  {
+    "name": "Christina Aguilera",
+    "city": "Pittsburgh",
+    "genres": ["Pop"],
+    "decades": ["90", "00"],
+    "spotify": "1l7ZsJRRS8wlW3WfJfPfNS"
+  },
+  {
+    "name": "Justin Timberlake",
+    "city": "Memphis",
+    "genres": ["Pop"],
+    "decades": ["00"],
+    "spotify": "31TPClRtHm23RisEBtV3X7"
+  },
+  {
+    "name": "Mariah Carey",
+    "city": "New York",
+    "genres": ["Pop", "Soul and funk"],
+    "decades": ["90"],
+    "spotify": "4iHNK0tOyZPYnBU7nGAgpQ"
+  },
+  {
+    "name": "Lady Gaga",
+    "city": "New York",
+    "genres": ["Pop"],
+    "decades": ["00", "10"],
+    "spotify": "1HY2Jd0NmPuamShAr6KMms"
+  },
+  {
+    "name": "Cyndi Lauper",
+    "city": "New York",
+    "genres": ["Pop"],
+    "decades": ["80"],
+    "spotify": "2BTZIqw0ntH9MvilQ3ewNY"
+  },
+  {
+    "name": "Barbra Streisand",
+    "city": "New York",
+    "genres": ["Pop"],
+    "decades": ["60", "70"],
+    "spotify": "7jmTilWYlKOuavFfmQAcu6"
+  },
+  {
+    "name": "Neil Diamond",
+    "city": "New York",
+    "genres": ["Pop"],
+    "decades": ["60", "70"],
+    "spotify": "7mEIug7XUlQHikrFxjTWes"
+  },
+  {
+    "name": "Ariana Grande",
+    "city": "Boca Raton",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "66CXWjxzNUsdJxJ2JdwvnR"
+  },
+  {
+    "name": "Bruno Mars",
+    "city": "Honolulu",
+    "genres": ["Pop", "Soul and funk"],
+    "decades": ["10"],
+    "spotify": "0du5cEVh5yTK9QJze8zA0C"
+  },
+  {
+    "name": "Olivia Rodrigo",
+    "city": "Temecula",
+    "genres": ["Pop"],
+    "decades": ["20"],
+    "spotify": "1McMsnEElThX1knmY4oliG"
+  },
+  {
+    "name": "Katy Perry",
+    "city": "Santa Barbara",
+    "genres": ["Pop"],
+    "decades": ["00", "10"],
+    "spotify": "6jJ0s89eD6GaHleKKya26X"
+  },
+  {
+    "name": "Lana Del Rey",
+    "city": "New York",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "00FQb4jTyendYWaN8pK0wa"
+  },
+  {
+    "name": "The Monkees",
+    "city": "Los Angeles",
+    "genres": ["Pop"],
+    "decades": ["60"],
+    "spotify": "320EPCSEezHt1rtbfwH6Ck"
+  },
+  {
+    "name": "Carpenters",
+    "city": "Downey",
+    "genres": ["Pop"],
+    "decades": ["70"],
+    "spotify": "1eEfMU2AhEo7XnKgL7c304"
+  },
+  {
+    "name": "Cher",
+    "city": "Los Angeles",
+    "genres": ["Pop"],
+    "decades": ["60", "70", "90"],
+    "spotify": "72OaDtakiy6yFqkt4TsiFt"
+  },
+  {
+    "name": "Backstreet Boys",
+    "city": "Orlando",
+    "genres": ["Pop"],
+    "decades": ["90"],
+    "spotify": "5rSXSAkZ67PYJSvpUpkOr7"
+  },
+  {
+    "name": "Celine Dion",
+    "city": "Montreal",
+    "genres": ["Pop"],
+    "decades": ["90"],
+    "spotify": "4S9EykWXhStSc15wEx8QFK"
+  },
+  {
+    "name": "Justin Bieber",
+    "city": "Stratford",
+    "genres": ["Pop"],
+    "decades": ["10"],
+    "spotify": "1uNFoZAHBGtllmzznpCI3s"
+  },
+  {
+    "name": "Carly Rae Jepsen",
+    "city": "Mission",
+    "genres": ["Pop"],
+    "decades": ["10"],
+    "spotify": "6sFIWsNpZYqfjUpaCgueju"
+  },
+  {
+    "name": "Elton John",
+    "city": "London",
+    "genres": ["Pop", "Rock"],
+    "decades": ["70", "80"],
+    "spotify": "3PhoLpVuITZKcymswpck5b"
+  },
+  {
+    "name": "George Michael",
+    "city": "London",
+    "genres": ["Pop"],
+    "decades": ["80", "90"],
+    "spotify": "19ra5tSw0tWufvUp8GotLo"
+  },
+  {
+    "name": "Adele",
+    "city": "London",
+    "genres": ["Pop", "Soul and funk"],
+    "decades": ["00", "10", "20"],
+    "spotify": "4dpARuHxo51G3z768sgnrY"
+  },
+  {
+    "name": "Kate Bush",
+    "city": "London",
+    "genres": ["Pop"],
+    "decades": ["70", "80"],
+    "spotify": "1aSxMhuvixZ8h9dK9jIDwL"
+  },
+  {
+    "name": "Spice Girls",
+    "city": "London",
+    "genres": ["Pop"],
+    "decades": ["90"],
+    "spotify": "0uq5PttqEjj3IH1bzwcrXF"
+  },
+  {
+    "name": "Dua Lipa",
+    "city": "London",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "6M2wZ9GZgrQXHCFfjv46we"
+  },
+  {
+    "name": "Ed Sheeran",
+    "city": "Framlingham",
+    "genres": ["Pop"],
+    "decades": ["10"],
+    "spotify": "6eUKZXaKkcviH0Ku9w2n3V"
+  },
+  {
+    "name": "Harry Styles",
+    "city": "Holmes Chapel",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "6KImCVD70vtIoJWnq6nGn3"
+  },
+  {
+    "name": "Take That",
+    "city": "Manchester",
+    "genres": ["Pop"],
+    "decades": ["90"],
+    "spotify": "1XgFuvRd7r5g0h844A5ZUQ"
+  },
+  {
+    "name": "Culture Club",
+    "city": "London",
+    "genres": ["Pop"],
+    "decades": ["80"],
+    "spotify": "6kz53iCdBSqhQCZ21CoLcc"
+  },
+  {
+    "name": "Cliff Richard",
+    "city": "London",
+    "genres": ["Pop", "Rock"],
+    "decades": ["50", "60"],
+    "spotify": "2nvKpWcP8etYTq4JrRiUiy"
+  },
+  {
+    "name": "Tom Jones",
+    "city": "Pontypridd",
+    "genres": ["Pop"],
+    "decades": ["60", "70"],
+    "spotify": "1T0wRBO0CK0vK8ouUMqEl5"
+  },
+  {
+    "name": "Annie Lennox",
+    "city": "Aberdeen, Scotland",
+    "genres": ["Pop"],
+    "decades": ["80", "90"],
+    "spotify": "5MspMQqdVbdwP6ax3GXqum"
+  },
+  {
+    "name": "Robyn",
+    "city": "Stockholm",
+    "genres": ["Pop", "Electronic"],
+    "decades": ["90", "00", "10"],
+    "spotify": "6UE7nl9mha6s8z0wFQFIZ2"
+  },
+  {
+    "name": "Roxette",
+    "city": "Halmstad",
+    "genres": ["Pop"],
+    "decades": ["80", "90"],
+    "spotify": "2SHhfs4BiDxGQ3oxqf0UHY"
+  },
+  {
+    "name": "Ace of Base",
+    "city": "Gothenburg",
+    "genres": ["Pop"],
+    "decades": ["90"],
+    "spotify": "5ksRONqssB7BR161NTtJAm"
+  },
+  {
+    "name": "Sigrid",
+    "city": "Ålesund",
+    "genres": ["Pop"],
+    "decades": ["10"],
+    "spotify": "4TrraAsitQKl821DQY42cZ"
+  },
+  {
+    "name": "Aurora",
+    "city": "Os",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "1WgXqy2Dd70QQOU7Ay074N"
+  },
+  {
+    "name": "MØ",
+    "city": "Odense",
+    "genres": ["Pop"],
+    "decades": ["10"],
+    "spotify": "0bdfiayQAKewqEvaU6rXCv"
+  },
+  {
+    "name": "Lukas Graham",
+    "city": "Copenhagen",
+    "genres": ["Pop"],
+    "decades": ["10"],
+    "spotify": "25u4wHJWxCA9vO0CzxAbK7"
+  },
+  {
+    "name": "Nena",
+    "city": "Berlin",
+    "genres": ["Pop"],
+    "decades": ["80"],
+    "spotify": "6Tz0QRoe083BcOo2YbG9lV"
+  },
+  {
+    "name": "Julio Iglesias",
+    "city": "Madrid",
+    "genres": ["Latin", "Pop"],
+    "decades": ["70", "80"],
+    "spotify": "4etuCZVdP8yiNPn4xf0ie5"
+  },
+  {
+    "name": "Raphael",
+    "city": "Madrid",
+    "genres": ["Pop"],
+    "decades": ["60", "70"],
+    "spotify": "796OSRuB0E9Hq55uTFL9U8"
+  },
+  {
+    "name": "Enrique Iglesias",
+    "city": "Madrid",
+    "genres": ["Latin", "Pop"],
+    "decades": ["90", "00"],
+    "spotify": "7qG3b048QCHVRO5Pv1T5lw"
+  },
+  {
+    "name": "Joan Manuel Serrat",
+    "city": "Barcelona",
+    "genres": ["Pop"],
+    "decades": ["60", "70"],
+    "spotify": "1t7t8q4zoYHp22JLIx3FM7"
+  },
+  {
+    "name": "Adriano Celentano",
+    "city": "Milan",
+    "genres": ["Pop"],
+    "decades": ["60", "70"],
+    "spotify": "1yq9UuPp5DIb5w6eswGbKV"
+  },
+  {
+    "name": "Lucio Battisti",
+    "city": "Poggio Bustone",
+    "genres": ["Pop"],
+    "decades": ["70"],
+    "spotify": "6wNwv7d4o89uOjkH2EZPvM"
+  },
+  {
+    "name": "Eros Ramazzotti",
+    "city": "Rome",
+    "genres": ["Pop"],
+    "decades": ["80", "90"],
+    "spotify": "61J0BktHv7PuP3tjTPYXSX"
+  },
+  {
+    "name": "Laura Pausini",
+    "city": "Faenza",
+    "genres": ["Pop"],
+    "decades": ["90", "00"],
+    "spotify": "2e4nwiX8ZCU09LGLOpeqTH"
+  },
+  {
+    "name": "Charles Aznavour",
+    "city": "Paris",
+    "genres": ["Pop"],
+    "decades": ["50", "60", "70"],
+    "spotify": "2hgP9Ap2tc10R5jrQaEpMT"
+  },
+  {
+    "name": "Johnny Hallyday",
+    "city": "Paris",
+    "genres": ["Rock"],
+    "decades": ["60", "70"],
+    "spotify": "2HALYSe657tNJ1iKVXP2xA"
+  },
+  {
+    "name": "Mylène Farmer",
+    "city": "Paris",
+    "genres": ["Pop"],
+    "decades": ["80", "90"],
+    "spotify": "0e04xgVBPU6mE2QkSHlufD"
+  },
+  {
+    "name": "Dalida",
+    "city": "Cairo",
+    "genres": ["Pop"],
+    "decades": ["60", "70"],
+    "spotify": "04aQfpx1U1WQEJkrvGs4ig"
+  },
+  {
+    "name": "Vanessa Paradis",
+    "city": "Paris",
+    "genres": ["Pop"],
+    "decades": ["80", "90"],
+    "spotify": "1FmxE030Xe2H8Bn9bdv6Pd"
+  },
+  {
+    "name": "Christine and the Queens",
+    "city": "Nantes",
+    "genres": ["Pop"],
+    "decades": ["10"],
+    "spotify": "04vj3iPUiVh5melWr0w3xT"
+  },
+  {
+    "name": "Angèle",
+    "city": "Brussels",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "3QVolfxko2UyCOtexhVTli"
+  },
+  {
+    "name": "Demis Roussos",
+    "city": "Athens, Greece",
+    "genres": ["Pop"],
+    "decades": ["70"],
+    "spotify": "0J9mbwg4BquN4XlHzdMK3X"
+  },
+  {
+    "name": "Sezen Aksu",
+    "city": "İzmir",
+    "genres": ["Pop"],
+    "decades": ["80", "90"],
+    "spotify": "64d1rUxfizSAOE9UbMnUZd"
+  },
+  {
+    "name": "Ajda Pekkan",
+    "city": "Istanbul",
+    "genres": ["Pop"],
+    "decades": ["70", "80"],
+    "spotify": "27XMnTLvCO7t3qGlQyTMkF"
+  },
+  {
+    "name": "Inna",
+    "city": "Constanța",
+    "genres": ["House", "Pop"],
+    "decades": ["00", "10"],
+    "spotify": "2w9zwq3AktTeYYMuhMjju8"
+  },
+  {
+    "name": "Ruslana",
+    "city": "Lviv",
+    "genres": ["Pop"],
+    "decades": ["00"],
+    "spotify": "5nkB6GEbHINTSqmi5XMSoa"
+  },
+  {
+    "name": "t.A.T.u.",
+    "city": "Moscow",
+    "genres": ["Pop"],
+    "decades": ["00"],
+    "spotify": "2Q3eZMfDQgT8MhPowKFXYO"
+  },
+  {
+    "name": "Karel Gott",
+    "city": "Prague",
+    "genres": ["Pop"],
+    "decades": ["60", "70"],
+    "spotify": "4zaslnpNr10iUFJGx0XqpM"
+  },
+  {
+    "name": "Nancy Ajram",
+    "city": "Beirut",
+    "genres": ["Pop"],
+    "decades": ["00", "10"],
+    "spotify": "0LnHdW6HMPoOlNdhG3DHjE"
+  },
+  {
+    "name": "Elissa",
+    "city": "Beirut",
+    "genres": ["Pop"],
+    "decades": ["00", "10"],
+    "spotify": "68rvMwPL0yMbYR5cv0pzCR"
+  },
+  {
+    "name": "Asha Bhosle",
+    "city": "Mumbai",
+    "genres": ["Pop"],
+    "decades": ["60", "70", "80"],
+    "spotify": "5as8A4G47Ohu9NSWs3Je8U"
+  },
+  {
+    "name": "Mohammed Rafi",
+    "city": "Mumbai",
+    "genres": ["Pop"],
+    "decades": ["50", "60", "70"],
+    "spotify": "0gXDpqwYNDODn7fB0RDN8J"
+  },
+  {
+    "name": "Sonu Nigam",
+    "city": "Mumbai",
+    "genres": ["Pop"],
+    "decades": ["90", "00"],
+    "spotify": "1dVygo6tRFXC8CSWURQJq2"
+  },
+  {
+    "name": "Arijit Singh",
+    "city": "Kolkata",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "4YRxDV8wJFPHPTeXepOstw"
+  },
+  {
+    "name": "Shreya Ghoshal",
+    "city": "Kolkata",
+    "genres": ["Pop"],
+    "decades": ["00", "10"],
+    "spotify": "0oOet2f43PA68X5RxKobEy"
+  },
+  {
+    "name": "S. P. Balasubrahmanyam",
+    "city": "Chennai",
+    "genres": ["Pop"],
+    "decades": ["70", "80", "90"],
+    "spotify": "2ae6PxICSOZHvjqiCcgon8"
+  },
+  {
+    "name": "Diljit Dosanjh",
+    "city": "Ludhiana",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "2FKWNmZWDBZR4dE5KX4plR"
+  },
+  {
+    "name": "Atif Aslam",
+    "city": "Lahore",
+    "genres": ["Pop"],
+    "decades": ["00", "10"],
+    "spotify": "2oSONSC9zQ4UonDKnLqksx"
+  },
+  {
+    "name": "Dimash Qudaibergen",
+    "city": "Aktobe",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "00dhGVtq7dKHii7FPEopwm"
+  },
+  {
+    "name": "Namie Amuro",
+    "city": "Naha",
+    "genres": ["Pop"],
+    "decades": ["90", "00"],
+    "spotify": "4BmWSGKG6HiYvLuJvZ9afa"
+  },
+  {
+    "name": "Ayumi Hamasaki",
+    "city": "Fukuoka",
+    "genres": ["Pop"],
+    "decades": ["90", "00"],
+    "spotify": "3Mvc8kRgr8LRYYgvFmlZqn"
+  },
+  {
+    "name": "Hibari Misora",
+    "city": "Yokohama",
+    "genres": ["Pop"],
+    "decades": ["50", "60"],
+    "spotify": "1m5pMY5blqJwdxJ7vqQtuN"
+  },
+  {
+    "name": "Kenshi Yonezu",
+    "city": "Tokushima",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "1snhtMLeb2DYoMOcVbb8iB"
+  },
+  {
+    "name": "YOASOBI",
+    "city": "Tokyo",
+    "genres": ["Pop"],
+    "decades": ["20"],
+    "spotify": "64tJ2EAv1R6UaZqc4iOCyj"
+  },
+  {
+    "name": "Pizzicato Five",
+    "city": "Tokyo",
+    "genres": ["Pop", "Electronic"],
+    "decades": ["90"],
+    "spotify": "0IQalWuw5NBk1xXG5GK0Bv"
+  },
+  {
+    "name": "Cornelius",
+    "city": "Tokyo",
+    "genres": ["Rock", "Electronic"],
+    "decades": ["90"],
+    "spotify": "2vJObElaIZWYDLpiXiJMo9"
+  },
+  {
+    "name": "Psy",
+    "city": "Seoul",
+    "genres": ["Pop", "Hip hop"],
+    "decades": ["00", "10"],
+    "spotify": "2dd5mrQZvg6SmahdgVKDzh"
+  },
+  {
+    "name": "Girls' Generation",
+    "city": "Seoul",
+    "genres": ["Pop"],
+    "decades": ["00", "10"],
+    "spotify": "0Sadg1vgvaPqGTOjxu0N6c"
+  },
+  {
+    "name": "TWICE",
+    "city": "Seoul",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "7n2Ycct7Beij7Dj7meI4X0"
+  },
+  {
+    "name": "NewJeans",
+    "city": "Seoul",
+    "genres": ["Pop"],
+    "decades": ["20"],
+    "spotify": "6HvZYsbFfjnjFrWF950C9d"
+  },
+  {
+    "name": "G.E.M.",
+    "city": "Hong Kong",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "7aRC4L63dBn3CiLDuWaLSI"
+  },
+  {
+    "name": "Anita Mui",
+    "city": "Hong Kong",
+    "genres": ["Pop"],
+    "decades": ["80"],
+    "spotify": "4M5ZGKw4RN3FlGuUhovwmO"
+  },
+  {
+    "name": "Andy Lau",
+    "city": "Hong Kong",
+    "genres": ["Pop"],
+    "decades": ["90"],
+    "spotify": "2n3uDrupL8UtFSeZhY38MS"
+  },
+  {
+    "name": "Jacky Cheung",
+    "city": "Hong Kong",
+    "genres": ["Pop"],
+    "decades": ["90"],
+    "spotify": "1Hu58yHg2CXNfDhlPd7Tdd"
+  },
+  {
+    "name": "JJ Lin",
+    "city": "Singapore",
+    "genres": ["Pop"],
+    "decades": ["00", "10"],
+    "spotify": "7Dx7RhX0mFuXhCOUgB01uM"
+  },
+  {
+    "name": "A-Mei",
+    "city": "Taipei",
+    "genres": ["Pop"],
+    "decades": ["90", "00"],
+    "spotify": "6noxsCszBEEK04kCehugOp"
+  },
+  {
+    "name": "Agnez Mo",
+    "city": "Jakarta",
+    "genres": ["Pop"],
+    "decades": ["00", "10"],
+    "spotify": "6pMR8Zgot664613rAiLC2Z"
+  },
+  {
+    "name": "Regine Velasquez",
+    "city": "Manila",
+    "genres": ["Pop"],
+    "decades": ["90", "00"],
+    "spotify": "3wNylAjJX1PiCpMKx8Lrfp"
+  },
+  {
+    "name": "Sarah Geronimo",
+    "city": "Manila",
+    "genres": ["Pop"],
+    "decades": ["00", "10"],
+    "spotify": "6aiCKnIN68hohzU3ZzNq48"
+  },
+  {
+    "name": "Sơn Tùng M-TP",
+    "city": "Hanoi",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "5dfZ5uSmzR7VQK0udbAVpf"
+  },
+  {
+    "name": "Yuna",
+    "city": "Kuala Lumpur",
+    "genres": ["Pop"],
+    "decades": ["10"],
+    "spotify": "3kHVioJpVxlazAAKQ64pC1"
+  },
+  {
+    "name": "Olivia Newton-John",
+    "city": "Melbourne",
+    "genres": ["Pop"],
+    "decades": ["70", "80"],
+    "spotify": "4BoRxUdrcgbbq1rxJvvhg9"
+  },
+  {
+    "name": "Natalie Imbruglia",
+    "city": "Sydney",
+    "genres": ["Pop"],
+    "decades": ["90"],
+    "spotify": "0dlOr0VIysztGWvU1dpjmP"
+  },
+  {
+    "name": "Sia",
+    "city": "Adelaide",
+    "genres": ["Pop"],
+    "decades": ["00", "10"],
+    "spotify": "5WUlDfRSoLAfcVSX1WnrxN"
+  },
+  {
+    "name": "Troye Sivan",
+    "city": "Perth",
+    "genres": ["Pop"],
+    "decades": ["10", "20"],
+    "spotify": "3WGpXCj9YhhfX11TToZcXP"
+  },
+  {
+    "name": "Bic Runga",
+    "city": "Christchurch",
+    "genres": ["Pop"],
+    "decades": ["90", "00"],
+    "spotify": "3R8AurcQVHkialifehVKXV"
+  },
+  {
+    "name": "George Jones",
+    "city": "Nashville",
+    "genres": ["Country"],
+    "decades": ["50", "60", "70", "80"],
+    "spotify": "2OpqcUtj10HHvGG6h9VYC5"
+  },
+  {
+    "name": "Kris Kristofferson",
+    "city": "Nashville",
+    "genres": ["Country"],
+    "decades": ["70"],
+    "spotify": "0vYQRW5LIDeYQOccTviQNX"
+  },
+  {
+    "name": "Emmylou Harris",
+    "city": "Birmingham, Alabama",
+    "genres": ["Country"],
+    "decades": ["70", "80"],
+    "spotify": "5s6TJEuHTr9GR894wc6VfP"
+  },
+  {
+    "name": "Glen Campbell",
+    "city": "Delight",
+    "genres": ["Country"],
+    "decades": ["60", "70"],
+    "spotify": "59hLmB5DrdihCYtNeFeW1U"
+  },
+  {
+    "name": "Charley Pride",
+    "city": "Sledge",
+    "genres": ["Country"],
+    "decades": ["60", "70"],
+    "spotify": "69Fk1s1lzINOKqoSWjjEiE"
+  },
+  {
+    "name": "Conway Twitty",
+    "city": "Friars Point",
+    "genres": ["Country"],
+    "decades": ["60", "70", "80"],
+    "spotify": "7gi3jmwpUpNWdswT8eEprF"
+  },
+  {
+    "name": "Kenny Rogers",
+    "city": "Houston",
+    "genres": ["Country", "Pop"],
+    "decades": ["70", "80"],
+    "spotify": "4tw2Lmn9tTPUv7Gy7mVPI4"
+  },
+  {
+    "name": "George Strait",
+    "city": "San Antonio",
+    "genres": ["Country"],
+    "decades": ["80", "90"],
+    "spotify": "5vngPClqofybhPERIqQMYd"
+  },
+  {
+    "name": "Reba McEntire",
+    "city": "McAlester",
+    "genres": ["Country"],
+    "decades": ["80", "90"],
+    "spotify": "02rd0anEWfMtF7iMku9uor"
+  },
+  {
+    "name": "Randy Travis",
+    "city": "Marshville",
+    "genres": ["Country"],
+    "decades": ["80"],
+    "spotify": "1pTuR132U5b4Rizal2Pr7m"
+  },
+  {
+    "name": "Dwight Yoakam",
+    "city": "Los Angeles",
+    "genres": ["Country"],
+    "decades": ["80", "90"],
+    "spotify": "2sxmKe3CUrWnx7eoXMhOlW"
+  },
+  {
+    "name": "Alan Jackson",
+    "city": "Newnan",
+    "genres": ["Country"],
+    "decades": ["90", "00"],
+    "spotify": "4mxWe1mtYIYfP040G38yvS"
+  },
+  {
+    "name": "Buck Owens",
+    "city": "Bakersfield",
+    "genres": ["Country"],
+    "decades": ["60"],
+    "spotify": "2FMZn5P3WATd7Il6FgPJNu"
+  },
+  {
+    "name": "John Denver",
+    "city": "Aspen",
+    "genres": ["Country"],
+    "decades": ["70"],
+    "spotify": "7EK1bQADBoqbYXnT4Cqv9w"
+  },
+  {
+    "name": "Alison Krauss",
+    "city": "Champaign",
+    "genres": ["Country"],
+    "decades": ["90", "00"],
+    "spotify": "5J6L7N6B4nI1M5cwa29mQG"
+  },
+  {
+    "name": "The Chicks",
+    "city": "Dallas",
+    "genres": ["Country"],
+    "decades": ["90", "00"],
+    "spotify": "25IG9fa7cbdmCIy3OnuH57"
+  },
+  {
+    "name": "Tim McGraw",
+    "city": "Delhi, Louisiana",
+    "genres": ["Country"],
+    "decades": ["90", "00"],
+    "spotify": "6roFdX1y5BYSbp60OTJWMd"
+  },
+  {
+    "name": "Carrie Underwood",
+    "city": "Checotah",
+    "genres": ["Country"],
+    "decades": ["00", "10"],
+    "spotify": "4xFUf1FHVy696Q1JQZMTRj"
+  },
+  {
+    "name": "Miranda Lambert",
+    "city": "Lindale",
+    "genres": ["Country"],
+    "decades": ["00", "10"],
+    "spotify": "66lH4jAE7pqPlOlzUKbwA0"
+  },
+  {
+    "name": "Brad Paisley",
+    "city": "Glen Dale",
+    "genres": ["Country"],
+    "decades": ["00"],
+    "spotify": "13YmWQJFwgZrd4bf5IjMY4"
+  },
+  {
+    "name": "Chris Stapleton",
+    "city": "Staffordsville",
+    "genres": ["Country"],
+    "decades": ["10", "20"],
+    "spotify": "4YLtscXsxbVgi031ovDDdh"
+  },
+  {
+    "name": "Sturgill Simpson",
+    "city": "Jackson, Kentucky",
+    "genres": ["Country"],
+    "decades": ["10"],
+    "spotify": "3vDpQbGnzRbRVirXlfQagB"
+  },
+  {
+    "name": "Tyler Childers",
+    "city": "Paintsville",
+    "genres": ["Country"],
+    "decades": ["10", "20"],
+    "spotify": "13ZEDW6vyBF12HYcZRr4EV"
+  },
+  {
+    "name": "Zach Bryan",
+    "city": "Oologah",
+    "genres": ["Country"],
+    "decades": ["10", "20"],
+    "spotify": "40ZNYROS4zLfyyBSs2PGe2"
+  },
+  {
+    "name": "Morgan Wallen",
+    "city": "Sneedville",
+    "genres": ["Country"],
+    "decades": ["10", "20"],
+    "spotify": "4oUHIQIBe0LHzYfvXNW4QM"
+  },
+  {
+    "name": "Luke Combs",
+    "city": "Asheville",
+    "genres": ["Country"],
+    "decades": ["10", "20"],
+    "spotify": "718COspgdWOnwOFpJHRZHS"
+  },
+  {
+    "name": "Lainey Wilson",
+    "city": "Baskin",
+    "genres": ["Country"],
+    "decades": ["20"],
+    "spotify": "6tPHARSq45lQ8BSALCfkFC"
+  },
+  {
+    "name": "Lucinda Williams",
+    "city": "Lake Charles",
+    "genres": ["Country", "Rock"],
+    "decades": ["80", "90"],
+    "spotify": "60ht0hWRy1yjUDfNsLuHuP"
+  },
+  {
+    "name": "Steve Earle",
+    "city": "San Antonio",
+    "genres": ["Country", "Rock"],
+    "decades": ["80", "90"],
+    "spotify": "2UBTfUoLI07iRqGeUrwhZh"
+  },
+  {
+    "name": "Gillian Welch",
+    "city": "Nashville",
+    "genres": ["Country"],
+    "decades": ["90", "00"],
+    "spotify": "2H5elA2mJKrHmqkN9GSfkz"
+  },
+  {
+    "name": "Colter Wall",
+    "city": "Swift Current",
+    "genres": ["Country"],
+    "decades": ["10", "20"],
+    "spotify": "3xYXYzm9H3RzyQgBrYwIcx"
+  },
+  {
+    "name": "Ralph Stanley",
+    "city": "McClure",
+    "genres": ["Country"],
+    "decades": ["50", "60"],
+    "spotify": "4fMhmL6pvw61o0C1z8Bdib"
+  },
+  {
+    "name": "k.d. lang",
+    "city": "Consort",
+    "genres": ["Country", "Pop"],
+    "decades": ["80", "90"],
+    "spotify": "6W1BHDF0T4a4KYcSwzD586"
+  },
+  {
+    "name": "Keith Urban",
+    "city": "Caboolture",
+    "genres": ["Country"],
+    "decades": ["00", "10"],
+    "spotify": "0u2FHSq3ln94y5Q57xazwf"
+  },
+  {
+    "name": "Kasey Chambers",
+    "city": "Mount Gambier",
+    "genres": ["Country"],
+    "decades": ["00"],
+    "spotify": "6uATIQFyydDXPc2RlLzcUE"
+  },
+  {
+    "name": "Yellowman",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["80"],
+    "spotify": "6yTNMMqumesCWhMJ47HB2a"
+  },
+  {
+    "name": "Beenie Man",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["90", "00"],
+    "spotify": "4L3GTE04bW5N7azA9QPhjA"
+  },
+  {
+    "name": "Vybz Kartel",
+    "city": "Portmore",
+    "genres": ["Reggae"],
+    "decades": ["00", "10"],
+    "spotify": "2NUz5P42WqkxilbI8ocN76"
+  },
+  {
+    "name": "Popcaan",
+    "city": "Saint Thomas",
+    "genres": ["Reggae"],
+    "decades": ["10", "20"],
+    "spotify": "62DmErcU7dqZbJaDqwsqzR"
+  },
+  {
+    "name": "Shaggy",
+    "city": "Kingston",
+    "genres": ["Reggae", "Pop"],
+    "decades": ["90", "00"],
+    "spotify": "5EvFsr3kj42KNv97ZEnqij"
+  },
+  {
+    "name": "Ziggy Marley",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["80", "90"],
+    "spotify": "0o0rlxlC3ApLWsxFkUjMXc"
+  },
+  {
+    "name": "Bunny Wailer",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["70", "80"],
+    "spotify": "389zc5Rwe0MPcE6mSF4AjC"
+  },
+  {
+    "name": "Augustus Pablo",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["70"],
+    "spotify": "5WwEQwX3ruZofwDDqtOXwI"
+  },
+  {
+    "name": "Barrington Levy",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["80"],
+    "spotify": "5mMuiFhh7faS7qxnTLRA6u"
+  },
+  {
+    "name": "The Skatalites",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["60"],
+    "spotify": "4og9jrin5xH5JiFPbeGUPb"
+  },
+  {
+    "name": "Third World",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["70", "80"],
+    "spotify": "6qfKnsgz1CwyqA7lTdieRJ"
+  },
+  {
+    "name": "Protoje",
+    "city": "Santa Cruz",
+    "genres": ["Reggae"],
+    "decades": ["10", "20"],
+    "spotify": "7BGR8y1VZAWK2oR4zD9COr"
+  },
+  {
+    "name": "Eddy Grant",
+    "city": "London",
+    "genres": ["Reggae", "Pop"],
+    "decades": ["80"],
+    "spotify": "6j2HWcd7z61iTLbi8eD0hA"
+  },
+  {
+    "name": "Aswad",
+    "city": "London",
+    "genres": ["Reggae"],
+    "decades": ["70", "80"],
+    "spotify": "55LyOQNIa9J8wX6y6eJfc0"
+  },
+  {
+    "name": "Madness",
+    "city": "London",
+    "genres": ["Reggae", "Pop"],
+    "decades": ["70", "80"],
+    "spotify": "4AYkFtEBnNnGuoo8HaHErd"
+  },
+  {
+    "name": "Seeed",
+    "city": "Berlin",
+    "genres": ["Reggae"],
+    "decades": ["00"],
+    "spotify": "5ISjkNS17JpCwiFtW80lpV"
+  },
+  {
+    "name": "Dub Inc",
+    "city": "Saint-Étienne",
+    "genres": ["Reggae"],
+    "decades": ["00", "10"],
+    "spotify": "0fSuChlRe8ZYtVFYDoG87U"
+  },
+  {
+    "name": "Matisyahu",
+    "city": "New York",
+    "genres": ["Reggae"],
+    "decades": ["00"],
+    "spotify": "5eyMzR1hYiEZtN2c9ly2kw"
+  },
+  {
+    "name": "SOJA",
+    "city": "Arlington, Virginia",
+    "genres": ["Reggae"],
+    "decades": ["00", "10"],
+    "spotify": "2vaWvC8suCFkRXejDOK7EE"
+  },
+  {
+    "name": "Los Cafres",
+    "city": "Buenos Aires",
+    "genres": ["Reggae"],
+    "decades": ["90", "00"],
+    "spotify": "2ST5XwWB4uXGKk2NXP8DUI"
+  },
+  {
+    "name": "Cultura Profética",
+    "city": "San Juan",
+    "genres": ["Reggae"],
+    "decades": ["90", "00"],
+    "spotify": "65HuWBUC1d8ty1q6J42Nfi"
+  },
+  {
+    "name": "Tiken Jah Fakoly",
+    "city": "Odienné",
+    "genres": ["Reggae"],
+    "decades": ["90", "00"],
+    "spotify": "3RhKSqhIE9U22yFEobw68e"
+  },
+  {
+    "name": "Six60",
+    "city": "Dunedin",
+    "genres": ["Reggae", "Pop"],
+    "decades": ["10"],
+    "spotify": "1caoBfXJrbKCwIaTzGkyHn"
+  },
+  {
+    "name": "Eddie Palmieri",
+    "city": "New York",
+    "genres": ["Latin"],
+    "decades": ["60", "70"],
+    "spotify": "2VviFtXYreO6Zn9n8Ibk6C"
+  },
+  {
+    "name": "Marc Anthony",
+    "city": "New York",
+    "genres": ["Latin"],
+    "decades": ["90", "00"],
+    "spotify": "4wLXwxDeWQ8mtUIRPxGiD6"
+  },
+  {
+    "name": "Romeo Santos",
+    "city": "New York",
+    "genres": ["Latin"],
+    "decades": ["10"],
+    "spotify": "5lwmRuXgjX8xIwlnauTZIP"
+  },
+  {
+    "name": "Prince Royce",
+    "city": "New York",
+    "genres": ["Latin"],
+    "decades": ["10"],
+    "spotify": "3MHaV05u0io8fQbZ2XPtlC"
+  },
+  {
+    "name": "Gloria Estefan",
+    "city": "Miami",
+    "genres": ["Latin", "Pop"],
+    "decades": ["80", "90"],
+    "spotify": "5IFCkqu9J6xdWeYMk5I889"
+  },
+  {
+    "name": "El Gran Combo de Puerto Rico",
+    "city": "San Juan",
+    "genres": ["Latin"],
+    "decades": ["60", "70", "80"],
+    "spotify": "6nnspeopmJAG07xOxHmqTu"
+  },
+  {
+    "name": "Ricky Martin",
+    "city": "San Juan",
+    "genres": ["Latin", "Pop"],
+    "decades": ["90", "00"],
+    "spotify": "7slfeZO9LsJbWgpkIoXBUJ"
+  },
+  {
+    "name": "Don Omar",
+    "city": "Carolina",
+    "genres": ["Latin"],
+    "decades": ["00"],
+    "spotify": "33ScadVnbm2X8kkUqOkC6Z"
+  },
+  {
+    "name": "Ozuna",
+    "city": "San Juan",
+    "genres": ["Latin"],
+    "decades": ["10", "20"],
+    "spotify": "1i8SpTcr7yvPOmcqrbnVXY"
+  },
+  {
+    "name": "Rauw Alejandro",
+    "city": "San Juan",
+    "genres": ["Latin"],
+    "decades": ["20"],
+    "spotify": "1mcTU81TzQhprhouKaTkpq"
+  },
+  {
+    "name": "Luis Fonsi",
+    "city": "San Juan",
+    "genres": ["Latin", "Pop"],
+    "decades": ["00", "10"],
+    "spotify": "4V8Sr092TqfHkfAA5fXXqG"
+  },
+  {
+    "name": "Silvio Rodríguez",
+    "city": "Havana",
+    "genres": ["Latin"],
+    "decades": ["70", "80"],
+    "spotify": "4rUyBlggM5tZUH5QZn9ZuO"
+  },
+  {
+    "name": "Pablo Milanés",
+    "city": "Havana",
+    "genres": ["Latin"],
+    "decades": ["70", "80"],
+    "spotify": "4vOfKh5wz7lTcdqB3EwsC5"
+  },
+  {
+    "name": "Compay Segundo",
+    "city": "Santiago de Cuba",
+    "genres": ["Latin"],
+    "decades": ["90"],
+    "spotify": "2wpr4ILskkRzPBGodmbMs1"
+  },
+  {
+    "name": "J Balvin",
+    "city": "Medellín",
+    "genres": ["Latin"],
+    "decades": ["10", "20"],
+    "spotify": "1vyhD5VmyZ7KMfW5gqLgo5"
+  },
+  {
+    "name": "Maluma",
+    "city": "Medellín",
+    "genres": ["Latin"],
+    "decades": ["10"],
+    "spotify": "1r4hJ1h58CWwUQe3MxPuau"
+  },
+  {
+    "name": "Grupo Niche",
+    "city": "Cali",
+    "genres": ["Latin"],
+    "decades": ["80", "90"],
+    "spotify": "1zng9JZpblpk48IPceRWs8"
+  },
+  {
+    "name": "Lido Pimienta",
+    "city": "Barranquilla",
+    "genres": ["Latin"],
+    "decades": ["10", "20"],
+    "spotify": "1IdkKQ9CM1i0wygfxYV4Z3"
+  },
+  {
+    "name": "Los Tigres del Norte",
+    "city": "San Jose",
+    "genres": ["Latin"],
+    "decades": ["70", "80", "90"],
+    "spotify": "3hYtANQYrE6pd2PbtEyTIy"
+  },
+  {
+    "name": "Luis Miguel",
+    "city": "Mexico City",
+    "genres": ["Latin", "Pop"],
+    "decades": ["80", "90"],
+    "spotify": "2nszmSgqreHSdJA3zWPyrW"
+  },
+  {
+    "name": "Lila Downs",
+    "city": "Oaxaca",
+    "genres": ["Latin"],
+    "decades": ["90", "00"],
+    "spotify": "3mXI2gpwWnNO9qbQG3n3EP"
+  },
+  {
+    "name": "Julieta Venegas",
+    "city": "Tijuana",
+    "genres": ["Latin", "Pop"],
+    "decades": ["00"],
+    "spotify": "2QWIScpFDNxmS6ZEMIUvgm"
+  },
+  {
+    "name": "Armando Manzanero",
+    "city": "Mérida",
+    "genres": ["Latin"],
+    "decades": ["60", "70"],
+    "spotify": "5lODCkFdEtpPn3YxfmyLfT"
+  },
+  {
+    "name": "Bronco",
+    "city": "Apodaca",
+    "genres": ["Latin"],
+    "decades": ["80", "90"],
+    "spotify": "0VKh7CQDi9MkUvaBMoK1V0"
+  },
+  {
+    "name": "Carla Morrison",
+    "city": "Tecate",
+    "genres": ["Latin"],
+    "decades": ["10"],
+    "spotify": "0XK6kT7xcZAlcYrNjOgzJe"
+  },
+  {
+    "name": "Ricardo Arjona",
+    "city": "Jocotenango",
+    "genres": ["Latin"],
+    "decades": ["90", "00"],
+    "spotify": "0h1zs4CTlU9D2QtgPxptUD"
+  },
+  {
+    "name": "Mon Laferte",
+    "city": "Viña del Mar",
+    "genres": ["Latin"],
+    "decades": ["10", "20"],
+    "spotify": "4boI7bJtmB1L3b1cuL75Zr"
+  },
+  {
+    "name": "Inti-Illimani",
+    "city": "Santiago",
+    "genres": ["Latin"],
+    "decades": ["60", "70"],
+    "spotify": "4cCVNFShP38zaKGuo8QSMN"
+  },
+  {
+    "name": "Gotan Project",
+    "city": "Paris",
+    "genres": ["Latin", "Electronic"],
+    "decades": ["00"],
+    "spotify": "44ejFPE33H5aOInxNV2BFP"
+  },
+  {
+    "name": "Bajofondo",
+    "city": "Montevideo",
+    "genres": ["Latin", "Electronic"],
+    "decades": ["00"],
+    "spotify": "4Wk0MW9d5uu6WbAgRCuH4O"
+  },
+  {
+    "name": "Franco De Vita",
+    "city": "Caracas",
+    "genres": ["Latin"],
+    "decades": ["80", "90"],
+    "spotify": "4NEYQeEYBUjfaXgDQGvFvu"
+  },
+  {
+    "name": "Gian Marco",
+    "city": "Lima",
+    "genres": ["Latin"],
+    "decades": ["90", "00"],
+    "spotify": "2gDqGAadPIPiA7LtmNn74g"
+  },
+  {
+    "name": "Chico Buarque",
+    "city": "Rio de Janeiro",
+    "genres": ["Latin"],
+    "decades": ["60", "70"],
+    "spotify": "6tOsSffQQIXmK8TqsDck8t"
+  },
+  {
+    "name": "Maria Bethânia",
+    "city": "Salvador",
+    "genres": ["Latin"],
+    "decades": ["60", "70"],
+    "spotify": "3f5VCwd57gZsqMad28jyLV"
+  },
+  {
+    "name": "Ivete Sangalo",
+    "city": "Salvador",
+    "genres": ["Latin", "Pop"],
+    "decades": ["00"],
+    "spotify": "7dzq55YG3wjViqexDwiycQ"
+  },
+  {
+    "name": "Daniela Mercury",
+    "city": "Salvador",
+    "genres": ["Latin"],
+    "decades": ["90"],
+    "spotify": "2krrkKvM52JgvfGu2Uewbg"
+  },
+  {
+    "name": "Djavan",
+    "city": "Maceió",
+    "genres": ["Latin"],
+    "decades": ["70", "80"],
+    "spotify": "5rrmaoBXZ7Jcs4Qb77j0YA"
+  },
+  {
+    "name": "Roberto Carlos",
+    "city": "Rio de Janeiro",
+    "genres": ["Latin", "Pop"],
+    "decades": ["60", "70"],
+    "spotify": "7fAKtXSdNInWAIf0jVUz65"
+  },
+  {
+    "name": "Cartola",
+    "city": "Rio de Janeiro",
+    "genres": ["Latin"],
+    "decades": ["70"],
+    "spotify": "0RSWHhBUwW7lhCqXqxKxWN"
+  },
+  {
+    "name": "Alceu Valença",
+    "city": "Recife",
+    "genres": ["Latin"],
+    "decades": ["70", "80"],
+    "spotify": "559vxOLTzlAv0zB77JMcdG"
+  },
+  {
+    "name": "Davido",
+    "city": "Lagos",
+    "genres": ["African pop"],
+    "decades": ["10", "20"],
+    "spotify": "0Y3agQaa6g2r0YmHPOO9rh"
+  },
+  {
+    "name": "Yemi Alade",
+    "city": "Lagos",
+    "genres": ["African pop"],
+    "decades": ["10"],
+    "spotify": "7fKO99ryLDo8VocdtVvwZW"
+  },
+  {
+    "name": "Tiwa Savage",
+    "city": "Lagos",
+    "genres": ["African pop"],
+    "decades": ["10", "20"],
+    "spotify": "1hNaHKp2Za5YdOAG0WnRbc"
+  },
+  {
+    "name": "Ayra Starr",
+    "city": "Lagos",
+    "genres": ["African pop"],
+    "decades": ["20"],
+    "spotify": "3ZpEKRjHaHANcpk10u6Ntq"
+  },
+  {
+    "name": "Asake",
+    "city": "Lagos",
+    "genres": ["African pop"],
+    "decades": ["20"],
+    "spotify": "3a1tBryiczPAZpgoZN9Rzg"
+  },
+  {
+    "name": "Osibisa",
+    "city": "London",
+    "genres": ["African pop"],
+    "decades": ["70"],
+    "spotify": "12X85dtebfc7JTZ8iMBT2o"
+  },
+  {
+    "name": "Stonebwoy",
+    "city": "Accra",
+    "genres": ["African pop", "Reggae"],
+    "decades": ["10", "20"],
+    "spotify": "2ayt5jDUuTCpoTG7sHSvuq"
+  },
+  {
+    "name": "Black Sherif",
+    "city": "Kumasi",
+    "genres": ["African pop", "Hip hop"],
+    "decades": ["20"],
+    "spotify": "2LiqbH7OhqP0yuaG8VL1wJ"
+  },
+  {
+    "name": "Rokia Traoré",
+    "city": "Bamako",
+    "genres": ["African pop"],
+    "decades": ["00", "10"],
+    "spotify": "6sz0k1q2aEtG5dxEgr4YWV"
+  },
+  {
+    "name": "Fatoumata Diawara",
+    "city": "Bamako",
+    "genres": ["African pop"],
+    "decades": ["10", "20"],
+    "spotify": "4G5ZJny3HvX6Il7eHVfnNC"
+  },
+  {
+    "name": "Bombino",
+    "city": "Agadez",
+    "genres": ["African pop", "Rock"],
+    "decades": ["10"],
+    "spotify": "7s4I6rDvTcdBDKElVbtsAN"
+  },
+  {
+    "name": "Sona Jobarteh",
+    "city": "London",
+    "genres": ["African pop"],
+    "decades": ["10"],
+    "spotify": "7JksKqLDuYE8QYj2WjiNQr"
+  },
+  {
+    "name": "Ismaël Lô",
+    "city": "Dakar",
+    "genres": ["African pop"],
+    "decades": ["80", "90"],
+    "spotify": "4EBRPnSYtrfmwptEMOSCV8"
+  },
+  {
+    "name": "Richard Bona",
+    "city": "Minta",
+    "genres": ["African pop", "Jazz and blues"],
+    "decades": ["00"],
+    "spotify": "70wm2qxYZ4i2KqcyyH2GyT"
+  },
+  {
+    "name": "Fally Ipupa",
+    "city": "Kinshasa",
+    "genres": ["African pop"],
+    "decades": ["00", "10"],
+    "spotify": "6IflU2YrY5Cyw7YoBICosV"
+  },
+  {
+    "name": "Zaïko Langa Langa",
+    "city": "Kinshasa",
+    "genres": ["African pop"],
+    "decades": ["70", "80"],
+    "spotify": "0OHdN2jAGEqxSKBQQIs54k"
+  },
+  {
+    "name": "Johnny Clegg",
+    "city": "Johannesburg",
+    "genres": ["African pop"],
+    "decades": ["80", "90"],
+    "spotify": "7idPv1alc0mcEhEsKlMV2O"
+  },
+  {
+    "name": "Yvonne Chaka Chaka",
+    "city": "Johannesburg",
+    "genres": ["African pop"],
+    "decades": ["80", "90"],
+    "spotify": "27JX5L90Wv4SBk4FJZVQcH"
+  },
+  {
+    "name": "Freshlyground",
+    "city": "Cape Town",
+    "genres": ["African pop"],
+    "decades": ["00"],
+    "spotify": "7AcV1lk8Zrgo1691PDWEle"
+  },
+  {
+    "name": "Letta Mbulu",
+    "city": "Johannesburg",
+    "genres": ["African pop"],
+    "decades": ["60", "70"],
+    "spotify": "7iwwcDXXToUdUoDYP70EA0"
+  },
+  {
+    "name": "Vusi Mahlasela",
+    "city": "Pretoria",
+    "genres": ["African pop"],
+    "decades": ["90", "00"],
+    "spotify": "7tUdxVCUWjTPf3Ic90eWDJ"
+  },
+  {
+    "name": "Stella Chiweshe",
+    "city": "Harare",
+    "genres": ["African pop"],
+    "decades": ["80", "90"],
+    "spotify": "2RHRy13i2XKC0RHGWgxZjk"
+  },
+  {
+    "name": "Teddy Afro",
+    "city": "Addis Ababa",
+    "genres": ["African pop"],
+    "decades": ["00", "10"],
+    "spotify": "08oMhAUN23C91R1zltrR6p"
+  },
+  {
+    "name": "Aster Aweke",
+    "city": "Addis Ababa",
+    "genres": ["African pop"],
+    "decades": ["80", "90"],
+    "spotify": "6oCxgUP6Vdx3YIJb59Ia0L"
+  },
+  {
+    "name": "Eddy Kenzo",
+    "city": "Kampala",
+    "genres": ["African pop"],
+    "decades": ["10"],
+    "spotify": "3eTpitQsrNQdmkQJHS2v2j"
+  },
+  {
+    "name": "Ayub Ogada",
+    "city": "Mombasa",
+    "genres": ["African pop"],
+    "decades": ["90"],
+    "spotify": "1f8646DgHta6Gl3eLxZTdk"
+  },
+  {
+    "name": "Harmonize",
+    "city": "Dar es Salaam",
+    "genres": ["African pop"],
+    "decades": ["10", "20"],
+    "spotify": "1eCaedusgydlcn69blHOvL"
+  },
+  {
+    "name": "Ali Kiba",
+    "city": "Dar es Salaam",
+    "genres": ["African pop"],
+    "decades": ["00", "10"],
+    "spotify": "2nGoKcLdXktxEXvMdTDsIT"
+  },
+  {
+    "name": "Mayra Andrade",
+    "city": "Praia",
+    "genres": ["African pop"],
+    "decades": ["00", "10"],
+    "spotify": "7uriYlc9ETgOg8VPFbdnbE"
+  },
+  {
+    "name": "Mari Boine",
+    "city": "Karasjok",
+    "genres": ["Pop"],
+    "decades": ["80", "90"],
+    "spotify": "4t4unGD2iYlkONGDmBbkcE"
+  },
+  {
+    "name": "Souad Massi",
+    "city": "Algiers",
+    "genres": ["African pop"],
+    "decades": ["00"],
+    "spotify": "0oXFsuB6XBuDTsXJgplR7k"
+  },
+  {
+    "name": "Cheb Mami",
+    "city": "Saïda",
+    "genres": ["African pop"],
+    "decades": ["80", "90"],
+    "spotify": "6vZXamchcIOKzC1c3Elp4J"
+  },
+  {
+    "name": "Alsarah and the Nubatones",
+    "city": "New York",
+    "genres": ["African pop"],
+    "decades": ["10"],
+    "spotify": "7xGVP8NTuOKRVkNMl2fv7n"
+  },
+  {
+    "name": "Saad Lamjarred",
+    "city": "Rabat",
+    "genres": ["Pop"],
+    "decades": ["10"],
+    "spotify": "0NjXtqYWpnV055KhfZgtuY"
+  },
+  {
+    "name": "Tarrus Riley",
+    "city": "Kingston",
+    "genres": ["Reggae"],
+    "decades": ["00", "10"],
+    "spotify": "4frHO7KPcfMjhnVdIMJ98c"
   }
 ]

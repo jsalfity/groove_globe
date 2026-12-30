@@ -11,6 +11,7 @@ const FAR_SIDE = 1.5; // radians from the centre of the view, just short of the 
 const DEGREES = 57.3; // in a radian
 const PIN_OUTLINE = '#070d1b';
 const TAG_HEIGHT = 23;
+const BIG_CITY = 10; // artists
 const TAG_FONT = '700 14px Archivo, "Helvetica Neue", Arial, sans-serif';
 
 const stage = $('stage');
@@ -300,7 +301,10 @@ function placeTags() {
   };
 
   pins.forEach((pin, i) => {
-    tagChoices(pin).some((list) => tryToPlace(list, i));
+    const choices = tagChoices(pin);
+    const named = choices.some((list) => tryToPlace(list, i));
+    // In a crowded region the biggest cities would lose out to small ones at the edges, so let theirs cover pins.
+    if (!named && pin.hits.length >= BIG_CITY) tryToPlace(choices.at(-1), i, true);
     // Name these even on top of other pins.
     const missing = alwaysShownIn(pin).filter((artist) => !placed.some((tag) => tag.artist === artist && !tag.city));
     if (missing.length)

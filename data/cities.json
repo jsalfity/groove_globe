@@ -392,7 +392,7 @@
   "Philadelphia": {
     "name": "Philadelphia",
     "at": [-75.165, 39.953],
-    "in": [],
+    "in": ["us"],
     "near": []
   },
   "Cambridge, Massachusetts": {
@@ -482,7 +482,7 @@
   "Rome": {
     "name": "Rome",
     "at": [12.496, 41.903],
-    "in": [],
+    "in": ["europe"],
     "near": []
   },
   "Sicily": {
@@ -494,7 +494,7 @@
   "Moscow": {
     "name": "Moscow",
     "at": [37.617, 55.756],
-    "in": [],
+    "in": ["europe"],
     "near": []
   },
   "Tunisia": {
@@ -506,7 +506,7 @@
   "Cairo": {
     "name": "Cairo",
     "at": [31.236, 30.044],
-    "in": [],
+    "in": ["africa"],
     "near": []
   },
   "Aqaba": {
@@ -518,7 +518,7 @@
   "Nairobi": {
     "name": "Nairobi",
     "at": [36.817, -1.286],
-    "in": [],
+    "in": ["africa"],
     "near": []
   },
   "Namib Desert": {
@@ -530,7 +530,7 @@
   "Beijing": {
     "name": "Beijing",
     "at": [116.397, 39.916],
-    "in": [],
+    "in": ["asia"],
     "near": []
   },
   "Tokorozawa": {
@@ -579,6 +579,2478 @@
     "name": "Bakersfield",
     "at": [-119.019, 35.373],
     "in": ["us", "west"],
+    "near": []
+  },
+  "Abidjan": {
+    "name": "Abidjan",
+    "at": [-4.01, 5.36],
+    "in": ["africa"],
+    "near": []
+  },
+  "Accra": {
+    "name": "Accra",
+    "at": [-0.19, 5.6],
+    "in": ["africa"],
+    "near": []
+  },
+  "Addis Ababa": {
+    "name": "Addis Ababa",
+    "at": [38.74, 9.03],
+    "in": ["africa"],
+    "near": []
+  },
+  "Adelaide": {
+    "name": "Adelaide",
+    "at": [138.6, -34.93],
+    "in": ["aus"],
+    "near": []
+  },
+  "Agadez": {
+    "name": "Agadez",
+    "at": [7.99, 16.97],
+    "in": ["africa"],
+    "near": []
+  },
+  "Algeciras": {
+    "name": "Algeciras",
+    "at": [-5.45, 36.13],
+    "in": ["europe"],
+    "near": []
+  },
+  "Amsterdam": {
+    "name": "Amsterdam",
+    "at": [4.9, 52.37],
+    "in": ["europe"],
+    "near": []
+  },
+  "Arles": {
+    "name": "Arles",
+    "at": [4.63, 43.68],
+    "in": ["europe"],
+    "near": []
+  },
+  "Athens, Greece": {
+    "name": "Athens",
+    "at": [23.73, 37.98],
+    "in": ["europe"],
+    "near": []
+  },
+  "Auckland": {
+    "name": "Auckland",
+    "at": [174.76, -36.85],
+    "in": [],
+    "near": []
+  },
+  "Baltimore": {
+    "name": "Baltimore",
+    "at": [-76.61, 39.29],
+    "in": ["us"],
+    "near": []
+  },
+  "Bamako": {
+    "name": "Bamako",
+    "at": [-8.0, 12.64],
+    "in": ["africa"],
+    "near": []
+  },
+  "Bangkok": {
+    "name": "Bangkok",
+    "at": [100.5, 13.76],
+    "in": [],
+    "near": []
+  },
+  "Barcelona": {
+    "name": "Barcelona",
+    "at": [2.17, 41.39],
+    "in": ["europe"],
+    "near": []
+  },
+  "Barranquilla": {
+    "name": "Barranquilla",
+    "at": [-74.8, 10.97],
+    "in": ["latin"],
+    "near": []
+  },
+  "Basildon": {
+    "name": "Basildon",
+    "at": [0.49, 51.58],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Bayonne": {
+    "name": "Bayonne, France",
+    "at": [-1.47, 43.49],
+    "in": ["europe"],
+    "near": []
+  },
+  "Beirut": {
+    "name": "Beirut",
+    "at": [35.5, 33.89],
+    "in": [],
+    "near": []
+  },
+  "Belo Horizonte": {
+    "name": "Belo Horizonte",
+    "at": [-43.94, -19.92],
+    "in": ["latin"],
+    "near": []
+  },
+  "Benin City": {
+    "name": "Benin City",
+    "at": [5.62, 6.33],
+    "in": ["africa"],
+    "near": []
+  },
+  "Blackwood": {
+    "name": "Blackwood, Wales",
+    "at": [-3.19, 51.67],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Bogotá": {
+    "name": "Bogotá",
+    "at": [-74.07, 4.71],
+    "in": ["latin"],
+    "near": []
+  },
+  "Boston": {
+    "name": "Boston",
+    "at": [-71.06, 42.36],
+    "in": ["us"],
+    "near": []
+  },
+  "Brasília": {
+    "name": "Brasília",
+    "at": [-47.88, -15.79],
+    "in": ["latin"],
+    "near": []
+  },
+  "Bridgetown": {
+    "name": "Bridgetown, Barbados",
+    "at": [-59.62, 13.1],
+    "in": ["carib"],
+    "near": []
+  },
+  "Brussels": {
+    "name": "Brussels",
+    "at": [4.35, 50.85],
+    "in": ["europe"],
+    "near": []
+  },
+  "Cape Town": {
+    "name": "Cape Town",
+    "at": [18.42, -33.92],
+    "in": ["africa"],
+    "near": []
+  },
+  "Caracas": {
+    "name": "Caracas",
+    "at": [-66.9, 10.48],
+    "in": ["latin"],
+    "near": []
+  },
+  "Cardiff": {
+    "name": "Cardiff",
+    "at": [-3.18, 51.48],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Cartagena": {
+    "name": "Cartagena, Colombia",
+    "at": [-75.5, 10.4],
+    "in": ["latin"],
+    "near": []
+  },
+  "Chennai": {
+    "name": "Chennai",
+    "at": [80.27, 13.08],
+    "in": [],
+    "near": []
+  },
+  "Ciudad Juárez": {
+    "name": "Ciudad Juárez",
+    "at": [-106.42, 31.69],
+    "in": ["latin"],
+    "near": []
+  },
+  "Cologne": {
+    "name": "Cologne",
+    "at": [6.96, 50.94],
+    "in": ["europe"],
+    "near": []
+  },
+  "Conakry": {
+    "name": "Conakry",
+    "at": [-13.68, 9.54],
+    "in": ["africa"],
+    "near": []
+  },
+  "Copenhagen": {
+    "name": "Copenhagen",
+    "at": [12.57, 55.68],
+    "in": ["europe"],
+    "near": []
+  },
+  "Corpus Christi": {
+    "name": "Corpus Christi, Texas",
+    "at": [-97.4, 27.8],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Cotonou": {
+    "name": "Cotonou",
+    "at": [2.42, 6.37],
+    "in": ["africa"],
+    "near": []
+  },
+  "Coventry": {
+    "name": "Coventry",
+    "at": [-1.51, 52.41],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Cremona": {
+    "name": "Cremona",
+    "at": [10.02, 45.13],
+    "in": ["europe"],
+    "near": []
+  },
+  "Dallas": {
+    "name": "Dallas",
+    "at": [-96.8, 32.78],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Dar es Salaam": {
+    "name": "Dar es Salaam",
+    "at": [39.28, -6.8],
+    "in": ["africa"],
+    "near": []
+  },
+  "Douala": {
+    "name": "Douala",
+    "at": [9.7, 4.05],
+    "in": ["africa"],
+    "near": []
+  },
+  "Dunedin": {
+    "name": "Dunedin",
+    "at": [170.5, -45.87],
+    "in": [],
+    "near": []
+  },
+  "Edinburgh": {
+    "name": "Edinburgh",
+    "at": [-3.19, 55.95],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Englewood": {
+    "name": "Englewood, New Jersey",
+    "at": [-73.97, 40.89],
+    "in": ["us", "nyc"],
+    "near": []
+  },
+  "Faisalabad": {
+    "name": "Faisalabad",
+    "at": [73.08, 31.42],
+    "in": [],
+    "near": []
+  },
+  "Galiwin'ku": {
+    "name": "Galiwin'ku",
+    "at": [135.57, -12.03],
+    "in": ["aus"],
+    "near": []
+  },
+  "Gary": {
+    "name": "Gary, Indiana",
+    "at": [-87.35, 41.59],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "George Town": {
+    "name": "George Town, Malaysia",
+    "at": [100.33, 5.41],
+    "in": [],
+    "near": []
+  },
+  "Glasgow": {
+    "name": "Glasgow",
+    "at": [-4.25, 55.86],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Guadalajara": {
+    "name": "Guadalajara",
+    "at": [-103.35, 20.67],
+    "in": ["latin"],
+    "near": []
+  },
+  "Gweedore": {
+    "name": "Gweedore",
+    "at": [-8.23, 55.05],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Hamamatsu": {
+    "name": "Hamamatsu",
+    "at": [137.73, 34.71],
+    "in": ["asia"],
+    "near": []
+  },
+  "Hanover": {
+    "name": "Hanover",
+    "at": [9.73, 52.37],
+    "in": ["europe"],
+    "near": []
+  },
+  "Harare": {
+    "name": "Harare",
+    "at": [31.05, -17.83],
+    "in": ["africa"],
+    "near": []
+  },
+  "Hiroshima": {
+    "name": "Hiroshima",
+    "at": [132.45, 34.39],
+    "in": ["asia"],
+    "near": []
+  },
+  "Holly Springs": {
+    "name": "Holly Springs, Mississippi",
+    "at": [-89.45, 34.77],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Hong Kong": {
+    "name": "Hong Kong",
+    "at": [114.17, 22.3],
+    "in": ["asia"],
+    "near": []
+  },
+  "Irkutsk": {
+    "name": "Irkutsk",
+    "at": [104.28, 52.29],
+    "in": [],
+    "near": []
+  },
+  "Istanbul": {
+    "name": "Istanbul",
+    "at": [28.98, 41.01],
+    "in": ["europe"],
+    "near": []
+  },
+  "Jakarta": {
+    "name": "Jakarta",
+    "at": [106.82, -6.2],
+    "in": [],
+    "near": []
+  },
+  "Kansas City": {
+    "name": "Kansas City",
+    "at": [-94.58, 39.1],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Karachi": {
+    "name": "Karachi",
+    "at": [67.01, 24.86],
+    "in": [],
+    "near": []
+  },
+  "Kempsey": {
+    "name": "Kempsey, Australia",
+    "at": [152.83, -31.08],
+    "in": ["aus"],
+    "near": []
+  },
+  "Kidal": {
+    "name": "Kidal",
+    "at": [1.41, 18.44],
+    "in": ["africa"],
+    "near": []
+  },
+  "Kingston, Ontario": {
+    "name": "Kingston",
+    "at": [-76.48, 44.23],
+    "in": [],
+    "near": []
+  },
+  "Kinshasa": {
+    "name": "Kinshasa",
+    "at": [15.31, -4.32],
+    "in": ["africa"],
+    "near": []
+  },
+  "Kitee": {
+    "name": "Kitee",
+    "at": [30.14, 62.1],
+    "in": ["europe"],
+    "near": []
+  },
+  "Kraków": {
+    "name": "Kraków",
+    "at": [19.94, 50.06],
+    "in": ["europe"],
+    "near": []
+  },
+  "Kuala Lumpur": {
+    "name": "Kuala Lumpur",
+    "at": [101.69, 3.14],
+    "in": [],
+    "near": []
+  },
+  "Ladysmith": {
+    "name": "Ladysmith, South Africa",
+    "at": [29.78, -28.56],
+    "in": ["africa"],
+    "near": []
+  },
+  "Lima": {
+    "name": "Lima",
+    "at": [-77.04, -12.05],
+    "in": ["latin"],
+    "near": []
+  },
+  "Limerick": {
+    "name": "Limerick",
+    "at": [-8.63, 52.66],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Lisbon": {
+    "name": "Lisbon",
+    "at": [-9.14, 38.72],
+    "in": ["europe"],
+    "near": []
+  },
+  "Luanda": {
+    "name": "Luanda",
+    "at": [13.23, -8.84],
+    "in": ["africa"],
+    "near": []
+  },
+  "Lviv": {
+    "name": "Lviv",
+    "at": [24.03, 49.84],
+    "in": ["europe"],
+    "near": []
+  },
+  "Lyon": {
+    "name": "Lyon",
+    "at": [4.84, 45.76],
+    "in": ["europe"],
+    "near": []
+  },
+  "Manila": {
+    "name": "Manila",
+    "at": [120.98, 14.6],
+    "in": [],
+    "near": []
+  },
+  "Marseille": {
+    "name": "Marseille",
+    "at": [5.37, 43.3],
+    "in": ["europe"],
+    "near": []
+  },
+  "Medellín": {
+    "name": "Medellín",
+    "at": [-75.58, 6.24],
+    "in": ["latin"],
+    "near": []
+  },
+  "Melbourne": {
+    "name": "Melbourne",
+    "at": [144.96, -37.81],
+    "in": ["aus"],
+    "near": []
+  },
+  "Mexico City": {
+    "name": "Mexico City",
+    "at": [-99.13, 19.43],
+    "in": ["latin"],
+    "near": []
+  },
+  "Mindelo": {
+    "name": "Mindelo, Cape Verde",
+    "at": [-24.98, 16.89],
+    "in": ["africa"],
+    "near": []
+  },
+  "Minsk": {
+    "name": "Minsk",
+    "at": [27.57, 53.9],
+    "in": ["europe"],
+    "near": []
+  },
+  "Montevideo": {
+    "name": "Montevideo",
+    "at": [-56.16, -34.9],
+    "in": ["latin"],
+    "near": []
+  },
+  "Mumbai": {
+    "name": "Mumbai",
+    "at": [72.88, 19.08],
+    "in": [],
+    "near": []
+  },
+  "Munich": {
+    "name": "Munich",
+    "at": [11.58, 48.14],
+    "in": ["europe"],
+    "near": []
+  },
+  "Newark": {
+    "name": "Newark, New Jersey",
+    "at": [-74.17, 40.74],
+    "in": ["us", "nyc"],
+    "near": []
+  },
+  "Niafunké": {
+    "name": "Niafunké",
+    "at": [-3.99, 15.93],
+    "in": ["africa"],
+    "near": []
+  },
+  "Oran": {
+    "name": "Oran",
+    "at": [-0.63, 35.7],
+    "in": ["africa"],
+    "near": []
+  },
+  "Osaka": {
+    "name": "Osaka",
+    "at": [135.5, 34.69],
+    "in": ["asia"],
+    "near": []
+  },
+  "Oslo": {
+    "name": "Oslo",
+    "at": [10.75, 59.91],
+    "in": ["europe"],
+    "near": []
+  },
+  "Oxford": {
+    "name": "Oxford",
+    "at": [-1.26, 51.75],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Panama City": {
+    "name": "Panama City",
+    "at": [-79.52, 8.98],
+    "in": ["latin"],
+    "near": []
+  },
+  "Phnom Penh": {
+    "name": "Phnom Penh",
+    "at": [104.92, 11.56],
+    "in": [],
+    "near": []
+  },
+  "Pittsburgh": {
+    "name": "Pittsburgh",
+    "at": [-80.0, 40.44],
+    "in": ["us"],
+    "near": []
+  },
+  "Podor": {
+    "name": "Podor",
+    "at": [-14.96, 16.65],
+    "in": ["africa"],
+    "near": []
+  },
+  "Polignano a Mare": {
+    "name": "Polignano a Mare",
+    "at": [17.22, 41.0],
+    "in": ["europe"],
+    "near": []
+  },
+  "Ponce": {
+    "name": "Ponce, Puerto Rico",
+    "at": [-66.61, 18.01],
+    "in": ["latin", "carib"],
+    "near": []
+  },
+  "Porto Alegre": {
+    "name": "Porto Alegre",
+    "at": [-51.23, -30.03],
+    "in": ["latin"],
+    "near": []
+  },
+  "Prague": {
+    "name": "Prague",
+    "at": [14.43, 50.08],
+    "in": ["europe"],
+    "near": []
+  },
+  "Quito": {
+    "name": "Quito",
+    "at": [-78.47, -0.18],
+    "in": ["latin"],
+    "near": []
+  },
+  "Recife": {
+    "name": "Recife",
+    "at": [-34.9, -8.05],
+    "in": ["latin"],
+    "near": []
+  },
+  "Redruth": {
+    "name": "Redruth",
+    "at": [-5.23, 50.23],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Richmond": {
+    "name": "Richmond, Virginia",
+    "at": [-77.44, 37.54],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Saint Ann's Bay": {
+    "name": "Saint Ann's Bay, Jamaica",
+    "at": [-77.2, 18.43],
+    "in": ["carib"],
+    "near": []
+  },
+  "Saint Petersburg": {
+    "name": "Saint Petersburg",
+    "at": [30.31, 59.94],
+    "in": ["europe"],
+    "near": []
+  },
+  "Salvador": {
+    "name": "Salvador",
+    "at": [-38.5, -12.97],
+    "in": ["latin"],
+    "near": []
+  },
+  "San Miguel de Tucumán": {
+    "name": "San Miguel de Tucumán",
+    "at": [-65.22, -26.82],
+    "in": ["latin"],
+    "near": []
+  },
+  "Santa Marta": {
+    "name": "Santa Marta",
+    "at": [-74.2, 11.24],
+    "in": ["latin"],
+    "near": []
+  },
+  "Santiago": {
+    "name": "Santiago",
+    "at": [-70.67, -33.45],
+    "in": ["latin"],
+    "near": []
+  },
+  "Santo Domingo": {
+    "name": "Santo Domingo",
+    "at": [-69.89, 18.47],
+    "in": ["latin", "carib"],
+    "near": []
+  },
+  "Sapporo": {
+    "name": "Sapporo",
+    "at": [141.35, 43.06],
+    "in": ["asia"],
+    "near": []
+  },
+  "Sarajevo": {
+    "name": "Sarajevo",
+    "at": [18.41, 43.86],
+    "in": ["europe"],
+    "near": []
+  },
+  "Saskatoon": {
+    "name": "Saskatoon",
+    "at": [-106.67, 52.13],
+    "in": [],
+    "near": []
+  },
+  "Seattle": {
+    "name": "Seattle",
+    "at": [-122.33, 47.61],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Spanish Town": {
+    "name": "Spanish Town",
+    "at": [-76.95, 17.99],
+    "in": ["carib"],
+    "near": []
+  },
+  "Taipei": {
+    "name": "Taipei",
+    "at": [121.56, 25.04],
+    "in": ["asia"],
+    "near": []
+  },
+  "Tehran": {
+    "name": "Tehran",
+    "at": [51.39, 35.69],
+    "in": [],
+    "near": []
+  },
+  "Tel Aviv": {
+    "name": "Tel Aviv",
+    "at": [34.78, 32.08],
+    "in": [],
+    "near": []
+  },
+  "Tema": {
+    "name": "Tema, Ghana",
+    "at": [-0.02, 5.67],
+    "in": ["africa"],
+    "near": []
+  },
+  "The Hague": {
+    "name": "The Hague",
+    "at": [4.31, 52.08],
+    "in": ["europe"],
+    "near": []
+  },
+  "Timmins": {
+    "name": "Timmins, Ontario",
+    "at": [-81.33, 48.47],
+    "in": [],
+    "near": []
+  },
+  "Trbovlje": {
+    "name": "Trbovlje",
+    "at": [15.05, 46.15],
+    "in": ["europe"],
+    "near": []
+  },
+  "Tromsø": {
+    "name": "Tromsø",
+    "at": [18.96, 69.65],
+    "in": ["europe"],
+    "near": []
+  },
+  "Tryon": {
+    "name": "Tryon, North Carolina",
+    "at": [-82.24, 35.21],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Ulaanbaatar": {
+    "name": "Ulaanbaatar",
+    "at": [106.92, 47.92],
+    "in": [],
+    "near": []
+  },
+  "Umeå": {
+    "name": "Umeå",
+    "at": [20.26, 63.83],
+    "in": ["europe"],
+    "near": []
+  },
+  "Versailles": {
+    "name": "Versailles",
+    "at": [2.13, 48.8],
+    "in": ["europe"],
+    "near": []
+  },
+  "Vienna": {
+    "name": "Vienna",
+    "at": [16.37, 48.21],
+    "in": ["europe"],
+    "near": []
+  },
+  "Warsaw": {
+    "name": "Warsaw",
+    "at": [21.01, 52.23],
+    "in": ["europe"],
+    "near": []
+  },
+  "Wellington": {
+    "name": "Wellington",
+    "at": [174.78, -41.29],
+    "in": [],
+    "near": []
+  },
+  "Winnipeg": {
+    "name": "Winnipeg",
+    "at": [-97.14, 49.9],
+    "in": [],
+    "near": []
+  },
+  "Yirrkala": {
+    "name": "Yirrkala",
+    "at": [136.89, -12.25],
+    "in": ["aus"],
+    "near": []
+  },
+  "Aalst": {
+    "name": "Aalst",
+    "at": [4.04, 50.94],
+    "in": ["europe"],
+    "near": []
+  },
+  "Agurain": {
+    "name": "Agurain",
+    "at": [-2.39, 42.85],
+    "in": ["europe"],
+    "near": []
+  },
+  "Amstelveen": {
+    "name": "Amstelveen",
+    "at": [4.86, 52.3],
+    "in": ["europe"],
+    "near": []
+  },
+  "Antibes": {
+    "name": "Antibes",
+    "at": [7.12, 43.58],
+    "in": ["europe"],
+    "near": []
+  },
+  "Antwerp": {
+    "name": "Antwerp",
+    "at": [4.4, 51.22],
+    "in": ["europe"],
+    "near": []
+  },
+  "Aulnay-sous-Bois": {
+    "name": "Aulnay-sous-Bois",
+    "at": [2.49, 48.94],
+    "in": ["europe"],
+    "near": []
+  },
+  "Bergen": {
+    "name": "Bergen",
+    "at": [5.32, 60.39],
+    "in": ["europe"],
+    "near": []
+  },
+  "Bordeaux": {
+    "name": "Bordeaux",
+    "at": [-0.58, 44.84],
+    "in": ["europe"],
+    "near": []
+  },
+  "Boulogne-Billancourt": {
+    "name": "Boulogne-Billancourt",
+    "at": [2.24, 48.84],
+    "in": ["europe"],
+    "near": []
+  },
+  "Breda": {
+    "name": "Breda",
+    "at": [4.78, 51.59],
+    "in": ["europe"],
+    "near": []
+  },
+  "Bryne": {
+    "name": "Bryne",
+    "at": [5.65, 58.73],
+    "in": ["europe"],
+    "near": []
+  },
+  "Budapest": {
+    "name": "Budapest",
+    "at": [19.04, 47.5],
+    "in": ["europe"],
+    "near": []
+  },
+  "Caen": {
+    "name": "Caen",
+    "at": [-0.36, 49.18],
+    "in": ["europe"],
+    "near": []
+  },
+  "Constanța": {
+    "name": "Constanța",
+    "at": [28.65, 44.18],
+    "in": ["europe"],
+    "near": []
+  },
+  "Corbeil-Essonnes": {
+    "name": "Corbeil-Essonnes",
+    "at": [2.47, 48.61],
+    "in": ["europe"],
+    "near": []
+  },
+  "Espoo": {
+    "name": "Espoo",
+    "at": [24.66, 60.21],
+    "in": ["europe"],
+    "near": []
+  },
+  "Faenza": {
+    "name": "Faenza",
+    "at": [11.88, 44.29],
+    "in": ["europe"],
+    "near": []
+  },
+  "Fagersta": {
+    "name": "Fagersta",
+    "at": [15.82, 59.99],
+    "in": ["europe"],
+    "near": []
+  },
+  "Gdańsk": {
+    "name": "Gdańsk",
+    "at": [18.65, 54.35],
+    "in": ["europe"],
+    "near": []
+  },
+  "Gothenburg": {
+    "name": "Gothenburg",
+    "at": [11.97, 57.71],
+    "in": ["europe"],
+    "near": []
+  },
+  "Halmstad": {
+    "name": "Halmstad",
+    "at": [12.86, 56.67],
+    "in": ["europe"],
+    "near": []
+  },
+  "Hamburg": {
+    "name": "Hamburg",
+    "at": [10, 53.55],
+    "in": ["europe"],
+    "near": []
+  },
+  "Helsinki": {
+    "name": "Helsinki",
+    "at": [24.94, 60.17],
+    "in": ["europe"],
+    "near": []
+  },
+  "Hørsholm": {
+    "name": "Hørsholm",
+    "at": [12.5, 55.88],
+    "in": ["europe"],
+    "near": []
+  },
+  "Jönköping": {
+    "name": "Jönköping",
+    "at": [14.17, 57.78],
+    "in": ["europe"],
+    "near": []
+  },
+  "Kaiserslautern": {
+    "name": "Kaiserslautern",
+    "at": [7.77, 49.44],
+    "in": ["europe"],
+    "near": []
+  },
+  "Katowice": {
+    "name": "Katowice",
+    "at": [19, 50.25],
+    "in": ["europe"],
+    "near": []
+  },
+  "Leiden": {
+    "name": "Leiden",
+    "at": [4.49, 52.16],
+    "in": ["europe"],
+    "near": []
+  },
+  "Leuven": {
+    "name": "Leuven",
+    "at": [4.7, 50.88],
+    "in": ["europe"],
+    "near": []
+  },
+  "Linköping": {
+    "name": "Linköping",
+    "at": [15.63, 58.41],
+    "in": ["europe"],
+    "near": []
+  },
+  "Lund": {
+    "name": "Lund",
+    "at": [13.2, 55.71],
+    "in": ["europe"],
+    "near": []
+  },
+  "Madrid": {
+    "name": "Madrid",
+    "at": [-3.7, 40.42],
+    "in": ["europe"],
+    "near": []
+  },
+  "Magdeburg": {
+    "name": "Magdeburg",
+    "at": [11.64, 52.13],
+    "in": ["europe"],
+    "near": []
+  },
+  "Milan": {
+    "name": "Milan",
+    "at": [9.19, 45.47],
+    "in": ["europe"],
+    "near": []
+  },
+  "Montélimar": {
+    "name": "Montélimar",
+    "at": [4.75, 44.56],
+    "in": ["europe"],
+    "near": []
+  },
+  "Münster": {
+    "name": "Münster",
+    "at": [7.63, 51.96],
+    "in": ["europe"],
+    "near": []
+  },
+  "Nantes": {
+    "name": "Nantes",
+    "at": [-1.55, 47.22],
+    "in": ["europe"],
+    "near": []
+  },
+  "Odense": {
+    "name": "Odense",
+    "at": [10.38, 55.4],
+    "in": ["europe"],
+    "near": []
+  },
+  "Offenbach": {
+    "name": "Offenbach",
+    "at": [8.77, 50.1],
+    "in": ["europe"],
+    "near": []
+  },
+  "Osnabrück": {
+    "name": "Osnabrück",
+    "at": [8.04, 52.28],
+    "in": ["europe"],
+    "near": []
+  },
+  "Poggio Bustone": {
+    "name": "Poggio Bustone",
+    "at": [12.88, 42.5],
+    "in": ["europe"],
+    "near": []
+  },
+  "Reggio Emilia": {
+    "name": "Reggio Emilia",
+    "at": [10.63, 44.7],
+    "in": ["europe"],
+    "near": []
+  },
+  "Saint-Denis": {
+    "name": "Saint-Denis",
+    "at": [2.35, 48.94],
+    "in": ["europe"],
+    "near": []
+  },
+  "Saint-Étienne": {
+    "name": "Saint-Étienne",
+    "at": [4.39, 45.43],
+    "in": ["europe"],
+    "near": []
+  },
+  "Santurtzi": {
+    "name": "Santurtzi",
+    "at": [-3.03, 43.33],
+    "in": ["europe"],
+    "near": []
+  },
+  "Senigallia": {
+    "name": "Senigallia",
+    "at": [13.22, 43.71],
+    "in": ["europe"],
+    "near": []
+  },
+  "Seville": {
+    "name": "Seville",
+    "at": [-6.0, 37.39],
+    "in": ["europe"],
+    "near": []
+  },
+  "Solingen": {
+    "name": "Solingen",
+    "at": [7.08, 51.17],
+    "in": ["europe"],
+    "near": []
+  },
+  "Solothurn": {
+    "name": "Solothurn",
+    "at": [7.54, 47.21],
+    "in": ["europe"],
+    "near": []
+  },
+  "Stuttgart": {
+    "name": "Stuttgart",
+    "at": [9.18, 48.78],
+    "in": ["europe"],
+    "near": []
+  },
+  "Sula": {
+    "name": "Sula",
+    "at": [6.21, 62.42],
+    "in": ["europe"],
+    "near": []
+  },
+  "Toulouse": {
+    "name": "Toulouse",
+    "at": [1.44, 43.6],
+    "in": ["europe"],
+    "near": []
+  },
+  "Turin": {
+    "name": "Turin",
+    "at": [7.68, 45.08],
+    "in": ["europe"],
+    "near": []
+  },
+  "Täby": {
+    "name": "Täby",
+    "at": [18.08, 59.43],
+    "in": ["europe"],
+    "near": []
+  },
+  "Upplands Väsby": {
+    "name": "Upplands Väsby",
+    "at": [17.92, 59.52],
+    "in": ["europe"],
+    "near": []
+  },
+  "Västerås": {
+    "name": "Västerås",
+    "at": [16.54, 59.62],
+    "in": ["europe"],
+    "near": []
+  },
+  "Zagreb": {
+    "name": "Zagreb",
+    "at": [15.98, 45.81],
+    "in": ["europe"],
+    "near": []
+  },
+  "Zaragoza": {
+    "name": "Zaragoza",
+    "at": [-0.88, 41.65],
+    "in": ["europe"],
+    "near": []
+  },
+  "Zocca": {
+    "name": "Zocca",
+    "at": [10.99, 44.35],
+    "in": ["europe"],
+    "near": []
+  },
+  "Ålesund": {
+    "name": "Ålesund",
+    "at": [6.15, 62.47],
+    "in": ["europe"],
+    "near": []
+  },
+  "Örebro": {
+    "name": "Örebro",
+    "at": [15.2, 59.27],
+    "in": ["europe"],
+    "near": []
+  },
+  "Aberdeen, Scotland": {
+    "name": "Aberdeen",
+    "at": [-2.1, 57.15],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Braintree": {
+    "name": "Braintree",
+    "at": [0.55, 51.88],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Brighton": {
+    "name": "Brighton",
+    "at": [-0.14, 50.82],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Cork": {
+    "name": "Cork",
+    "at": [-8.47, 51.9],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Crawley": {
+    "name": "Crawley",
+    "at": [-0.19, 51.12],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Dover": {
+    "name": "Dover",
+    "at": [1.31, 51.13],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Dumfries": {
+    "name": "Dumfries",
+    "at": [-3.62, 55.07],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Dundee": {
+    "name": "Dundee",
+    "at": [-2.97, 56.46],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Epping": {
+    "name": "Epping",
+    "at": [0.11, 51.7],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Framlingham": {
+    "name": "Framlingham",
+    "at": [1.34, 52.22],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Godalming": {
+    "name": "Godalming",
+    "at": [-0.61, 51.19],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Guildford": {
+    "name": "Guildford",
+    "at": [-0.57, 51.24],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Hertford": {
+    "name": "Hertford",
+    "at": [-0.08, 51.8],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Holmes Chapel": {
+    "name": "Holmes Chapel",
+    "at": [-2.35, 53.2],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Kilmarnock": {
+    "name": "Kilmarnock",
+    "at": [-4.49, 55.61],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Northampton": {
+    "name": "Northampton",
+    "at": [-0.9, 52.23],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Pontypridd": {
+    "name": "Pontypridd",
+    "at": [-3.34, 51.6],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Ripley": {
+    "name": "Ripley",
+    "at": [-0.49, 51.3],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Sevenoaks": {
+    "name": "Sevenoaks",
+    "at": [0.19, 51.28],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Stoke-on-Trent": {
+    "name": "Stoke-on-Trent",
+    "at": [-2.18, 53],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Teignmouth": {
+    "name": "Teignmouth",
+    "at": [-3.49, 50.55],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Walsall": {
+    "name": "Walsall",
+    "at": [-1.98, 52.58],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Woking": {
+    "name": "Woking",
+    "at": [-0.56, 51.32],
+    "in": ["uk", "europe"],
+    "near": []
+  },
+  "Leeds": {
+    "name": "Leeds",
+    "at": [-1.54, 53.8],
+    "in": ["uk", "north", "europe"],
+    "near": []
+  },
+  "Newcastle upon Tyne": {
+    "name": "Newcastle upon Tyne",
+    "at": [-1.61, 54.98],
+    "in": ["uk", "north", "europe"],
+    "near": []
+  },
+  "Meols": {
+    "name": "Meols",
+    "at": [-3.16, 53.4],
+    "in": ["uk", "north", "europe"],
+    "near": []
+  },
+  "Albany": {
+    "name": "Albany",
+    "at": [-84.17, 31.58],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Arlington": {
+    "name": "Arlington",
+    "at": [-97.12, 32.71],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Arlington, Virginia": {
+    "name": "Arlington",
+    "at": [-77.1, 38.88],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Asheville": {
+    "name": "Asheville",
+    "at": [-82.55, 35.6],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Athens, Alabama": {
+    "name": "Athens",
+    "at": [-86.97, 34.79],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Baskin": {
+    "name": "Baskin",
+    "at": [-91.75, 32.26],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Birmingham, Alabama": {
+    "name": "Birmingham",
+    "at": [-86.81, 33.52],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Boca Raton": {
+    "name": "Boca Raton",
+    "at": [-80.1, 26.37],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Chapel Hill": {
+    "name": "Chapel Hill",
+    "at": [-79.05, 35.91],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Charlotte": {
+    "name": "Charlotte",
+    "at": [-80.84, 35.23],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Checotah": {
+    "name": "Checotah",
+    "at": [-95.52, 35.47],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Como": {
+    "name": "Como",
+    "at": [-89.94, 34.51],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Delhi, Louisiana": {
+    "name": "Delhi",
+    "at": [-91.49, 32.46],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Delight": {
+    "name": "Delight",
+    "at": [-93.5, 34.03],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Denton": {
+    "name": "Denton",
+    "at": [-97.13, 33.22],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Fayetteville": {
+    "name": "Fayetteville",
+    "at": [-78.92, 35.07],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Fort Worth": {
+    "name": "Fort Worth",
+    "at": [-97.33, 32.76],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Franklin": {
+    "name": "Franklin",
+    "at": [-86.86, 35.93],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Friars Point": {
+    "name": "Friars Point",
+    "at": [-90.64, 34.37],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Gainesville": {
+    "name": "Gainesville",
+    "at": [-82.34, 29.67],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Glen Dale": {
+    "name": "Glen Dale",
+    "at": [-80.75, 39.95],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Grapevine": {
+    "name": "Grapevine",
+    "at": [-97.09, 32.94],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Jackson": {
+    "name": "Jackson",
+    "at": [-90.18, 32.3],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Jackson, Kentucky": {
+    "name": "Jackson",
+    "at": [-83.39, 37.55],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Jacksonville": {
+    "name": "Jacksonville",
+    "at": [-81.65, 30.32],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Kentwood": {
+    "name": "Kentwood",
+    "at": [-90.51, 30.94],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Lake Charles": {
+    "name": "Lake Charles",
+    "at": [-93.21, 30.21],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Lawrenceville": {
+    "name": "Lawrenceville",
+    "at": [-83.99, 33.95],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Leighton": {
+    "name": "Leighton",
+    "at": [-87.53, 34.7],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Lindale": {
+    "name": "Lindale",
+    "at": [-95.41, 32.51],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Lithia Springs": {
+    "name": "Lithia Springs",
+    "at": [-84.66, 33.8],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Louisville": {
+    "name": "Louisville",
+    "at": [-85.75, 38.26],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Marshville": {
+    "name": "Marshville",
+    "at": [-80.37, 34.99],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "McAlester": {
+    "name": "McAlester",
+    "at": [-95.77, 34.93],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "McClure": {
+    "name": "McClure",
+    "at": [-82.38, 37.1],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Newnan": {
+    "name": "Newnan",
+    "at": [-84.79, 33.38],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Nutbush": {
+    "name": "Nutbush",
+    "at": [-89.41, 35.7],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Oklahoma City": {
+    "name": "Oklahoma City",
+    "at": [-97.54, 35.48],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Oologah": {
+    "name": "Oologah",
+    "at": [-95.71, 36.44],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Orlando": {
+    "name": "Orlando",
+    "at": [-81.39, 28.53],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Paintsville": {
+    "name": "Paintsville",
+    "at": [-82.81, 37.81],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Pompano Beach": {
+    "name": "Pompano Beach",
+    "at": [-80.13, 26.23],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Prattville": {
+    "name": "Prattville",
+    "at": [-86.45, 32.46],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Ruston": {
+    "name": "Ruston",
+    "at": [-92.64, 32.53],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "San Antonio": {
+    "name": "San Antonio",
+    "at": [-98.49, 29.43],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Severn": {
+    "name": "Severn",
+    "at": [-76.69, 39.13],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Slab Fork": {
+    "name": "Slab Fork",
+    "at": [-81.33, 37.69],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Sledge": {
+    "name": "Sledge",
+    "at": [-90.22, 34.43],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Sneedville": {
+    "name": "Sneedville",
+    "at": [-83.21, 36.53],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Staffordsville": {
+    "name": "Staffordsville",
+    "at": [-82.84, 37.83],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Stone Mountain": {
+    "name": "Stone Mountain",
+    "at": [-84.17, 33.81],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Tampa": {
+    "name": "Tampa",
+    "at": [-82.46, 27.95],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Tulsa": {
+    "name": "Tulsa",
+    "at": [-95.94, 36.13],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Tuskegee": {
+    "name": "Tuskegee",
+    "at": [-85.71, 32.43],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Wink": {
+    "name": "Wink",
+    "at": [-103.16, 31.75],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Akron": {
+    "name": "Akron",
+    "at": [-81.52, 41.07],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Champaign": {
+    "name": "Champaign",
+    "at": [-88.24, 40.12],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Cincinnati": {
+    "name": "Cincinnati",
+    "at": [-84.51, 39.1],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Cleveland": {
+    "name": "Cleveland",
+    "at": [-81.69, 41.5],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Columbus": {
+    "name": "Columbus",
+    "at": [-83.0, 39.96],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Dayton": {
+    "name": "Dayton",
+    "at": [-84.2, 39.77],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Des Moines": {
+    "name": "Des Moines",
+    "at": [-93.62, 41.59],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Eau Claire": {
+    "name": "Eau Claire",
+    "at": [-91.49, 44.81],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Hamilton, Ohio": {
+    "name": "Hamilton",
+    "at": [-84.56, 39.4],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Hibbing": {
+    "name": "Hibbing",
+    "at": [-92.94, 47.42],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Indianapolis": {
+    "name": "Indianapolis",
+    "at": [-86.16, 39.77],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Kansas City, Kansas": {
+    "name": "Kansas City",
+    "at": [-94.68, 39.11],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Milwaukee": {
+    "name": "Milwaukee",
+    "at": [-87.95, 43.05],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Rockford": {
+    "name": "Rockford",
+    "at": [-89.09, 42.27],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Seymour": {
+    "name": "Seymour",
+    "at": [-85.89, 38.96],
+    "in": ["us", "midwest"],
+    "near": []
+  },
+  "Allentown": {
+    "name": "Allentown",
+    "at": [-75.48, 40.6],
+    "in": ["us"],
+    "near": []
+  },
+  "Amityville": {
+    "name": "Amityville",
+    "at": [-73.42, 40.67],
+    "in": ["us"],
+    "near": []
+  },
+  "Asbury Park": {
+    "name": "Asbury Park",
+    "at": [-74.01, 40.22],
+    "in": ["us"],
+    "near": []
+  },
+  "Aspen": {
+    "name": "Aspen",
+    "at": [-106.82, 39.19],
+    "in": ["us"],
+    "near": []
+  },
+  "Buffalo": {
+    "name": "Buffalo",
+    "at": [-78.88, 42.89],
+    "in": ["us"],
+    "near": []
+  },
+  "Chelsea": {
+    "name": "Chelsea",
+    "at": [-71.03, 42.39],
+    "in": ["us"],
+    "near": []
+  },
+  "Hicksville": {
+    "name": "Hicksville",
+    "at": [-73.52, 40.76],
+    "in": ["us"],
+    "near": []
+  },
+  "Hoboken": {
+    "name": "Hoboken",
+    "at": [-74.03, 40.74],
+    "in": ["us"],
+    "near": []
+  },
+  "Honolulu": {
+    "name": "Honolulu",
+    "at": [-157.86, 21.3],
+    "in": ["us"],
+    "near": []
+  },
+  "Jersey City": {
+    "name": "Jersey City",
+    "at": [-74.06, 40.71],
+    "in": ["us"],
+    "near": []
+  },
+  "Las Vegas": {
+    "name": "Las Vegas",
+    "at": [-115.15, 36.17],
+    "in": ["us"],
+    "near": []
+  },
+  "Lodi": {
+    "name": "Lodi",
+    "at": [-74.08, 40.88],
+    "in": ["us"],
+    "near": []
+  },
+  "Maplewood": {
+    "name": "Maplewood",
+    "at": [-74.27, 40.73],
+    "in": ["us"],
+    "near": []
+  },
+  "New Hartford": {
+    "name": "New Hartford",
+    "at": [-75.29, 43.07],
+    "in": ["us"],
+    "near": []
+  },
+  "Phoenix": {
+    "name": "Phoenix",
+    "at": [-112.07, 33.45],
+    "in": ["us"],
+    "near": []
+  },
+  "Plainfield": {
+    "name": "Plainfield",
+    "at": [-74.42, 40.62],
+    "in": ["us"],
+    "near": []
+  },
+  "Roosevelt": {
+    "name": "Roosevelt",
+    "at": [-73.59, 40.68],
+    "in": ["us"],
+    "near": []
+  },
+  "Sayreville": {
+    "name": "Sayreville",
+    "at": [-74.33, 40.46],
+    "in": ["us"],
+    "near": []
+  },
+  "South Orange": {
+    "name": "South Orange",
+    "at": [-74.26, 40.75],
+    "in": ["us"],
+    "near": []
+  },
+  "Springfield": {
+    "name": "Springfield",
+    "at": [-72.55, 42.11],
+    "in": ["us"],
+    "near": []
+  },
+  "Yonkers": {
+    "name": "Yonkers",
+    "at": [-73.86, 40.94],
+    "in": ["us"],
+    "near": []
+  },
+  "Agoura Hills": {
+    "name": "Agoura Hills",
+    "at": [-118.76, 34.15],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Anaheim": {
+    "name": "Anaheim",
+    "at": [-117.89, 33.84],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Bellingham": {
+    "name": "Bellingham",
+    "at": [-122.48, 48.75],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Burbank": {
+    "name": "Burbank",
+    "at": [-118.33, 34.18],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Downey": {
+    "name": "Downey",
+    "at": [-118.13, 33.94],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "El Cerrito": {
+    "name": "El Cerrito",
+    "at": [-122.31, 37.92],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Fullerton": {
+    "name": "Fullerton",
+    "at": [-117.93, 33.88],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Garden Grove": {
+    "name": "Garden Grove",
+    "at": [-117.96, 33.78],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Glendale": {
+    "name": "Glendale",
+    "at": [-118.25, 34.17],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Issaquah": {
+    "name": "Issaquah",
+    "at": [-122.04, 47.54],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Manhattan Beach": {
+    "name": "Manhattan Beach",
+    "at": [-118.41, 33.89],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Oakland": {
+    "name": "Oakland",
+    "at": [-122.25, 37.8],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Olympia": {
+    "name": "Olympia",
+    "at": [-122.89, 47.04],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Oxnard": {
+    "name": "Oxnard",
+    "at": [-119.18, 34.19],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Palm Desert": {
+    "name": "Palm Desert",
+    "at": [-116.37, 33.73],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Pasadena": {
+    "name": "Pasadena",
+    "at": [-118.14, 34.15],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Portland": {
+    "name": "Portland",
+    "at": [-122.68, 45.52],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "San Diego": {
+    "name": "San Diego",
+    "at": [-117.16, 32.72],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "San Jose": {
+    "name": "San Jose",
+    "at": [-121.87, 37.3],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Santa Barbara": {
+    "name": "Santa Barbara",
+    "at": [-119.71, 34.43],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "South Gate": {
+    "name": "South Gate",
+    "at": [-118.19, 33.94],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Stockton": {
+    "name": "Stockton",
+    "at": [-121.29, 37.96],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Tacoma": {
+    "name": "Tacoma",
+    "at": [-122.45, 47.25],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Temecula": {
+    "name": "Temecula",
+    "at": [-117.12, 33.5],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Vallejo": {
+    "name": "Vallejo",
+    "at": [-122.26, 38.1],
+    "in": ["us", "west"],
+    "near": []
+  },
+  "Aktobe": {
+    "name": "Aktobe",
+    "at": [57.23, 50.28],
+    "in": [],
+    "near": []
+  },
+  "Consort": {
+    "name": "Consort",
+    "at": [-110.77, 52.02],
+    "in": [],
+    "near": []
+  },
+  "Delhi": {
+    "name": "Delhi",
+    "at": [77.22, 28.67],
+    "in": [],
+    "near": []
+  },
+  "Haifa": {
+    "name": "Haifa",
+    "at": [35.0, 32.82],
+    "in": [],
+    "near": []
+  },
+  "Hanna": {
+    "name": "Hanna",
+    "at": [-111.94, 51.64],
+    "in": [],
+    "near": []
+  },
+  "Hanoi": {
+    "name": "Hanoi",
+    "at": [105.84, 21.02],
+    "in": [],
+    "near": []
+  },
+  "Jerusalem": {
+    "name": "Jerusalem",
+    "at": [35.23, 31.78],
+    "in": [],
+    "near": []
+  },
+  "Jonquière": {
+    "name": "Jonquière",
+    "at": [-71.25, 48.42],
+    "in": [],
+    "near": []
+  },
+  "Kolkata": {
+    "name": "Kolkata",
+    "at": [88.37, 22.57],
+    "in": [],
+    "near": []
+  },
+  "Lahore": {
+    "name": "Lahore",
+    "at": [74.34, 31.55],
+    "in": [],
+    "near": []
+  },
+  "Ludhiana": {
+    "name": "Ludhiana",
+    "at": [75.85, 30.91],
+    "in": [],
+    "near": []
+  },
+  "Mission": {
+    "name": "Mission",
+    "at": [-122.31, 49.13],
+    "in": [],
+    "near": []
+  },
+  "Nanaimo": {
+    "name": "Nanaimo",
+    "at": [-123.94, 49.16],
+    "in": [],
+    "near": []
+  },
+  "Niagara Falls": {
+    "name": "Niagara Falls",
+    "at": [-79.07, 43.12],
+    "in": [],
+    "near": []
+  },
+  "Oshawa": {
+    "name": "Oshawa",
+    "at": [-78.85, 43.9],
+    "in": [],
+    "near": []
+  },
+  "Ottawa": {
+    "name": "Ottawa",
+    "at": [-75.69, 45.42],
+    "in": [],
+    "near": []
+  },
+  "Samsun": {
+    "name": "Samsun",
+    "at": [36.33, 41.29],
+    "in": [],
+    "near": []
+  },
+  "Singapore": {
+    "name": "Singapore",
+    "at": [103.8, 1.3],
+    "in": [],
+    "near": []
+  },
+  "Stratford": {
+    "name": "Stratford",
+    "at": [-80.97, 43.37],
+    "in": [],
+    "near": []
+  },
+  "Swift Current": {
+    "name": "Swift Current",
+    "at": [-107.79, 50.29],
+    "in": [],
+    "near": []
+  },
+  "Vancouver": {
+    "name": "Vancouver",
+    "at": [-123.11, 49.26],
+    "in": [],
+    "near": []
+  },
+  "İzmir": {
+    "name": "İzmir",
+    "at": [27.14, 38.41],
+    "in": [],
+    "near": []
+  },
+  "Christchurch": {
+    "name": "Christchurch",
+    "at": [172.64, -43.53],
+    "in": [],
+    "near": []
+  },
+  "Algiers": {
+    "name": "Algiers",
+    "at": [3.06, 36.78],
+    "in": ["africa"],
+    "near": []
+  },
+  "Kampala": {
+    "name": "Kampala",
+    "at": [32.58, 0.31],
+    "in": ["africa"],
+    "near": []
+  },
+  "Kumasi": {
+    "name": "Kumasi",
+    "at": [-1.62, 6.7],
+    "in": ["africa"],
+    "near": []
+  },
+  "Lusaka": {
+    "name": "Lusaka",
+    "at": [28.28, -15.42],
+    "in": ["africa"],
+    "near": []
+  },
+  "Minta": {
+    "name": "Minta",
+    "at": [12.83, 4.56],
+    "in": ["africa"],
+    "near": []
+  },
+  "Mogadishu": {
+    "name": "Mogadishu",
+    "at": [45.34, 2.04],
+    "in": ["africa"],
+    "near": []
+  },
+  "Mombasa": {
+    "name": "Mombasa",
+    "at": [39.67, -4.05],
+    "in": ["africa"],
+    "near": []
+  },
+  "Odienné": {
+    "name": "Odienné",
+    "at": [-7.57, 9.5],
+    "in": ["africa"],
+    "near": []
+  },
+  "Praia": {
+    "name": "Praia",
+    "at": [-23.51, 14.92],
+    "in": ["africa"],
+    "near": []
+  },
+  "Pretoria": {
+    "name": "Pretoria",
+    "at": [28.19, -25.75],
+    "in": ["africa"],
+    "near": []
+  },
+  "Rabat": {
+    "name": "Rabat",
+    "at": [-6.84, 34.02],
+    "in": ["africa"],
+    "near": []
+  },
+  "Saïda": {
+    "name": "Saïda",
+    "at": [0.15, 34.83],
+    "in": ["africa"],
+    "near": []
+  },
+  "Apodaca": {
+    "name": "Apodaca",
+    "at": [-100.19, 25.78],
+    "in": ["latin"],
+    "near": []
+  },
+  "Cali": {
+    "name": "Cali",
+    "at": [-76.52, 3.44],
+    "in": ["latin"],
+    "near": []
+  },
+  "Concepción": {
+    "name": "Concepción",
+    "at": [-73.05, -36.83],
+    "in": ["latin"],
+    "near": []
+  },
+  "Goiânia": {
+    "name": "Goiânia",
+    "at": [-49.26, -16.68],
+    "in": ["latin"],
+    "near": []
+  },
+  "Jocotenango": {
+    "name": "Jocotenango",
+    "at": [-90.74, 14.59],
+    "in": ["latin"],
+    "near": []
+  },
+  "Maceió": {
+    "name": "Maceió",
+    "at": [-35.73, -9.67],
+    "in": ["latin"],
+    "near": []
+  },
+  "Monterrey": {
+    "name": "Monterrey",
+    "at": [-100.32, 25.68],
+    "in": ["latin"],
+    "near": []
+  },
+  "Mundo Novo": {
+    "name": "Mundo Novo",
+    "at": [-54.27, -23.94],
+    "in": ["latin"],
+    "near": []
+  },
+  "Mérida": {
+    "name": "Mérida",
+    "at": [-89.62, 20.97],
+    "in": ["latin"],
+    "near": []
+  },
+  "Oaxaca": {
+    "name": "Oaxaca",
+    "at": [-96.73, 17.06],
+    "in": ["latin"],
+    "near": []
+  },
+  "Ramos Mejía": {
+    "name": "Ramos Mejía",
+    "at": [-58.57, -34.65],
+    "in": ["latin"],
+    "near": []
+  },
+  "Rosario": {
+    "name": "Rosario",
+    "at": [-60.64, -32.96],
+    "in": ["latin"],
+    "near": []
+  },
+  "Santa Catarina": {
+    "name": "Santa Catarina",
+    "at": [-100.46, 25.67],
+    "in": ["latin"],
+    "near": []
+  },
+  "Tecate": {
+    "name": "Tecate",
+    "at": [-116.63, 32.57],
+    "in": ["latin"],
+    "near": []
+  },
+  "Tijuana": {
+    "name": "Tijuana",
+    "at": [-117.04, 32.54],
+    "in": ["latin"],
+    "near": []
+  },
+  "Viña del Mar": {
+    "name": "Viña del Mar",
+    "at": [-71.55, -33.02],
+    "in": ["latin"],
+    "near": []
+  },
+  "Carolina": {
+    "name": "Carolina",
+    "at": [-65.97, 18.39],
+    "in": ["carib", "latin"],
+    "near": []
+  },
+  "Santiago de Cuba": {
+    "name": "Santiago de Cuba",
+    "at": [-75.83, 20.02],
+    "in": ["carib", "latin"],
+    "near": []
+  },
+  "Saint Thomas": {
+    "name": "Saint Thomas, Jamaica",
+    "at": [-76.41, 17.88],
+    "in": ["carib"],
+    "near": []
+  },
+  "Santa Cruz": {
+    "name": "Santa Cruz",
+    "at": [-77.7, 18.05],
+    "in": ["carib"],
+    "near": []
+  },
+  "Chengdu": {
+    "name": "Chengdu",
+    "at": [104.06, 30.66],
+    "in": ["asia"],
+    "near": []
+  },
+  "Fukuoka": {
+    "name": "Fukuoka",
+    "at": [130.4, 33.59],
+    "in": ["asia"],
+    "near": []
+  },
+  "Naha": {
+    "name": "Naha",
+    "at": [127.68, 26.21],
+    "in": ["asia"],
+    "near": []
+  },
+  "Tateyama": {
+    "name": "Tateyama",
+    "at": [139.87, 35.0],
+    "in": ["asia"],
+    "near": []
+  },
+  "Tokushima": {
+    "name": "Tokushima",
+    "at": [134.55, 34.07],
+    "in": ["asia"],
+    "near": []
+  },
+  "Utsunomiya": {
+    "name": "Utsunomiya",
+    "at": [139.88, 36.56],
+    "in": ["asia"],
+    "near": []
+  },
+  "Yokohama": {
+    "name": "Yokohama",
+    "at": [139.63, 35.45],
+    "in": ["asia"],
+    "near": []
+  },
+  "Canberra": {
+    "name": "Canberra",
+    "at": [149.13, -35.29],
+    "in": ["aus"],
+    "near": []
+  },
+  "Gold Coast": {
+    "name": "Gold Coast",
+    "at": [153.4, -28.02],
+    "in": ["aus"],
+    "near": []
+  },
+  "Mount Gambier": {
+    "name": "Mount Gambier",
+    "at": [140.78, -37.83],
+    "in": ["aus"],
+    "near": []
+  },
+  "Newcastle, Australia": {
+    "name": "Newcastle",
+    "at": [151.75, -32.92],
+    "in": ["aus"],
+    "near": []
+  },
+  "Karasjok": {
+    "name": "Karasjok",
+    "at": [25.51, 69.47],
+    "in": ["europe"],
+    "near": []
+  },
+  "Os": {
+    "name": "Os",
+    "at": [5.47, 60.19],
+    "in": ["europe"],
+    "near": []
+  },
+  "Plasencia": {
+    "name": "Plasencia",
+    "at": [-6.09, 40.03],
+    "in": ["europe"],
+    "near": []
+  },
+  "Zürich": {
+    "name": "Zürich",
+    "at": [8.54, 47.37],
+    "in": ["europe"],
+    "near": []
+  },
+  "Portmore": {
+    "name": "Portmore",
+    "at": [-76.88, 17.95],
+    "in": ["carib"],
+    "near": []
+  },
+  "Caboolture": {
+    "name": "Caboolture",
+    "at": [152.95, -27.08],
+    "in": ["aus"],
+    "near": []
+  },
+  "Matanzas": {
+    "name": "Matanzas",
+    "at": [-81.58, 23.05],
+    "in": ["carib", "latin"],
+    "near": []
+  },
+  "Ortisei": {
+    "name": "Ortisei",
+    "at": [11.67, 46.57],
+    "in": ["europe"],
+    "near": []
+  },
+  "Incheon": {
+    "name": "Incheon",
+    "at": [126.71, 37.46],
+    "in": ["asia"],
     "near": []
   }
 }
