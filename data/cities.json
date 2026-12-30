@@ -386,7 +386,7 @@
   "Los Angeles": {
     "name": "Los Angeles",
     "at": [-118.244, 34.052],
-    "in": [],
+    "in": ["us", "west"],
     "near": []
   },
   "Philadelphia": {
@@ -549,6 +549,36 @@
     "name": "Matamata",
     "at": [175.68, -37.857],
     "in": [],
+    "near": []
+  },
+  "Austin": {
+    "name": "Austin",
+    "at": [-97.743, 30.267],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Lubbock": {
+    "name": "Lubbock, Texas",
+    "at": [-101.855, 33.578],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Deep Gap": {
+    "name": "Deep Gap, North Carolina",
+    "at": [-81.51, 36.24],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Nashville": {
+    "name": "Nashville",
+    "at": [-86.781, 36.162],
+    "in": ["us", "south"],
+    "near": []
+  },
+  "Bakersfield": {
+    "name": "Bakersfield",
+    "at": [-119.019, 35.373],
+    "in": ["us", "west"],
     "near": []
   }
 }

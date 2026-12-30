@@ -1,28 +1,32 @@
 // Spotify's player and the now playing bar.
-// Each artist opened gets Spotify's own player in the panel. Once one has played, it stays alive in the bar at the
-// bottom while you browse, until another artist's player starts or you close it.
+// Each artist or album opened gets Spotify's own player in the panel. Once one has played, it stays alive in the bar at the
+// bottom while you browse, until another player starts or you close it.
 import { $, esc } from './dom.js';
 import { CITIES } from './data.js';
+import { nowPlaying } from './filters.js';
+import { SPOTIFY, songFacts, spotifyPath } from './spotify.js';
 import { setPlaying, stopLiveSound } from './stars.js';
 
-const SPOTIFY = 'https://open.spotify.com';
 const PLAYER_HEIGHT = 352;
 const PLAY = 'M5 2l13 8-13 8z';
 const PAUSE = 'M4 2h4v16H4zM12 2h4v16h-4z';
 
-const kind = (artist) => (artist.composer ? 'album' : 'artist'); // a film plays its score's album
-export const spotifyUrl = (artist) => `${SPOTIFY}/${kind(artist)}/${artist.spotify}`;
-
-// A player is { artist, element, controller, uri, song, cover, position, duration, paused, seekTo, seekUntil }.
+// A player is { artist, album, element, controller, uri, song, cover, position, duration, paused, seekTo, seekUntil }.
+// album is an album's id, or null for the artist's top songs.
 // controller stays null when Spotify's script can't load and a plain player is used.
 let shown = null; // the player open in the panel
 let playing = null; // the player that has the sound, often the same one
 
 // In a published Claude page other sites' frames are blocked, so the panel shows only a link to Spotify there.
 let blocked = /claude/.test(location.hostname);
+export const playersBlocked = () => blocked;
 
-// onOpen(artist) is called when the artist in the bar is clicked.
-export function initPlayer({ onOpen }) {
+let onChange;
+
+// onOpen(artist, album) is called when the artist in the bar is clicked, and onPlayingChange when a different artist,
+// or none, has the sound.
+export function initPlayer({ onOpen, onPlayingChange }) {
+  onChange = onPlayingChange;
   document.addEventListener('securitypolicyviolation', (e) => {
     if (/frame|child/.test(e.effectiveDirective)) blocked = true;
   });
@@ -37,7 +41,7 @@ export function initPlayer({ onOpen }) {
     }),
   );
 
-  $('now').onclick = () => playing && onOpen(playing.artist);
+  $('now').onclick = () => playing && onOpen(playing.artist, playing.album);
   $('pp').onclick = togglePlay;
   $('again').onclick = startOver;
   $('next').onclick = nextSong;
@@ -63,21 +67,31 @@ function loadSpotify() {
   return spotifyApi;
 }
 
-// Show this artist's player in the panel, or none for null. A playing one moves to the bar.
-export function showPlayer(artist) {
-  if (shown && shown.artist !== artist) {
+const isFor = (player, artist, album) => player?.artist === artist && player.album === album;
+
+// Show the player for this artist or album in the panel, or none for null. A playing one moves to the bar.
+export function showPlayer(artist, album = null) {
+  if (shown && !isFor(shown, artist, album)) {
     if (shown !== playing) remove(shown);
     shown = null;
   }
   if (artist && !blocked && !shown) {
-    if (playing?.artist === artist) shown = playing;
-    else createPlayer(artist);
+    if (isFor(playing, artist, album)) shown = playing;
+    else createPlayer(artist, album);
   }
   renderBar();
 }
 
-async function createPlayer(artist) {
-  const player = { artist, element: document.createElement('div'), controller: null };
+// Start the player in the panel, now or as soon as it is ready.
+export function playShown() {
+  if (!shown || shown === playing) return;
+  if (shown.ready) shown.controller.play();
+  else shown.playWhenReady = true;
+}
+
+async function createPlayer(artist, album) {
+  const path = spotifyPath(artist, album);
+  const player = { artist, album, element: document.createElement('div'), controller: null };
   player.element.className = 'pl';
   player.element.append(document.createElement('div'));
   $('players').append(player.element);
@@ -86,12 +100,16 @@ async function createPlayer(artist) {
   const api = await loadSpotify();
   if (!player.element.isConnected) return;
   if (!api) {
-    player.element.innerHTML = `<iframe title="Spotify player for ${esc(artist.name)}" src="${SPOTIFY}/embed/${kind(artist)}/${esc(artist.spotify)}" allow="autoplay; encrypted-media; clipboard-write; fullscreen"></iframe>`;
+    player.element.innerHTML = `<iframe title="Spotify player for ${esc(artist.name)}" src="${SPOTIFY}/embed/${esc(path)}" allow="autoplay; encrypted-media; clipboard-write; fullscreen"></iframe>`;
     return;
   }
-  const options = { uri: `spotify:${kind(artist)}:${artist.spotify}`, width: '100%', height: PLAYER_HEIGHT };
+  const options = { uri: `spotify:${path.replace('/', ':')}`, width: '100%', height: PLAYER_HEIGHT };
   api.createController(player.element.firstChild, options, (controller) => {
     player.controller = controller;
+    controller.addListener('ready', () => {
+      player.ready = true;
+      if (player.playWhenReady) controller.play();
+    });
     controller.addListener('playback_started', (e) => {
       if (player.element.isConnected) hasStarted(player);
       if (e?.data?.playingURI) setSong(player, e.data.playingURI);
@@ -135,11 +153,13 @@ function remove(player) {
 }
 
 function stop() {
-  const open = playing === shown ? playing?.artist : null;
+  const open = playing === shown ? playing : null;
   remove(playing);
   setPlaying(false);
   stopLiveSound();
-  showPlayer(open); // a fresh player for the artist that is still open
+  if (open)
+    showPlayer(open.artist, open.album); // a fresh player for what is still open in the panel
+  else renderBar();
 }
 
 // ---- the now playing bar
@@ -148,8 +168,13 @@ function stop() {
 // one place at a time. Otherwise the player itself is laid over the bar.
 function renderBar() {
   $('dock').hidden = !playing;
+  const artist = playing?.artist ?? null;
+  if (nowPlaying.artist !== artist) {
+    nowPlaying.artist = artist;
+    onChange();
+  }
   if (!playing) return;
-  const { artist, element, controller, song, cover } = playing;
+  const { element, controller, song, cover } = playing;
   const inBar = playing !== shown;
   $('mini').style.visibility = inBar ? 'hidden' : '';
   $('keys').hidden = $('seek').hidden = !controller;
@@ -167,20 +192,16 @@ function renderBar() {
   }
 }
 
-const songFacts = {};
 async function setSong(player, uri) {
   if (player.uri === uri) return;
   player.uri = uri;
   player.song = '';
   player.cover = '';
   renderBar();
-  songFacts[uri] ??= fetch(`${SPOTIFY}/oembed?url=${encodeURIComponent(uri)}`)
-    .then((response) => (response.ok ? response.json() : {}))
-    .catch(() => ({}));
-  const facts = await songFacts[uri];
+  const { title, cover } = await songFacts(uri);
   if (player.uri !== uri) return; // the song changed meanwhile
-  player.song = facts.title || '';
-  player.cover = /^https:/.test(facts.thumbnail_url || '') ? facts.thumbnail_url : '';
+  player.song = title;
+  player.cover = cover;
   renderBar();
 }
 
@@ -189,7 +210,7 @@ async function setSong(player, uri) {
 // With nothing playing yet, this starts the player that is open in the panel.
 const togglePlay = () => (playing ?? shown)?.controller?.togglePlay();
 
-// Spotify's own restart() goes back to the first song of the list, so this goes back to the start of the song instead.
+// Spotify's own restart() goes back to the first song of the list, so this seeks to the start of the song instead.
 const startOver = () => jumpTo(0);
 
 // Spotify gives pages no command for the next song, but its player moves on by itself when a song ends.
@@ -205,10 +226,13 @@ function nextSong() {
   }, 2000);
 }
 
+// Spotify's player ignores a seek to 0, but takes -1 as the start.
+const seekPlayer = (seconds) => playing.controller.seek(seconds || -1);
+
 function jumpTo(seconds) {
   if (!playing?.controller) return;
   playing.seekTo = 0;
-  playing.controller.seek(seconds);
+  seekPlayer(seconds);
   if (playing.paused) playing.controller.resume();
 }
 
@@ -298,7 +322,7 @@ function seek(e) {
   const target = Math.min(playing.duration - 500, (e.target.value / 1000) * playing.duration);
   playing.position = playing.seekTo = target;
   playing.seekUntil = performance.now() + 2500;
-  playing.controller.seek(Math.round(target / 1000));
+  seekPlayer(Math.round(target / 1000));
   renderProgress();
 }
 
@@ -325,9 +349,9 @@ function initLogin() {
     if (!leftToLogIn) return;
     leftToLogIn = false;
     if (!shown || shown === playing) return;
-    const { artist } = shown;
+    const { artist, album } = shown;
     remove(shown);
-    showPlayer(artist);
+    showPlayer(artist, album);
   });
 }
 

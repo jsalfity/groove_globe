@@ -1,7 +1,7 @@
 // The globe: drawing, pins and name tags, and moving it by hand or by flying to a place.
 import { $, clamp, esc, reducedMotion } from './dom.js';
 import { CITIES, MAPS } from './data.js';
-import { filters, leavePlace, results } from './filters.js';
+import { filters, leavePlace, nowPlaying, results } from './filters.js';
 import { theme } from './sleeves.js';
 
 const MIN_ZOOM = 0.8;
@@ -75,6 +75,13 @@ export function resizeGlobe() {
 }
 
 export const globeIsMoving = () => moving;
+
+// Redraw the pins and tags after a different artist starts playing. A moving globe does it when it settles.
+export function refreshPins() {
+  if (moving || !width) return;
+  drawGlobe();
+  placeTags();
+}
 
 // ---- drawing
 
@@ -163,7 +170,9 @@ export function inView(artist) {
   return !!point && onStage(point);
 }
 
-const hasSelected = (pin) => !!filters.selected && pin.city === filters.selected.city;
+// The artist playing and the one that is open are always pinned and named, whatever the filters say.
+const alwaysShown = () => [...new Set([nowPlaying.artist, filters.selected])].filter(Boolean);
+const alwaysShownIn = (pin) => alwaysShown().filter((artist) => artist.city === pin.city);
 
 // One pin per city on screen, the most important first.
 function visiblePins() {
@@ -174,9 +183,8 @@ function visiblePins() {
   };
   for (const artist of results.hits) add(artist, 'hits');
   for (const { artist } of results.near) add(artist, 'near');
-  const { selected } = filters;
-  if (selected && !results.hits.includes(selected) && !results.near.some((n) => n.artist === selected))
-    add(selected, 'hits');
+  for (const artist of alwaysShown())
+    if (!results.hits.includes(artist) && !results.near.some((n) => n.artist === artist)) add(artist, 'hits');
 
   return Object.values(pins)
     .filter((pin) => {
@@ -187,7 +195,12 @@ function visiblePins() {
       pin.r = 4 + 1.6 * Math.sqrt(pin.hits.length || pin.near.length);
       return onStage(point);
     })
-    .sort((a, b) => hasSelected(b) - hasSelected(a) || b.hits.length - a.hits.length || b.near.length - a.near.length);
+    .sort(
+      (a, b) =>
+        alwaysShownIn(b).length - alwaysShownIn(a).length ||
+        b.hits.length - a.hits.length ||
+        b.near.length - a.near.length,
+    );
 }
 
 // ---- name tags
@@ -199,10 +212,14 @@ function tagChoices(pin) {
     ...pin.hits.map((artist) => ({ text: artist.name, artist })),
     ...pin.near.map((artist) => ({ text: artist.name, artist, className: 'near' })),
   ];
-  const selected = all.findIndex((tag) => tag.artist === filters.selected);
-  if (selected >= 0) {
-    all[selected].className = 'sel';
-    all.unshift(...all.splice(selected, 1));
+  const always = alwaysShownIn(pin);
+  for (const artist of [...always].reverse()) {
+    const [tag] = all.splice(
+      all.findIndex((t) => t.artist === artist),
+      1,
+    );
+    tag.className = artist === nowPlaying.artist ? 'now' : 'sel';
+    all.unshift(tag);
   }
   const first = (n) => [
     ...all.slice(0, n),
@@ -214,13 +231,14 @@ function tagChoices(pin) {
     if (all.length <= Math.max(4, view.zoom * 1.5)) choices.push(all);
     for (const n of [5, 3, 1]) if (all.length > n + 1) choices.push(first(n));
   }
-  if (hasSelected(pin) && all.length > 1) choices.push(all.length > 2 ? first(1) : all, [all[0]]);
+  if (always.length && all.length > 1)
+    choices.push(all.length > always.length + 1 ? first(always.length) : all, all.slice(0, always.length));
   // Last, the city's name and count, which stands in for its first artist.
   const several = all.length > 1;
   choices.push([
     {
       text: several ? `${name} ${all.length}` : all[0].text,
-      className: pin.hits.length ? 'city' : 'near',
+      className: (!several && all[0].className) || (pin.hits.length ? 'city' : 'near'),
       city: several ? pin.city : null,
       artist: all[0].artist,
     },
@@ -236,7 +254,7 @@ function placeTags() {
   boxes.push([0, height - 170, 70, height]); // the zoom buttons
   const placed = [];
   measure.font = TAG_FONT;
-  const tagWidth = (tag) => Math.ceil(measure.measureText(tag.text).width) + 18;
+  const tagWidth = (tag) => Math.ceil(measure.measureText(tag.text).width) + (tag.className === 'now' ? 36 : 18); // room for the note
 
   const isFree = ([left, top, right, bottom], pinIndex, overPins) =>
     left > 4 &&
@@ -283,10 +301,18 @@ function placeTags() {
 
   pins.forEach((pin, i) => {
     tagChoices(pin).some((list) => tryToPlace(list, i));
-    // Name the open artist even on top of other pins, unless a tag already stands for them.
-    const { selected } = filters;
-    if (hasSelected(pin) && !placed.some((tag) => tag.artist === selected))
-      tryToPlace([{ text: selected.name, artist: selected, className: 'sel' }], i, true);
+    // Name these even on top of other pins.
+    const missing = alwaysShownIn(pin).filter((artist) => !placed.some((tag) => tag.artist === artist && !tag.city));
+    if (missing.length)
+      tryToPlace(
+        missing.map((artist) => ({
+          text: artist.name,
+          artist,
+          className: artist === nowPlaying.artist ? 'now' : 'sel',
+        })),
+        i,
+        true,
+      );
   });
 
   tags.innerHTML = placed

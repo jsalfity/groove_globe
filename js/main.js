@@ -3,8 +3,8 @@ import { $ } from './dom.js';
 import { CITIES, PLACES, loadData } from './data.js';
 import { filters, runFilters } from './filters.js';
 import { initDecades, renderDecades } from './decades.js';
-import { drawGlobe, flyTo, globeIsMoving, initGlobe, resizeGlobe, settle, view } from './globe.js';
-import { initPanel, renderPanel, scrollPanelToTop } from './panel.js';
+import { drawGlobe, flyTo, globeIsMoving, initGlobe, refreshPins, resizeGlobe, settle, view } from './globe.js';
+import { initPanel, renderPanel, scrollPanelToTop, setPanelView } from './panel.js';
 import { initPlayer } from './player.js';
 import { initSleeves, wearGenre } from './sleeves.js';
 import { initStars, refreshStars } from './stars.js';
@@ -20,7 +20,8 @@ function choose(changes) {
   else settle();
 }
 
-function openArtist(artist) {
+function openArtist(artist, album = null) {
+  setPanelView(album);
   filters.selected = artist;
   renderPanel();
   scrollPanelToTop();
@@ -37,10 +38,10 @@ async function start() {
   await loadData();
   initSleeves((genre) => choose({ genre }));
   initDecades((from, to) => choose({ from, to }));
-  initPanel({ onOpen: openArtist, onBack: closeArtist });
-  initPlayer({ onOpen: openArtist });
+  initPanel({ onOpen: (artist) => openArtist(artist), onBack: closeArtist });
+  initPlayer({ onOpen: openArtist, onPlayingChange: refreshPins });
   initGlobe({
-    onArtist: openArtist,
+    onArtist: (artist) => openArtist(artist),
     onSettled: () => {
       if (!filters.selected) renderPanel();
     },

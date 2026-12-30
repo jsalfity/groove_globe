@@ -1,11 +1,15 @@
 // The panel beside the globe: the list of artists, or the one that is open.
-import { $, esc } from './dom.js';
-import { ARTISTS, CITIES, PLACES } from './data.js';
+import { $, esc, reducedMotion } from './dom.js';
+import { ALBUMS, ARTISTS, CITIES, PLACES } from './data.js';
 import { DECADES, allDecades, decadeName, filters, results } from './filters.js';
 import { inView, view } from './globe.js';
-import { showPlayer, spotifyUrl } from './player.js';
+import { renderAlbums } from './albums.js';
+import { playShown, playersBlocked, showPlayer } from './player.js';
+import { SPOTIFY, spotifyPath } from './spotify.js';
 
 const panel = $('side');
+let tab = 'songs'; // or 'albums'
+let openAlbum = null; // the id of the album chosen on the Albums tab
 let lastList = '';
 let onClose;
 
@@ -14,6 +18,8 @@ export function initPanel({ onOpen, onBack }) {
   panel.addEventListener('click', (e) => {
     const row = e.target.closest('[data-i]');
     if (row) onOpen(ARTISTS[row.dataset.i]);
+    const album = e.target.closest('[data-album]');
+    if (album) clickAlbum(e, album.dataset.album);
   });
 }
 
@@ -21,6 +27,12 @@ export function renderPanel() {
   panel.classList.toggle('open', !!filters.selected);
   if (filters.selected) renderArtist(filters.selected);
   else renderList();
+}
+
+// Choose what the panel shows when an artist opens: their top songs, or one of their albums.
+export function setPanelView(album = null) {
+  tab = album ? 'albums' : 'songs';
+  openAlbum = album;
 }
 
 export const scrollPanelToTop = () => {
@@ -33,13 +45,51 @@ function renderArtist(artist) {
   const about = artist.composer
     ? `Score by ${artist.composer}, ${artist.year}. ${artist.where}.`
     : `${CITIES[artist.city].name}. ${artist.genres.join(', ')}. ${artist.decades.map(decadeName).join(', ')}.`;
+  const albums = ALBUMS[artist.name] ?? [];
+  const onAlbums = tab === 'albums' && albums.length > 0;
   $('info').innerHTML = `<button class="back" type="button" id="back">Back to the list</button>
     <h2>${esc(artist.name)}</h2>
-    <p>${esc(about)}</p>`;
-  $('more').innerHTML =
-    `<a class="go" href="${esc(spotifyUrl(artist))}" target="_blank" rel="noopener">Open ${esc(artist.name)} in Spotify</a>`;
+    <p>${esc(about)}</p>
+    ${
+      albums.length
+        ? `<div class="tabs" role="tablist">
+      <button type="button" role="tab" id="tab-songs" aria-selected="${!onAlbums}">Top songs</button>
+      <button type="button" role="tab" id="tab-albums" aria-selected="${onAlbums}">Albums (${albums.length})</button></div>`
+        : ''
+    }`;
+  if (onAlbums) renderAlbums(albums, openAlbum);
+  else $('more').innerHTML = '';
+  const url = `${SPOTIFY}/${spotifyPath(artist)}${onAlbums ? '/discography/all' : ''}`;
+  const label = onAlbums ? 'See every release on Spotify' : `Open ${artist.name} in Spotify`;
+  $('more').insertAdjacentHTML(
+    'beforeend',
+    `<a class="go" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`,
+  );
   $('back').onclick = onClose;
-  showPlayer(artist);
+  if (albums.length) {
+    $('tab-songs').onclick = () => switchTab('songs');
+    $('tab-albums').onclick = () => switchTab('albums');
+  }
+  // Until an album is chosen, the Albums tab shows only the covers.
+  if (onAlbums) showPlayer(openAlbum && artist, openAlbum);
+  else showPlayer(artist);
+}
+
+function switchTab(name) {
+  tab = name;
+  renderPanel();
+  scrollPanelToTop();
+  $(`tab-${name}`).focus({ preventScroll: true });
+}
+
+// An album opens in its own Spotify player and starts. Whatever was playing keeps going until it does.
+function clickAlbum(e, album) {
+  if (playersBlocked() || e.metaKey || e.ctrlKey || e.shiftKey) return; // follow the link to Spotify instead
+  e.preventDefault();
+  openAlbum = album;
+  renderPanel();
+  panel.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
+  playShown();
 }
 
 // ---- the list

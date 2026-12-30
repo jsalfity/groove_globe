@@ -223,6 +223,76 @@ h1 {
 .go:hover {
   text-decoration: underline;
 }
+.tabs {
+  display: flex;
+  margin-top: 14px;
+  border-bottom: 1.5px solid var(--line);
+}
+.tabs button {
+  min-height: 44px;
+  margin-bottom: -1.5px;
+  padding: 0 14px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  color: #c3c7d2;
+  font-weight: 650;
+  cursor: pointer;
+}
+.tabs button:hover {
+  color: var(--fg);
+}
+.tabs [aria-selected='true'] {
+  border-color: var(--acc);
+  color: var(--fg);
+  font-weight: 800;
+}
+.albums {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 12px;
+  margin-top: 16px;
+}
+.albums a {
+  color: inherit;
+  font-size: 14px;
+  line-height: 1.25;
+  font-weight: 650;
+  text-decoration: none;
+}
+.albums a:hover b {
+  text-decoration: underline;
+}
+.albums i {
+  display: block;
+  aspect-ratio: 1;
+  margin-bottom: 6px;
+  overflow: hidden;
+  background: #232938;
+}
+.albums img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.albums b {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-weight: inherit;
+}
+.albums span {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #c3c7d2;
+}
+.albums [aria-current='true'] i {
+  outline: 3px solid var(--pin);
+  outline-offset: 2px;
+}
 /* record sleeves */
 #crate {
   --s: clamp(70px, 5.9vw, 84px);
@@ -359,6 +429,33 @@ main {
   background: #fff;
   outline: 3px solid var(--pin);
   z-index: 1;
+}
+/* the artist you hear is always on the globe, bobbing while the song plays */
+#tags button.now {
+  z-index: 2;
+  background: var(--acc);
+  color: var(--ink);
+  font-weight: 800;
+  box-shadow: 0 0 0 3px var(--pin);
+}
+#tags button.now::before {
+  content: '♪ ';
+}
+#now b {
+  display: inline-block;
+}
+.playing #tags button.now,
+.playing #now b {
+  animation: bob 0.9s ease-in-out infinite;
+}
+@keyframes bob {
+  0%,
+  100% {
+    translate: 0 1px;
+  }
+  50% {
+    translate: 0 -5px;
+  }
 }
 #tags button:hover {
   outline: 2px solid #fff;
@@ -766,6 +863,12 @@ small {
     margin-left: 8px;
   }
 }
+@media (max-width: 480px) {
+  /* the icon alone, so the artist's name keeps its room */
+  #live span {
+    display: none;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   aside,
   #tags,
@@ -774,7 +877,9 @@ small {
     transition: none !important;
   }
   .sl i,
-  .grip {
+  .grip,
+  #tags button,
+  #now b {
     animation: none !important;
   }
 }

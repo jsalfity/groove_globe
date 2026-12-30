@@ -420,6 +420,83 @@
     "spotify": "1FClsNYBUoNFtGgzeG74dW"
   },
   {
+    "name": "Willie Nelson",
+    "city": "Austin",
+    "genres": ["Country"],
+    "decades": ["60", "70", "80"],
+    "spotify": "5W5bDNCqJ1jbCgTxDD0Cb3"
+  },
+  {
+    "name": "Rattlesnake Milk",
+    "city": "Lubbock",
+    "genres": ["Country"],
+    "decades": ["10", "20"],
+    "spotify": "5ZTPO2c4BmAwr7Swe0qRQc"
+  },
+  {
+    "name": "Orville Peck",
+    "city": "Los Angeles",
+    "genres": ["Country"],
+    "decades": ["10", "20"],
+    "spotify": "46auOkH1pk28rWrSoUNhLo"
+  },
+  {
+    "name": "Doc Watson",
+    "city": "Deep Gap",
+    "genres": ["Country"],
+    "decades": ["60", "70"],
+    "spotify": "01N1aZStXA4yGvkz4vRXtJ"
+  },
+  {
+    "name": "Johnny Cash",
+    "city": "Memphis",
+    "genres": ["Country"],
+    "decades": ["50", "60", "90", "00"],
+    "spotify": "6kACVPfCOnqzgfEF5ryl0x"
+  },
+  {
+    "name": "Patsy Cline",
+    "city": "Nashville",
+    "genres": ["Country"],
+    "decades": ["50", "60"],
+    "spotify": "7dNsHhGeGU5MV01r06O8gK"
+  },
+  {
+    "name": "Loretta Lynn",
+    "city": "Nashville",
+    "genres": ["Country"],
+    "decades": ["60", "70"],
+    "spotify": "1FE0rls8gfQT3laAeRYNgl"
+  },
+  {
+    "name": "Waylon Jennings",
+    "city": "Nashville",
+    "genres": ["Country"],
+    "decades": ["70", "80"],
+    "spotify": "7wCjDgV6nqBsHguQXPAaIM"
+  },
+  {
+    "name": "Kacey Musgraves",
+    "city": "Nashville",
+    "genres": ["Country"],
+    "decades": ["10", "20"],
+    "spotify": "70kkdajctXSbqSMJbQO424"
+  },
+  {
+    "name": "Merle Haggard",
+    "city": "Bakersfield",
+    "genres": ["Country"],
+    "decades": ["60", "70", "80"],
+    "spotify": "2ptmyXoL7poH6Zq62h1QT9"
+  },
+  {
+    "name": "Townes Van Zandt",
+    "city": "Houston",
+    "genres": ["Country"],
+    "decades": ["60", "70"],
+    "spotify": "3ZWab2LEVkNKiBPIClTwof"
+  },
+  {
     "name": "Nelly",
     "city": "St. Louis",
     "genres": ["Hip hop"],

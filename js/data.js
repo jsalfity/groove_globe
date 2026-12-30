@@ -1,6 +1,7 @@
 // Loads everything in data/. The exports are empty until loadData() has finished.
 
 export let ARTISTS = []; // artists, then film scores in the same shape
+export let ALBUMS = {}; // each artist's albums, by the artist's name
 export let CITIES = {};
 export let PLACES = {};
 export let MAPS = {};
@@ -19,9 +20,10 @@ const filmAsPin = (film) => ({
 });
 
 export async function loadData() {
-  const [artists, films, cities, places, land, countries, states] = await Promise.all(
+  const [artists, albums, films, cities, places, land, countries, states] = await Promise.all(
     [
       'artists.json',
+      'albums.json',
       'films.json',
       'cities.json',
       'places.json',
@@ -31,6 +33,7 @@ export async function loadData() {
     ].map(getJson),
   );
   ARTISTS = [...artists, ...films.map(filmAsPin)];
+  ALBUMS = albums;
   CITIES = cities;
   PLACES = places;
   MAPS = { land, countries, states };
