@@ -12,7 +12,6 @@ const read = (name) => {
   }
 };
 const artists = read('artists.json');
-const albums = read('albums.json');
 const films = read('films.json');
 const scenes = read('scenes.json');
 const cities = read('cities.json');
@@ -62,19 +61,6 @@ for (const artist of artists) {
       }),
       'years and decades have no year in common',
     );
-}
-for (const [name, list] of Object.entries(albums)) {
-  const need = (ok, message) => ok || problems.push(`albums.json, ${name}: ${message}`);
-  need(
-    artists.some((artist) => artist.name === name),
-    'is not in artists.json',
-  );
-  for (const { title, year, spotify } of list) {
-    need(isText(title), 'every album needs a title');
-    need(year === undefined || Number.isInteger(year), `year of "${title}" should be a number`);
-    need(isSpotifyId(spotify), `spotify of "${title}" should be the 22 characters after /album/ in the Spotify link`);
-  }
-  need(new Set(list.map((a) => a.spotify)).size === list.length, 'the same album is listed twice');
 }
 for (const { id, genre, name, about } of scenes) {
   const need = (ok, message) =>

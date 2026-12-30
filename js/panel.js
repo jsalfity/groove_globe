@@ -1,10 +1,9 @@
 // The panel beside the globe: the list of artists, or the one that is open.
 import { $, esc, reducedMotion } from './dom.js';
-import { ALBUMS, ARTISTS, CITIES, PLACES } from './data.js';
+import { ARTISTS, CITIES, PLACES } from './data.js';
 import { allYears, decadeName, filters, results, spanName } from './filters.js';
 import { inView, view } from './globe.js';
-import { renderAlbums } from './albums.js';
-import { findAlbums } from './musicbrainz.js';
+import { albumsOf, forgetLookup, lookUpAlbums, renderAlbums } from './albums.js';
 import { playShown, playersBlocked, showPlayer } from './player.js';
 import { sceneById } from './scenes.js';
 import { SPOTIFY, spotifyPath } from './spotify.js';
@@ -13,7 +12,6 @@ const panel = $('side');
 let tab = 'songs'; // or 'albums'
 let openAlbum = null; // the id of the album chosen on the Albums tab
 let lastList = '';
-const lookups = {}; // albums being found for artists who aren't in ALBUMS: { albums, state }, by the artist's name
 let onClose;
 
 export function initPanel({ onOpen, onBack }) {
@@ -55,11 +53,13 @@ function renderArtist(artist) {
   const about = artist.composer
     ? `Score by ${artist.composer}, ${artist.year}. ${artist.where}.`
     : `${CITIES[artist.city].name}. ${artist.genres.join(', ')}. ${activeIn(artist)}.`;
-  // An empty list means a lookup found nothing. A missing one hasn't been looked up yet.
-  const known = ALBUMS[artist.name];
-  const albums = known ?? lookups[artist.name]?.albums ?? [];
-  const hasTab = !artist.composer && (!known || known.length > 0);
+  const hasTab = !artist.composer;
   const onAlbums = tab === 'albums' && hasTab;
+  if (onAlbums)
+    lookUpAlbums(artist, () => {
+      if (filters.selected === artist && tab === 'albums') renderPanel();
+    });
+  const lookup = albumsOf(artist);
   $('info').innerHTML = `<button class="back" type="button" id="back">Back to the list</button>
     <h2>${esc(artist.name)}</h2>
     <p>${esc(about)}</p>
@@ -67,13 +67,17 @@ function renderArtist(artist) {
       hasTab
         ? `<div class="tabs" role="tablist">
       <button type="button" role="tab" id="tab-songs" aria-selected="${!onAlbums}">Top songs</button>
-      <button type="button" role="tab" id="tab-albums" aria-selected="${onAlbums}">Albums${known ? ` (${known.length})` : ''}</button></div>`
+      <button type="button" role="tab" id="tab-albums" aria-selected="${onAlbums}">Albums${lookup?.state === 'done' ? ` (${lookup.albums.length})` : ''}</button></div>`
         : ''
     }`;
-  if (onAlbums && !known) lookUpAlbums(artist);
   if (onAlbums) {
-    renderAlbums(albums, openAlbum);
-    if (!known) $('more').insertAdjacentHTML('afterbegin', `<p role="status">${lookupNote(artist)}</p>`);
+    renderAlbums(lookup.albums, openAlbum);
+    $('more').insertAdjacentHTML('afterbegin', albumsNote(lookup));
+    if ($('again-albums'))
+      $('again-albums').onclick = () => {
+        forgetLookup(artist);
+        renderPanel();
+      };
   } else $('more').innerHTML = '';
   const url = `${SPOTIFY}/${spotifyPath(artist)}${onAlbums ? '/discography/all' : ''}`;
   const label = onAlbums ? 'See every release on Spotify' : `Open ${artist.name} in Spotify`;
@@ -91,45 +95,20 @@ function renderArtist(artist) {
   else showPlayer(artist);
 }
 
-// Find albums for an artist who isn't in data/albums.json, showing them as they come in.
-function lookUpAlbums(artist) {
-  const { name, spotify } = artist;
-  if (lookups[name]) return;
-  const lookup = (lookups[name] = { albums: [], state: 'looking' });
-  const update = () => {
-    if (filters.selected === artist && tab === 'albums') renderPanel();
-  };
-  findAlbums(spotify, {
-    onProgress: (albums) => {
-      const isNew = albums.length > lookup.albums.length;
-      lookup.albums = albums;
-      if (isNew) update();
-    },
-  }).then(
-    (albums) => {
-      lookup.albums = albums;
-      lookup.state = 'done';
-      if (albums.length) ALBUMS[name] = albums;
-      update();
-    },
-    () => {
-      lookup.state = 'busy';
-      update();
-    },
-  );
+function albumsNote({ albums, state }) {
+  if (state === 'looking')
+    return `<p role="status" class="looking">Looking up ${albums.length ? 'more ' : ''}albums</p>`;
+  if (state === 'slow')
+    return '<p role="status" class="looking">The album database is busy. Still trying, or use the Spotify link below</p>';
+  if (state === 'busy')
+    return `<p role="status">The album database is too busy right now, so ${albums.length ? 'some albums are missing' : 'there are no albums to show'}. The Spotify link below has them all.
+      <button type="button" class="back" id="again-albums">Try again</button></p>`;
+  return albums.length
+    ? ''
+    : '<p role="status">No albums found in the open music data. The Spotify link below has them all.</p>';
 }
 
-const lookupNote = (artist) =>
-  ({
-    looking: 'Looking up albums…',
-    busy: 'The album list is too busy to answer right now. Try this tab again in a minute.',
-    done: 'No albums found in the open music data. The link below has them all.',
-  })[lookups[artist.name].state];
-
 function switchTab(name) {
-  const lookup = lookups[filters.selected.name];
-  if (name === 'albums' && lookup?.state === 'busy') delete lookups[filters.selected.name]; // try again
-
   tab = name;
   renderPanel();
   scrollPanelToTop();
@@ -154,12 +133,12 @@ const isLocal = () => filters.place === 'world' && view.zoom > 1.3;
 function heading() {
   const scene = sceneById(filters.scene);
   const what = scene ? scene.name : filters.genre === 'Soundtracks' ? 'Film music' : filters.genre || 'Music';
-  let where = `from ${PLACES[filters.place].from}`;
-  if (isLocal()) where = 'around here';
-  else if (filters.place === 'world') where = 'around the world';
+  let where = ` from ${PLACES[filters.place].from}`;
+  if (isLocal()) where = ' around here';
+  else if (filters.place === 'world') where = scene ? '' : ' around the world';
   let when = '';
   if (!allYears()) when = filters.from === filters.to ? ` in ${spanName()}` : `, ${spanName()}`;
-  return `${what} ${where}${when}`;
+  return `${what}${where}${when}`;
 }
 
 function countOf(artists) {

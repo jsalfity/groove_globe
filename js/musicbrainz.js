@@ -1,10 +1,9 @@
-// Finds an artist's albums in MusicBrainz's open data. The page and scripts/find-albums.mjs both use it.
+// Finds an artist's albums in MusicBrainz's open data, while the page runs.
 const API = 'https://musicbrainz.org/ws/2';
 const PAGE = 100;
-const TRIES = 10;
+const TRIES = 8;
 const KINDS = ['Live', 'Compilation', 'Remix', 'Soundtrack']; // worth a label on the page
 const SKIP = ['Interview', 'Spokenword', 'Audiobook', 'Audio drama', 'DJ-mix', 'Mixtape/Street'];
-const ORDER = [undefined, 'EP', 'Soundtrack', 'Live', 'Remix', 'Compilation']; // studio albums first
 
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -16,13 +15,16 @@ const nextTurn = () => {
   return mine;
 };
 
-async function ask(path, options) {
+async function ask(path, { signal, onBusy }) {
   for (let tries = 0; tries < TRIES; tries++) {
     if (tries) await wait(tries * 700);
     await nextTurn();
-    const response = await fetch(`${API}/${path}&fmt=json`, options).catch(() => null);
+    signal?.throwIfAborted();
+    const response = await fetch(`${API}/${path}&fmt=json`, { signal }).catch(() => null);
     if (response?.ok) return response.json();
     if (response?.status === 404) return null;
+    signal?.throwIfAborted();
+    onBusy?.();
   }
   throw new Error('MusicBrainz is too busy');
 }
@@ -31,16 +33,13 @@ const spotifyAlbum = (release) =>
   (release.relations ?? []).map((r) => r.url?.resource.match(/open\.spotify\.com\/album\/(\w{22})/)?.[1]).find(Boolean);
 
 // Resolves to the albums of the artist with this Spotify id. onProgress gets those found so far after each page of
-// results, since a long career takes several. options are passed on to fetch.
-export async function findAlbums(spotify, { onProgress, options } = {}) {
+// results, since a long career takes several, and onBusy is called when MusicBrainz doesn't answer and is asked again.
+export async function findInMusicBrainz(spotify, { onProgress, onBusy, signal } = {}) {
+  const options = { onBusy, signal };
   const found = await ask(`url?resource=https://open.spotify.com/artist/${spotify}&inc=artist-rels`, options);
   const id = found?.relations.find((r) => r.artist)?.artist.id;
   if (!id) return [];
   const albums = new Map(); // by release group, so each album appears once however often it was reissued
-  const sorted = () =>
-    [...albums.values()].sort(
-      (a, b) => ORDER.indexOf(a.kind) - ORDER.indexOf(b.kind) || (a.year ?? 9999) - (b.year ?? 9999),
-    );
   for (let offset = 0, total = 1; offset < total; offset += PAGE) {
     const query = `artist=${id}&inc=url-rels+release-groups&type=album|ep&status=official&limit=${PAGE}&offset=${offset}`;
     const page = await ask(`release?${query}`, options);
@@ -55,7 +54,7 @@ export async function findAlbums(spotify, { onProgress, options } = {}) {
       const kind = KINDS.find((k) => types.includes(k)) ?? (group['primary-type'] === 'EP' ? 'EP' : undefined);
       albums.set(group.id, { title: group.title, year, kind, spotify: album });
     }
-    onProgress?.(sorted());
+    onProgress?.([...albums.values()]);
   }
-  return sorted();
+  return [...albums.values()];
 }

@@ -434,6 +434,26 @@ h1 {
   font-weight: 500;
   opacity: 0.75;
 }
+/* three dots that take turns while albums are looked up */
+.looking::after {
+  content: '…';
+  display: inline-block;
+  width: 1.2em;
+  overflow: hidden;
+  vertical-align: bottom;
+  animation: dots 1.2s steps(4, jump-none) infinite;
+}
+@keyframes dots {
+  from {
+    width: 0;
+  }
+}
+#more [role='status'] {
+  text-wrap: pretty;
+}
+#again-albums {
+  display: block;
+}
 aside .about {
   margin: 8px 0 10px;
   text-wrap: pretty;
@@ -991,6 +1011,7 @@ small {
   .sl i,
   .grip,
   #tags button,
+  .looking::after,
   #now b {
     animation: none !important;
   }

@@ -27,12 +27,12 @@ To hear full songs instead of short clips, log in to Spotify in the same browser
 | `js/scenes.js` | The row of scenes inside the chosen genre |
 | `js/years.js` | The year slider |
 | `js/panel.js` | The list and artist details beside the globe |
-| `js/albums.js` | The covers on an artist's Albums tab |
-| `js/musicbrainz.js` | Finds an artist's albums in open music data |
+| `js/albums.js` | An artist's Albums tab: finding albums and showing covers |
+| `js/musicbrainz.js`, `js/wikidata.js` | Find an artist's albums in open data |
 | `js/player.js` | Spotify's player, the now playing bar and the login button |
 | `js/spotify.js` | Links to Spotify, and song titles and covers from its oEmbed service |
 | `js/stars.js` | The stars and Live sound |
-| `data/` | Artists, their albums, films, cities and places, and the map shapes in `data/map/` |
+| `data/` | Artists, films, scenes, cities and places, and the map shapes in `data/map/` |
 | `vendor/` | Copies of the D3 and TopoJSON libraries |
 
 ## Add an artist
@@ -58,7 +58,7 @@ Add an entry to `data/artists.json`:
 
 A film score goes in `data/films.json` instead, with its composer, year, where it is set, and the id of its Spotify album.
 
-You don't need to add albums. When someone opens the Albums tab of an artist who isn't in `data/albums.json`, the page looks them up on MusicBrainz, which takes a few seconds. To save visitors that wait, run `node scripts/find-albums.mjs`, which stores them. Either way, an album that nobody has linked to Spotify there will be missing. You can add one by hand in `data/albums.json`.
+You don't need to add albums. When someone opens an artist's Albums tab, the page looks them up on Wikidata and MusicBrainz, which takes a few seconds, and their browser remembers them for a month. An album that nobody has linked to Spotify there will be missing.
 
 Then check your changes with [Node.js](https://nodejs.org), and look at the page:
 
@@ -70,8 +70,8 @@ The code is formatted with `npx prettier@3 --write .`
 
 ## Spotify's content
 
-From Spotify itself, keep only artist and album ids in `data/`. Album titles and years there come from MusicBrainz and Wikidata, which are open data. Song titles, covers and track lists come from Spotify while the page runs, because its [developer terms](https://developer.spotify.com/terms) don't allow scraping its pages or storing its content.
+From Spotify itself, keep only artist and album ids in `data/`. Song titles, covers and track lists come from Spotify while the page runs, because its [developer terms](https://developer.spotify.com/terms) don't allow scraping its pages or storing its content.
 
 ## Credits
 
-Album titles, years and links come from [MusicBrainz](https://musicbrainz.org) and [Wikidata](https://www.wikidata.org). Map shapes come from [Natural Earth](https://www.naturalearthdata.com) and the US Census Bureau, through [world-atlas](https://github.com/topojson/world-atlas) and [us-atlas](https://github.com/topojson/us-atlas). The globe is drawn with [D3](https://d3js.org) and [TopoJSON](https://github.com/topojson/topojson-client). Songs play through Spotify's own embedded player.
+Album titles, years and links, and many artist ids, come from [MusicBrainz](https://musicbrainz.org) and [Wikidata](https://www.wikidata.org). Map shapes come from [Natural Earth](https://www.naturalearthdata.com) and the US Census Bureau, through [world-atlas](https://github.com/topojson/world-atlas) and [us-atlas](https://github.com/topojson/us-atlas). The globe is drawn with [D3](https://d3js.org) and [TopoJSON](https://github.com/topojson/topojson-client). Songs play through Spotify's own embedded player.
