@@ -14,7 +14,7 @@ const PAUSE = 'M4 2h4v16H4zM12 2h4v16h-4z';
 // A player is { artist, album, element, controller, uri, song, cover, position, duration, paused, seekTo, seekUntil }.
 // album is an album's id, or null for the artist's top songs.
 // untitled is true when Spotify doesn't tell the page which song is on, see setSong().
-// controller stays null when Spotify's script can't load and a plain player is used.
+// controller is null until Spotify's script has loaded. If it can't, plain is true and a plain player is used.
 let shown = null; // the player open in the panel
 let playing = null; // the player that has the sound, often the same one
 
@@ -107,6 +107,7 @@ async function createPlayer(artist, album) {
   const api = await loadSpotify();
   if (!player.element.isConnected) return;
   if (!api) {
+    player.plain = true;
     player.element.innerHTML = `<iframe title="Spotify player for ${esc(artist.name)}" src="${SPOTIFY}/embed/${esc(path)}" allow="autoplay; encrypted-media; clipboard-write; fullscreen"></iframe>`;
     return;
   }
@@ -224,8 +225,8 @@ async function setSong(player, uri) {
 
 // ---- start over, next song and the space bar
 
-// With nothing playing yet, this starts the player that is open in the panel.
-const togglePlay = () => (playing ?? shown)?.controller?.togglePlay();
+// With nothing playing yet, this starts the player that is open in the panel, as soon as it is ready.
+const togglePlay = () => (playing ? playing.controller?.togglePlay() : playShown());
 
 // Spotify's own restart() goes back to the first song of the list, so this seeks to the start of the song instead.
 const startOver = () => jumpTo(0);
@@ -266,7 +267,7 @@ function initSpaceBar() {
       if (e.key === 'Tab' || e.key.startsWith('Arrow')) byKeyboard = true;
       if (e.key !== ' ' || e.ctrlKey || e.metaKey || e.altKey) return;
       if (byKeyboard && e.target.closest?.('button, a')) return;
-      if (!(playing ?? shown)?.controller) return;
+      if (!(playing ? playing.controller : shown && !shown.plain)) return;
       e.preventDefault();
       handled = true;
       if (!e.repeat) togglePlay();
