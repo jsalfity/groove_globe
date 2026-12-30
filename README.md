@@ -24,6 +24,7 @@ To hear full songs instead of short clips, log in to Spotify in the same browser
 | `js/filters.js` | The chosen genre, place and years, and which artists match |
 | `js/globe.js` | Drawing and moving the globe, its pins and name tags |
 | `js/sleeves.js`, `js/genres.js` | The row of record sleeves, with each genre's colours and cover art |
+| `js/scenes.js` | The row of scenes inside the chosen genre |
 | `js/years.js` | The year slider |
 | `js/panel.js` | The list and artist details beside the globe |
 | `js/albums.js` | The covers on an artist's Albums tab |
@@ -52,6 +53,7 @@ Add an entry to `data/artists.json`:
 - `genres` must be names used in `js/genres.js`.
 - `decades` runs from `"50"` to `"20"`, where `"00"`, `"10"` and `"20"` are the 2000s, 2010s and 2020s.
 - `years` is optional: the first and last year they were active, such as `[1976, 1986]`, with `null` as the last if they still are or nobody recorded it. The year slider shows an artist in the years that are in both `years` and `decades`, or in every year of their `decades` without it.
+- `scenes` is optional: ids from `data/scenes.json`, each of which has its `genre`, `name` and an `about` sentence.
 - `city` must be in `data/cities.json`. For a new city, add it there with `at` as `[longitude, latitude]`, longitude first. `in` lists the regions from `data/places.json` that it belongs to, and `near` lists those it is only close to. Either can be `[]`.
 
 A film score goes in `data/films.json` instead, with its composer, year, where it is set, and the id of its Spotify album.

@@ -398,6 +398,46 @@ h1 {
     rotate: 360deg;
   }
 }
+/* the scenes of the chosen genre */
+#scenes {
+  flex-basis: 100%;
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin: 0 -20px -4px;
+  padding: 4px 20px;
+}
+#scenes button {
+  flex: none;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1.5px solid var(--line);
+  background: #0c0f17d9;
+  font-size: 15px;
+  font-weight: 650;
+  white-space: nowrap;
+  cursor: pointer;
+}
+#scenes button:hover {
+  border-color: var(--acc);
+}
+#scenes [aria-pressed='true'] {
+  border-color: var(--acc);
+  background: var(--acc);
+  color: var(--ink);
+}
+#scenes i {
+  margin-left: 7px;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  opacity: 0.75;
+}
+aside .about {
+  margin: 8px 0 10px;
+  text-wrap: pretty;
+}
 main {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 380px;
@@ -883,6 +923,15 @@ small {
     --s: 72px;
     margin-inline: -16px;
     padding-inline: 16px;
+  }
+  #scenes {
+    order: 3;
+    margin-inline: -16px;
+    padding-inline: 16px;
+  }
+  #scenes button {
+    min-height: 40px;
+    font-size: 14px;
   }
   main {
     display: flex;

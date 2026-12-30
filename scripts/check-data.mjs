@@ -14,6 +14,7 @@ const read = (name) => {
 const artists = read('artists.json');
 const albums = read('albums.json');
 const films = read('films.json');
+const scenes = read('scenes.json');
 const cities = read('cities.json');
 const places = read('places.json');
 
@@ -37,6 +38,14 @@ for (const artist of artists) {
     Array.isArray(values) && values.length > 0 && values.every((v) => allowed.includes(v));
   need(listed(artist.genres, GENRES), `genres should be one or more of: ${GENRES.join(', ')}`);
   need(listed(artist.decades, DECADES), `decades should be one or more of: ${DECADES.join(', ')}, in quotes`);
+  for (const id of artist.scenes ?? []) {
+    const scene = scenes.find((s) => s.id === id);
+    need(scene, `scene "${id}" is not in scenes.json`);
+    need(
+      !scene || artist.genres.includes(scene.genre),
+      `scene "${id}" belongs to ${scene?.genre}, which isn't in genres`,
+    );
+  }
   const { years } = artist;
   const isYears =
     Array.isArray(years) &&
@@ -66,6 +75,13 @@ for (const [name, list] of Object.entries(albums)) {
     need(isSpotifyId(spotify), `spotify of "${title}" should be the 22 characters after /album/ in the Spotify link`);
   }
   need(new Set(list.map((a) => a.spotify)).size === list.length, 'the same album is listed twice');
+}
+for (const { id, genre, name, about } of scenes) {
+  const need = (ok, message) =>
+    ok || problems.push(`scenes.json, ${id || name || 'an entry without an id'}: ${message}`);
+  need(isText(id) && isText(name) && isText(about), 'needs an id, a name and an about');
+  need(GENRES.includes(genre), `genre should be one of: ${GENRES.join(', ')}`);
+  need(scenes.filter((s) => s.id === id).length === 1, 'the id is used twice');
 }
 for (const film of films) {
   const need = checkPin(film, 'films.json');

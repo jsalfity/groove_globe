@@ -1,5 +1,5 @@
 // Starts the page and connects its parts: a choice in one part changes the filters, and the rest is drawn from those.
-import { $ } from './dom.js';
+import { $, clamp } from './dom.js';
 import { CITIES, PLACES, loadData } from './data.js';
 import { filters, runFilters } from './filters.js';
 import {
@@ -15,6 +15,7 @@ import {
 } from './globe.js';
 import { initPanel, renderPanel, scrollPanelToTop, setPanelView } from './panel.js';
 import { initPlayer } from './player.js';
+import { artistsIn, initScenes, renderScenes, sceneById } from './scenes.js';
 import { initSleeves, wearGenre } from './sleeves.js';
 import { initStars, refreshStars } from './stars.js';
 import { initYears, renderYears } from './years.js';
@@ -24,10 +25,20 @@ function choose(changes) {
   Object.assign(filters, { selected: null }, changes);
   runFilters();
   wearGenre(filters.genre, drawGlobe);
+  renderScenes();
   renderYears();
   renderPanel();
   if (changes.place) flyTo(PLACES[changes.place].at, PLACES[changes.place].zoom);
   else settle();
+}
+
+// Pick a scene, and turn the globe to the middle of where its artists are.
+function chooseScene(scene) {
+  choose({ scene });
+  if (!scene) return;
+  const places = artistsIn(sceneById(scene)).map((artist) => CITIES[artist.city].at);
+  const [east, north] = d3.geoCentroid({ type: 'MultiPoint', coordinates: places });
+  if (Number.isFinite(east)) flyTo([east, clamp(north, -40, 50)], 1);
 }
 
 // Dragging the slider passes many years quickly, so the pins follow it and the name tags and list catch up after.
@@ -54,7 +65,8 @@ function closeArtist() {
 
 async function start() {
   await loadData();
-  initSleeves((genre) => choose({ genre }));
+  initSleeves((genre) => choose({ genre, scene: null }));
+  initScenes(chooseScene);
   initYears(chooseYears);
   initPanel({ onOpen: (artist) => openArtist(artist), onBack: closeArtist });
   initPlayer({ onOpen: openArtist, onPlayingChange: refreshPins });
