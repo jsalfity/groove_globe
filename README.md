@@ -27,6 +27,7 @@ To hear full songs instead of short clips, log in to Spotify in the same browser
 | `js/decades.js` | The decade bar |
 | `js/panel.js` | The list and artist details beside the globe |
 | `js/albums.js` | The covers on an artist's Albums tab |
+| `js/musicbrainz.js` | Finds an artist's albums in open music data |
 | `js/player.js` | Spotify's player, the now playing bar and the login button |
 | `js/spotify.js` | Links to Spotify, and song titles and covers from its oEmbed service |
 | `js/stars.js` | The stars and Live sound |
@@ -54,7 +55,7 @@ Add an entry to `data/artists.json`:
 
 A film score goes in `data/films.json` instead, with its composer, year, where it is set, and the id of its Spotify album.
 
-To fill in a new artist's albums, run `node scripts/find-albums.mjs`. It looks them up on MusicBrainz, so an album that nobody has linked to Spotify there will be missing. You can add one by hand in `data/albums.json`.
+You don't need to add albums. When someone opens the Albums tab of an artist who isn't in `data/albums.json`, the page looks them up on MusicBrainz, which takes a few seconds. To save visitors that wait, run `node scripts/find-albums.mjs`, which stores them. Either way, an album that nobody has linked to Spotify there will be missing. You can add one by hand in `data/albums.json`.
 
 Then check your changes with [Node.js](https://nodejs.org), and look at the page:
 
