@@ -5,7 +5,7 @@
     <title>The Groove Globe</title>
     <meta
       name="description"
-      content="Explore music by genre, place and decade on an interactive globe in space, and play it on Spotify."
+      content="Explore music by genre, place and year on an interactive globe in space, and play it on Spotify."
     />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <link
@@ -24,55 +24,11 @@
       <h1>The Groove Globe</h1>
       <div class="dec">
         <button type="button" id="any" aria-pressed="true">All</button>
-        <div id="decs" role="group" aria-label="Decades">
+        <div id="decs" role="group" aria-label="Years">
           <div id="rail">
             <div id="lit"></div>
-            <div
-              class="grip hint"
-              id="g1"
-              role="slider"
-              tabindex="0"
-              aria-label="First decade"
-              aria-valuemin="1"
-              aria-valuemax="8"
-            >
-              <svg
-                width="20"
-                height="14"
-                viewBox="0 0 20 14"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.6"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M6.500 2l-5 5 5 5M13.500 2l5 5-5 5" />
-              </svg>
-            </div>
-            <div
-              class="grip hint"
-              id="g2"
-              role="slider"
-              tabindex="0"
-              aria-label="Last decade"
-              aria-valuemin="1"
-              aria-valuemax="8"
-            >
-              <svg
-                width="20"
-                height="14"
-                viewBox="0 0 20 14"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.6"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M6.500 2l-5 5 5 5M13.500 2l5 5-5 5" />
-              </svg>
-            </div>
+            <div class="grip" id="g1" role="slider" tabindex="0" aria-label="First year"></div>
+            <div class="grip" id="g2" role="slider" tabindex="0" aria-label="Last year"></div>
           </div>
           <div id="years"></div>
         </div>
@@ -94,6 +50,7 @@
           aria-label="Globe with artist pins. The same artists are listed beside it."
         ></canvas>
         <div id="tags"></div>
+        <div id="span" aria-hidden="true"></div>
         <div class="zoom">
           <button type="button" id="zin" aria-label="Zoom in">+</button
           ><button type="button" id="zout" aria-label="Zoom out">−</button

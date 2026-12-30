@@ -151,7 +151,7 @@ export function drawGlobe() {
   }
 
   for (const pin of visiblePins()) {
-    fillCircle(pin.x, pin.y, pin.r, pin.hits.length ? theme.pin : '#8f98ab');
+    fillCircle(pin.x, pin.y, pin.r, theme.pin);
     ctx.lineWidth = 1.5;
     ctx.strokeStyle = PIN_OUTLINE;
     ctx.stroke();
@@ -178,14 +178,12 @@ const alwaysShownIn = (pin) => alwaysShown().filter((artist) => artist.city === 
 // One pin per city on screen, the most important first.
 function visiblePins() {
   const pins = {};
-  const add = (artist, group) => {
-    pins[artist.city] ??= { city: artist.city, hits: [], near: [] };
-    pins[artist.city][group].push(artist);
+  const add = (artist) => {
+    pins[artist.city] ??= { city: artist.city, hits: [] };
+    pins[artist.city].hits.push(artist);
   };
-  for (const artist of results.hits) add(artist, 'hits');
-  for (const { artist } of results.near) add(artist, 'near');
-  for (const artist of alwaysShown())
-    if (!results.hits.includes(artist) && !results.near.some((n) => n.artist === artist)) add(artist, 'hits');
+  results.hits.forEach(add);
+  for (const artist of alwaysShown()) if (!results.hits.includes(artist)) add(artist);
 
   return Object.values(pins)
     .filter((pin) => {
@@ -193,15 +191,10 @@ function visiblePins() {
       if (isFarSide(at)) return false;
       const point = projection(at) || [-1, -1];
       [pin.x, pin.y] = point;
-      pin.r = 4 + 1.6 * Math.sqrt(pin.hits.length || pin.near.length);
+      pin.r = 4 + 1.6 * Math.sqrt(pin.hits.length);
       return onStage(point);
     })
-    .sort(
-      (a, b) =>
-        alwaysShownIn(b).length - alwaysShownIn(a).length ||
-        b.hits.length - a.hits.length ||
-        b.near.length - a.near.length,
-    );
+    .sort((a, b) => alwaysShownIn(b).length - alwaysShownIn(a).length || b.hits.length - a.hits.length);
 }
 
 // ---- name tags
@@ -209,10 +202,7 @@ function visiblePins() {
 // The lists of tags to try beside a pin, from the fullest to the shortest.
 function tagChoices(pin) {
   const { name } = CITIES[pin.city];
-  const all = [
-    ...pin.hits.map((artist) => ({ text: artist.name, artist })),
-    ...pin.near.map((artist) => ({ text: artist.name, artist, className: 'near' })),
-  ];
+  const all = pin.hits.map((artist) => ({ text: artist.name, artist }));
   const always = alwaysShownIn(pin);
   for (const artist of [...always].reverse()) {
     const [tag] = all.splice(
@@ -224,27 +214,25 @@ function tagChoices(pin) {
   }
   const first = (n) => [
     ...all.slice(0, n),
-    { text: `${all.length - n} more in ${name}`, className: 'city', city: pin.city },
+    { text: name, count: `+${all.length - n}`, className: 'city', city: pin.city },
   ];
 
   const choices = [];
-  if (view.zoom >= 2 || results.hits.length + results.near.length <= 12) {
+  if (view.zoom >= 2 || results.hits.length <= 12) {
     if (all.length <= Math.max(4, view.zoom * 1.5)) choices.push(all);
     for (const n of [5, 3, 1]) if (all.length > n + 1) choices.push(first(n));
   }
   if (always.length && all.length > 1)
     choices.push(all.length > always.length + 1 ? first(always.length) : all, all.slice(0, always.length));
-  // Last, the city's name and count, which stands in for its first artist.
-  const several = all.length > 1;
-  choices.push([
-    {
-      text: several ? `${name} ${all.length}` : all[0].text,
-      className: (!several && all[0].className) || (pin.hits.length ? 'city' : 'near'),
-      city: several ? pin.city : null,
-      artist: all[0].artist,
-    },
-  ]);
+  // Last, a single artist's name, or the city's badge.
+  choices.push(all.length > 1 ? [{ text: name, count: all.length, className: 'city', city: pin.city }] : all);
   return choices;
+}
+
+// What a tag needs beside its text: room for the note of the one playing, or for a city's count.
+function tagPadding({ className, count }) {
+  if (className === 'now') return 36;
+  return count ? 38 + 8 * Math.max(0, String(count).length - 1) : 18;
 }
 
 // Tags are placed only when the globe is still. Each city tries every side of its pin, then shorter lists,
@@ -255,7 +243,7 @@ function placeTags() {
   boxes.push([0, height - 170, 70, height]); // the zoom buttons
   const placed = [];
   measure.font = TAG_FONT;
-  const tagWidth = (tag) => Math.ceil(measure.measureText(tag.text).width) + (tag.className === 'now' ? 36 : 18); // room for the note
+  const tagWidth = (tag) => Math.ceil(measure.measureText(tag.text).width) + tagPadding(tag);
 
   const isFree = ([left, top, right, bottom], pinIndex, overPins) =>
     left > 4 &&
@@ -322,7 +310,7 @@ function placeTags() {
   tags.innerHTML = placed
     .map(
       (tag, i) =>
-        `<button type="button" tabindex="-1" data-t="${i}" class="${tag.className || ''}" style="transform:translate(${Math.round(tag.x)}px,${Math.round(tag.y)}px)">${esc(tag.text)}</button>`,
+        `<button type="button" tabindex="-1" data-t="${i}" class="${tag.className || ''}" style="transform:translate(${Math.round(tag.x)}px,${Math.round(tag.y)}px)">${esc(tag.text)}${tag.count ? `<i>${tag.count}</i>` : ''}</button>`,
     )
     .join('');
   shownTags = placed;
@@ -348,10 +336,21 @@ function setMoving(value) {
 export function settle() {
   clearTimeout(settleTimer);
   setMoving(false);
+  stage.classList.remove('moving');
   if (!width) return;
   drawGlobe();
   placeTags();
   onSettle();
+}
+
+// Show changed pins at once, and settle when the changes stop coming. For the year slider, which can pass many a second.
+export function refreshSoon() {
+  if (flight && moving) return; // the flight draws them, and settles when it lands
+  stage.classList.add('moving'); // hides the tags
+  cancelAnimationFrame(nudgeFrame);
+  nudgeFrame = requestAnimationFrame(drawGlobe);
+  clearTimeout(settleTimer);
+  settleTimer = setTimeout(settle, 160);
 }
 
 // Redraw after a small move by hand, and settle once the moves stop.

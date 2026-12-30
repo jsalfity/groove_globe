@@ -1,7 +1,7 @@
 // The panel beside the globe: the list of artists, or the one that is open.
 import { $, esc, reducedMotion } from './dom.js';
 import { ALBUMS, ARTISTS, CITIES, PLACES } from './data.js';
-import { DECADES, allDecades, decadeName, filters, results } from './filters.js';
+import { allYears, decadeName, filters, results, spanName } from './filters.js';
 import { inView, view } from './globe.js';
 import { renderAlbums } from './albums.js';
 import { playShown, playersBlocked, showPlayer } from './player.js';
@@ -41,10 +41,17 @@ export const scrollPanelToTop = () => {
 
 // ---- one artist or film
 
+function activeIn({ years, decades }) {
+  if (!years) return decades.map(decadeName).join(', ');
+  const [first, last] = years;
+  if (last === null) return `From ${first}`; // still active, or no end is recorded
+  return first === last ? `${first}` : `${first} to ${last}`;
+}
+
 function renderArtist(artist) {
   const about = artist.composer
     ? `Score by ${artist.composer}, ${artist.year}. ${artist.where}.`
-    : `${CITIES[artist.city].name}. ${artist.genres.join(', ')}. ${artist.decades.map(decadeName).join(', ')}.`;
+    : `${CITIES[artist.city].name}. ${artist.genres.join(', ')}. ${activeIn(artist)}.`;
   const albums = ALBUMS[artist.name] ?? [];
   const onAlbums = tab === 'albums' && albums.length > 0;
   $('info').innerHTML = `<button class="back" type="button" id="back">Back to the list</button>
@@ -102,10 +109,8 @@ function heading() {
   let where = `from ${PLACES[filters.place].from}`;
   if (isLocal()) where = 'around here';
   else if (filters.place === 'world') where = 'around the world';
-  const from = decadeName(DECADES[filters.from]);
-  const to = decadeName(DECADES[filters.to]);
   let when = '';
-  if (!allDecades()) when = from === to ? ` in the ${from}` : `, ${from} to ${to}`;
+  if (!allYears()) when = filters.from === filters.to ? ` in ${spanName()}` : `, ${spanName()}`;
   return `${what} ${where}${when}`;
 }
 
@@ -115,7 +120,7 @@ function countOf(artists) {
   return [words(artists.length - films, 'artist'), words(films, 'film score')].filter(Boolean).join(' and ');
 }
 
-const row = (artist, note, className = '') => `<li class="${className}">
+const row = (artist, note) => `<li>
   <button type="button" data-i="${ARTISTS.indexOf(artist)}"><b>${esc(artist.name)}</b><span>${esc(note)}</span></button></li>`;
 
 function renderList() {
@@ -127,18 +132,15 @@ function renderList() {
 
   const local = isLocal();
   const hits = local ? results.hits.filter(inView) : results.hits;
-  const near = local ? results.near.filter((n) => inView(n.artist)) : results.near;
 
   let summary;
   if (hits.length) summary = `${countOf(hits)}. Pick one to listen.`;
-  else if (near.length) summary = 'Nobody fits exactly. These come close.';
   else if (local) summary = 'Nobody here yet. Drag the globe or zoom out to find more.';
-  else summary = 'Nobody here fits yet. Try another decade or genre.';
+  else summary = 'Nobody here fits yet. Try other years or another genre.';
 
   const hitRows = hits.map((artist) => row(artist, CITIES[artist.city].name)).join('');
-  const nearRows = near.map(({ artist, why }) => row(artist, why, 'near')).join('');
   const html = `<h2>${esc(heading())}</h2><p>${summary}</p>
-    <div id="list">${hitRows && `<ul>${hitRows}</ul>`}${nearRows && `<h3>Near misses</h3><ul>${nearRows}</ul>`}</div>
+    <div id="list">${hitRows && `<ul>${hitRows}</ul>`}</div>
     <small>A hand-picked sample of ${countOf(ARTISTS)}. An artist's pin marks a city they are tied to. A film's pin marks where it is set, or where it was filmed if the place is made up.</small>`;
   showList(html);
 }

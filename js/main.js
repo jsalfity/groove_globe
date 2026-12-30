@@ -2,22 +2,40 @@
 import { $ } from './dom.js';
 import { CITIES, PLACES, loadData } from './data.js';
 import { filters, runFilters } from './filters.js';
-import { initDecades, renderDecades } from './decades.js';
-import { drawGlobe, flyTo, globeIsMoving, initGlobe, refreshPins, resizeGlobe, settle, view } from './globe.js';
+import {
+  drawGlobe,
+  flyTo,
+  globeIsMoving,
+  initGlobe,
+  refreshPins,
+  refreshSoon,
+  resizeGlobe,
+  settle,
+  view,
+} from './globe.js';
 import { initPanel, renderPanel, scrollPanelToTop, setPanelView } from './panel.js';
 import { initPlayer } from './player.js';
 import { initSleeves, wearGenre } from './sleeves.js';
 import { initStars, refreshStars } from './stars.js';
+import { initYears, renderYears } from './years.js';
 
 // Change some filters, which also closes the open artist, and bring the whole page up to date.
 function choose(changes) {
   Object.assign(filters, { selected: null }, changes);
   runFilters();
   wearGenre(filters.genre, drawGlobe);
-  renderDecades();
+  renderYears();
   renderPanel();
   if (changes.place) flyTo(PLACES[changes.place].at, PLACES[changes.place].zoom);
   else settle();
+}
+
+// Dragging the slider passes many years quickly, so the pins follow it and the name tags and list catch up after.
+function chooseYears(from, to) {
+  Object.assign(filters, { selected: null, from, to });
+  runFilters();
+  renderYears();
+  refreshSoon();
 }
 
 function openArtist(artist, album = null) {
@@ -37,7 +55,7 @@ function closeArtist() {
 async function start() {
   await loadData();
   initSleeves((genre) => choose({ genre }));
-  initDecades((from, to) => choose({ from, to }));
+  initYears(chooseYears);
   initPanel({ onOpen: (artist) => openArtist(artist), onBack: closeArtist });
   initPlayer({ onOpen: openArtist, onPlayingChange: refreshPins });
   initGlobe({

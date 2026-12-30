@@ -1,6 +1,6 @@
 # The Groove Globe
 
-An interactive globe in space for exploring music by genre, place and decade, and playing it on Spotify. Drag and zoom the globe, pick a record sleeve, choose a span of decades, and click an artist to listen. Film scores are pinned where the movie is set.
+An interactive globe in space for exploring music by genre, place and year, and playing it on Spotify. Drag and zoom the globe, pick a record sleeve, choose a span of years, and click an artist to listen. Film scores are pinned where the movie is set.
 
 ## Run it on your computer
 
@@ -21,10 +21,10 @@ To hear full songs instead of short clips, log in to Spotify in the same browser
 | `index.html` | The page's structure |
 | `css/style.css` | All styles |
 | `js/main.js` | Start here: loads the data and connects the parts |
-| `js/filters.js` | The chosen genre, place and decades, and which artists match |
+| `js/filters.js` | The chosen genre, place and years, and which artists match |
 | `js/globe.js` | Drawing and moving the globe, its pins and name tags |
 | `js/sleeves.js`, `js/genres.js` | The row of record sleeves, with each genre's colours and cover art |
-| `js/decades.js` | The decade bar |
+| `js/years.js` | The year slider |
 | `js/panel.js` | The list and artist details beside the globe |
 | `js/albums.js` | The covers on an artist's Albums tab |
 | `js/player.js` | Spotify's player, the now playing bar and the login button |
@@ -50,6 +50,7 @@ Add an entry to `data/artists.json`:
 - `spotify` is the part after `/artist/` in the link from Share, Copy link to artist, on Spotify. Leave out any `?` and what follows it.
 - `genres` must be names used in `js/genres.js`.
 - `decades` runs from `"50"` to `"20"`, where `"00"`, `"10"` and `"20"` are the 2000s, 2010s and 2020s.
+- `years` is optional: the first and last year they were active, such as `[1976, 1986]`, with `null` as the last if they still are or nobody recorded it. The year slider shows an artist in the years that are in both `years` and `decades`, or in every year of their `decades` without it.
 - `city` must be in `data/cities.json`. For a new city, add it there with `at` as `[longitude, latitude]`, longitude first. `in` lists the regions from `data/places.json` that it belongs to, and `near` lists those it is only close to. Either can be `[]`.
 
 A film score goes in `data/films.json` instead, with its composer, year, where it is set, and the id of its Spotify album.

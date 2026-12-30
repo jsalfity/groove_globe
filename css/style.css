@@ -100,7 +100,7 @@ h1 {
   color: var(--acc);
 }
 #decs {
-  --e: 17px;
+  --e: 54px;
   position: relative;
   flex: 1;
   height: 58px;
@@ -121,7 +121,11 @@ h1 {
   position: absolute;
   inset: -4px 0;
   border-radius: 4px;
-  background: repeating-linear-gradient(90deg, #ffffff52 0 calc(12.5% - 2px), transparent calc(12.5% - 2px) 12.5%);
+  background: repeating-linear-gradient(
+    90deg,
+    #ffffff52 0 calc(var(--decade) - 2px),
+    transparent calc(var(--decade) - 2px) var(--decade)
+  );
 }
 #lit {
   position: absolute;
@@ -134,38 +138,62 @@ h1 {
 }
 .grip {
   position: absolute;
-  top: -17px;
-  width: 34px;
-  height: 34px;
-  margin-left: -17px;
+  top: -15px;
+  width: 50px;
+  height: 30px;
   display: grid;
   place-items: center;
-  border-radius: 50%;
   background: var(--acc);
   color: var(--ink);
+  font-size: 16px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
   box-shadow: 0 0 0 3px #04050a;
   cursor: ew-resize;
 }
 #g1 {
-  left: calc(var(--a) * 100%);
+  right: calc((1 - var(--a)) * 100%);
+  border-radius: 15px 4px 4px 15px;
 }
 #g2 {
   left: calc(var(--b) * 100%);
+  border-radius: 4px 15px 15px 4px;
 }
 .grip:hover,
 .pull .grip {
-  transform: scale(1.1);
+  outline: 2px solid #fff;
 }
 #lit,
 .grip {
   transition:
     left 0.16s,
-    width 0.16s,
-    transform 0.15s;
+    right 0.16s,
+    width 0.16s;
 }
 .pull #lit,
 .pull .grip {
-  transition: transform 0.15s;
+  transition: none;
+}
+/* the years, large over the globe while the slider is dragged, where a finger can't cover them */
+#span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 14px;
+  text-align: center;
+  font-size: 56px;
+  line-height: 1.1;
+  font-weight: 850;
+  font-stretch: 112%;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 20px #04050a;
+  opacity: 0;
+  transition: opacity 0.3s 0.4s;
+  pointer-events: none;
+}
+.pull #span {
+  opacity: 1;
+  transition: none;
 }
 #years {
   position: absolute;
@@ -173,10 +201,10 @@ h1 {
   right: var(--e);
   bottom: 0;
   height: 22px;
-  display: grid;
-  grid-template-columns: repeat(8, 1fr);
+  display: flex;
 }
 #years button {
+  flex: 1 1 0;
   color: #c3c7d2;
   font-weight: 550;
 }
@@ -186,23 +214,6 @@ h1 {
 }
 #years button:hover {
   text-decoration: underline;
-}
-/* one small nudge when the page opens shows that the handles move */
-#g1.hint {
-  animation: n1 0.9s ease-in-out 0.9s 2;
-}
-#g2.hint {
-  animation: n2 0.9s ease-in-out 0.9s 2;
-}
-@keyframes n1 {
-  50% {
-    translate: 16px 0;
-  }
-}
-@keyframes n2 {
-  50% {
-    translate: -16px 0;
-  }
 }
 #login,
 .go {
@@ -424,13 +435,29 @@ main {
   color: var(--ink);
   font-weight: 700;
 }
-#tags button.near {
-  background: #3b4254;
-  color: var(--fg);
-  font-weight: 500;
-}
+/* a city is a round badge with its count, so that only artists have coloured labels */
 #tags button.city {
-  background: var(--paper);
+  padding: 0 4px 0 11px;
+  border-radius: 11px;
+  background: #1b2130;
+  box-shadow: inset 0 0 0 1.5px #ffffff8c;
+  color: var(--fg);
+  font-weight: 600;
+}
+#tags .city i {
+  display: inline-block;
+  min-width: 16px;
+  height: 16px;
+  margin-left: 6px;
+  padding: 0 4px;
+  border-radius: 8px;
+  background: var(--fg);
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 16px;
+  font-style: normal;
+  font-weight: 800;
+  text-align: center;
 }
 #tags button.sel {
   background: #fff;
@@ -559,9 +586,6 @@ ul {
   font-size: 14px;
   text-align: right;
   color: #c3c7d2;
-}
-#list .near b {
-  font-weight: 500;
 }
 .back {
   min-height: 44px;
@@ -841,7 +865,7 @@ small {
     font-size: 13px;
   }
   #decs {
-    --e: 15px;
+    --e: 46px;
   }
   .grip {
     width: 30px;

@@ -37,6 +37,22 @@ for (const artist of artists) {
     Array.isArray(values) && values.length > 0 && values.every((v) => allowed.includes(v));
   need(listed(artist.genres, GENRES), `genres should be one or more of: ${GENRES.join(', ')}`);
   need(listed(artist.decades, DECADES), `decades should be one or more of: ${DECADES.join(', ')}, in quotes`);
+  const { years } = artist;
+  const isYears =
+    Array.isArray(years) &&
+    years.length === 2 &&
+    Number.isInteger(years[0]) &&
+    years[0] >= 1900 &&
+    (years[1] === null || (Number.isInteger(years[1]) && years[1] >= years[0] && years[1] < 2030));
+  need(years === undefined || isYears, 'years should be [first, last], with null as the last if they are still active');
+  if (isYears)
+    need(
+      (artist.decades ?? []).some((d) => {
+        const start = Number(`${d >= '50' ? '19' : '20'}${d}`);
+        return years[0] <= start + 9 && (years[1] ?? 2029) >= start;
+      }),
+      'years and decades have no year in common',
+    );
 }
 for (const [name, list] of Object.entries(albums)) {
   const need = (ok, message) => ok || problems.push(`albums.json, ${name}: ${message}`);
