@@ -23,6 +23,7 @@ To hear full songs instead of short clips, log in to Spotify in the same browser
 | `js/main.js` | Start here: loads the data and connects the parts |
 | `js/filters.js` | The chosen genre, place and years, and which artists match |
 | `js/globe.js` | Drawing and moving the globe, its pins and name tags |
+| `js/detail.js`, `js/icons.js` | What appears as you zoom in: finer borders, rivers, names and landmarks, and the landmarks' icons |
 | `js/sleeves.js`, `js/genres.js` | The row of record sleeves, with each genre's colours and cover art |
 | `js/scenes.js` | The row of scenes inside the chosen genre |
 | `js/years.js` | The year slider |
@@ -32,7 +33,7 @@ To hear full songs instead of short clips, log in to Spotify in the same browser
 | `js/player.js` | Spotify's player, the now playing bar and the login button |
 | `js/spotify.js` | Links to Spotify, and song titles and covers from its oEmbed service |
 | `js/stars.js` | The stars and Live sound |
-| `data/` | Artists, films, scenes, cities and places, and the map shapes in `data/map/` |
+| `data/` | Artists, films, scenes, cities, places and landmarks, and the map shapes in `data/map/`. Those in `data/map/detail/` load only when someone zooms in |
 | `vendor/` | Copies of the D3 and TopoJSON libraries |
 
 ## Add an artist
@@ -68,10 +69,14 @@ node scripts/check-data.mjs
 
 The code is formatted with `npx prettier@3 --write .`
 
+## Add a landmark
+
+Add it to `data/landmarks.json` with its `name`, `city`, an `icon` from `js/icons.js`, and `at` as `[longitude, latitude]`, longitude first. Check the place on [Wikidata](https://www.wikidata.org) or Wikipedia: `data/landmarks.json` agrees with them.
+
 ## Spotify's content
 
 From Spotify itself, keep only artist and album ids in `data/`. Song titles, covers and track lists come from Spotify while the page runs, because its [developer terms](https://developer.spotify.com/terms) don't allow scraping its pages or storing its content.
 
 ## Credits
 
-Album titles, years and links, and many artist ids, come from [MusicBrainz](https://musicbrainz.org) and [Wikidata](https://www.wikidata.org). Map shapes come from [Natural Earth](https://www.naturalearthdata.com) and the US Census Bureau, through [world-atlas](https://github.com/topojson/world-atlas) and [us-atlas](https://github.com/topojson/us-atlas). The globe is drawn with [D3](https://d3js.org) and [TopoJSON](https://github.com/topojson/topojson-client). Songs play through Spotify's own embedded player.
+Album titles, years and links, and many artist ids, come from [MusicBrainz](https://musicbrainz.org) and [Wikidata](https://www.wikidata.org). Map shapes come from [Natural Earth](https://www.naturalearthdata.com) and the US Census Bureau, through [world-atlas](https://github.com/topojson/world-atlas) and [us-atlas](https://github.com/topojson/us-atlas), some of them simplified with [mapshaper](https://github.com/mbloch/mapshaper). Landmark locations come from Wikidata and [Wikipedia](https://en.wikipedia.org). The globe is drawn with [D3](https://d3js.org) and [TopoJSON](https://github.com/topojson/topojson-client). Songs play through Spotify's own embedded player.

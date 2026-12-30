@@ -16,6 +16,11 @@ const films = read('films.json');
 const scenes = read('scenes.json');
 const cities = read('cities.json');
 const places = read('places.json');
+const landmarks = read('landmarks.json');
+// js/icons.js only runs in a browser, so read the names from its text.
+const icons = [
+  ...readFileSync(new URL('../js/icons.js', import.meta.url), 'utf8').matchAll(/^ {2}(\w+): draw\(/gm),
+].map(([, name]) => name);
 
 const DECADES = ['50', '60', '70', '80', '90', '00', '10', '20'];
 const isText = (value) => typeof value === 'string' && value.trim() !== '';
@@ -85,6 +90,13 @@ for (const [key, city] of Object.entries(cities)) {
       `${list} should list places from places.json, or be []`,
     );
 }
+for (const { name, city, icon, at } of landmarks) {
+  const need = (ok, message) => ok || problems.push(`landmarks.json, ${name || 'an entry without a name'}: ${message}`);
+  need(isText(name), 'needs a name');
+  need(Object.hasOwn(cities, city), `city "${city}" is not in cities.json`);
+  need(icons.includes(icon), `icon should be one of: ${icons.join(', ')}`);
+  need(isPosition(at), 'at should be [longitude, latitude], longitude first');
+}
 for (const [file, pins] of [
   ['artists.json', artists],
   ['films.json', films],
@@ -98,4 +110,6 @@ if (problems.length) {
   console.error(problems.join('\n'));
   process.exit(1);
 }
-console.log(`All good: ${artists.length} artists, ${films.length} film scores, ${Object.keys(cities).length} cities.`);
+console.log(
+  `All good: ${artists.length} artists, ${films.length} film scores, ${Object.keys(cities).length} cities, ${landmarks.length} landmarks.`,
+);

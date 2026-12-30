@@ -1,11 +1,23 @@
 // The globe: drawing, pins and name tags, and moving it by hand or by flying to a place.
 import { $, clamp, esc, reducedMotion } from './dom.js';
 import { CITIES, MAPS } from './data.js';
+import {
+  drawFineBorders,
+  drawFineLand,
+  drawLabels,
+  drawLandDetail,
+  fetchDetail,
+  hasLandmarks,
+  initDetail,
+  landmarkBoxes,
+  levelOf,
+  placeLabels,
+} from './detail.js';
 import { filters, leavePlace, nowPlaying, results } from './filters.js';
 import { theme } from './sleeves.js';
 
 const MIN_ZOOM = 0.8;
-const MAX_ZOOM = 60;
+const MAX_ZOOM = 800;
 const MAX_TILT = 85;
 const FAR_SIDE = 1.5; // radians from the centre of the view, just short of the edge of the globe
 const DEGREES = 57.3; // in a radian
@@ -44,6 +56,7 @@ export function initGlobe({ onSettled, onArtist }) {
   onOpen = onArtist;
   const { land, countries, states } = MAPS;
   const inner = (a, b) => a !== b;
+  initDetail({ isBusy: () => moving || pointers.size > 0, onReady: refreshPins });
   shapes = {
     roughLand: topojson.feature(land, land.objects.land),
     land: topojson.feature(countries, countries.objects.countries),
@@ -80,8 +93,8 @@ export const globeIsMoving = () => moving;
 // Redraw the pins and tags after a different artist starts playing. A moving globe does it when it settles.
 export function refreshPins() {
   if (moving || !width) return;
-  drawGlobe();
   placeTags();
+  drawGlobe();
 }
 
 // ---- drawing
@@ -95,6 +108,28 @@ function aimProjection() {
       [-5, -5],
       [width + 5, height + 5],
     ]);
+}
+
+// What the detail needs to know about the view.
+function lookNow() {
+  const scale = radius * view.zoom;
+  return {
+    ctx,
+    path,
+    land: theme.land,
+    center: view.center,
+    scale,
+    level: levelOf(scale),
+    sight: Math.asin(Math.min(1, Math.hypot(width, height) / 2 / scale)),
+    toPlace: (point) => projection.invert(point),
+    stageWidth: width,
+    stageHeight: height,
+    toScreen: (at) => {
+      if (isFarSide(at)) return null;
+      const point = projection(at);
+      return point && onStage(point) ? point : null;
+    },
+  };
 }
 
 function fillCircle(x, y, r, fill) {
@@ -115,6 +150,8 @@ function strokeShape(shape, colour) {
 export function drawGlobe() {
   if (!width) return;
   aimProjection();
+  const look = lookNow();
+  fetchDetail(look.level, look.center);
   const r = radius * view.zoom;
   const x = width / 2;
   const y = height / 2;
@@ -141,14 +178,19 @@ export function drawGlobe() {
   strokeShape(shapes.grid, '#ffffff14');
 
   // Coarse land without borders keeps the globe smooth while it turns.
-  ctx.beginPath();
-  path(moving && view.zoom < 3 ? shapes.roughLand : shapes.land);
-  ctx.fillStyle = theme.land;
-  ctx.fill();
-  if (!moving || view.zoom >= 3) {
-    strokeShape(shapes.borders, PIN_OUTLINE);
-    if (view.zoom > 1.8) strokeShape(shapes.states, `${PIN_OUTLINE}80`);
+  const isRough = moving && view.zoom < 3;
+  if (!drawFineLand(look)) {
+    ctx.beginPath();
+    path(isRough ? shapes.roughLand : shapes.land);
+    ctx.fillStyle = theme.land;
+    ctx.fill();
   }
+  if (!isRough) {
+    drawLandDetail(look);
+    if (view.zoom > 1.8) strokeShape(shapes.states, `${PIN_OUTLINE}80`);
+    if (!drawFineBorders(look)) strokeShape(shapes.borders, PIN_OUTLINE);
+  }
+  drawLabels(look);
 
   for (const pin of visiblePins()) {
     fillCircle(pin.x, pin.y, pin.r, theme.pin);
@@ -219,8 +261,10 @@ function tagChoices(pin) {
 
   const choices = [];
   if (view.zoom >= 2 || results.hits.length <= 12) {
-    if (all.length <= Math.max(4, view.zoom * 1.5)) choices.push(all);
-    for (const n of [5, 3, 1]) if (all.length > n + 1) choices.push(first(n));
+    // Close in on a city with landmarks, a short list leaves room for them.
+    const isCityView = view.zoom >= 80 && hasLandmarks(pin.city);
+    if (all.length <= (isCityView ? 4 : Math.max(4, view.zoom * 1.5))) choices.push(all);
+    for (const n of isCityView ? [3, 1] : [5, 3, 1]) if (all.length > n + 1) choices.push(first(n));
   }
   if (always.length && all.length > 1)
     choices.push(all.length > always.length + 1 ? first(always.length) : all, all.slice(0, always.length));
@@ -238,46 +282,50 @@ function tagPadding({ className, count }) {
 // Tags are placed only when the globe is still. Each city tries every side of its pin, then shorter lists,
 // and stays a dot if nothing fits.
 function placeTags() {
+  aimProjection();
   const pins = visiblePins();
   const boxes = pins.map((pin) => [pin.x - pin.r, pin.y - pin.r, pin.x + pin.r, pin.y + pin.r]);
   boxes.push([0, height - 170, 70, height]); // the zoom buttons
+  const landmarks = landmarkBoxes(lookNow(), pins);
   const placed = [];
   measure.font = TAG_FONT;
   const tagWidth = (tag) => Math.ceil(measure.measureText(tag.text).width) + tagPadding(tag);
 
-  const isFree = ([left, top, right, bottom], pinIndex, overPins) =>
+  const clears = ([left, top, right, bottom], box) =>
+    right <= box[0] || left >= box[2] || bottom <= box[1] || top >= box[3];
+  const isFree = ([left, top, right, bottom], pinIndex, over) =>
     left > 4 &&
     top > 4 &&
     right < width - 4 &&
     bottom < height - 4 &&
     boxes.every(
-      (box, i) =>
-        i === pinIndex ||
-        (overPins && i < pins.length) ||
-        right <= box[0] ||
-        left >= box[2] ||
-        bottom <= box[1] ||
-        top >= box[3],
-    );
+      (box, i) => i === pinIndex || (over === 'pins' && i < pins.length) || clears([left, top, right, bottom], box),
+    ) &&
+    (over || landmarks.every((box) => clears([left, top, right, bottom], box)));
 
-  const tryToPlace = (list, pinIndex, overPins = false) => {
+  // over is what the tags may cover, if they must: 'landmarks', or 'pins' for those and other pins too.
+  const tryToPlace = (list, pinIndex, over = null) => {
     const pin = pins[pinIndex];
     const w = Math.max(...list.map(tagWidth));
     const h = list.length * TAG_HEIGHT;
-    const gap = pin.r + 10;
-    const right = pin.x + gap;
-    const left = pin.x - gap - w;
-    const spots = [
-      [right, pin.y - h / 2],
-      [left, pin.y - h / 2],
-      [right, pin.y - 12],
-      [left, pin.y - 12],
-      [right, pin.y + 12 - h],
-      [left, pin.y + 12 - h],
-      [pin.x - w / 2, pin.y - gap - h],
-      [pin.x - w / 2, pin.y + gap],
-    ];
-    const spot = spots.find(([x, y]) => isFree([x, y, x + w, y + h], pinIndex, overPins));
+    const spotsAt = (gap) => {
+      const right = pin.x + gap;
+      const left = pin.x - gap - w;
+      return [
+        [right, pin.y - h / 2],
+        [left, pin.y - h / 2],
+        [right, pin.y - 12],
+        [left, pin.y - 12],
+        [right, pin.y + 12 - h],
+        [left, pin.y + 12 - h],
+        [pin.x - w / 2, pin.y - gap - h],
+        [pin.x - w / 2, pin.y + gap],
+      ];
+    };
+    // Among landmarks, tags may stand a little further off.
+    const spots = spotsAt(pin.r + 10);
+    if (landmarks.length) spots.push(...spotsAt(pin.r + 36));
+    const spot = spots.find(([x, y]) => isFree([x, y, x + w, y + h], pinIndex, over));
     if (!spot) return false;
     const [x, y] = spot;
     boxes.push([x, y, x + w, y + h]);
@@ -290,9 +338,10 @@ function placeTags() {
 
   pins.forEach((pin, i) => {
     const choices = tagChoices(pin);
-    const named = choices.some((list) => tryToPlace(list, i));
+    const named =
+      choices.some((list) => tryToPlace(list, i)) || choices.some((list) => tryToPlace(list, i, 'landmarks'));
     // In a crowded region the biggest cities would lose out to small ones at the edges, so let theirs cover pins.
-    if (!named && pin.hits.length >= BIG_CITY) tryToPlace(choices.at(-1), i, true);
+    if (!named && pin.hits.length >= BIG_CITY) tryToPlace(choices.at(-1), i, 'pins');
     // Name these even on top of other pins.
     const missing = alwaysShownIn(pin).filter((artist) => !placed.some((tag) => tag.artist === artist && !tag.city));
     if (missing.length)
@@ -303,7 +352,7 @@ function placeTags() {
           className: artist === nowPlaying.artist ? 'now' : 'sel',
         })),
         i,
-        true,
+        'pins',
       );
   });
 
@@ -314,14 +363,27 @@ function placeTags() {
     )
     .join('');
   shownTags = placed;
+
+  // The map's own names fit in around the artists, and leave out a city that a tag has named.
+  const taken = [...boxes];
+  placeLabels(
+    lookNow(),
+    taken,
+    pins.map((pin) => ({ ...pin, named: placed.some((tag) => tag.city === pin.city) })),
+  );
 }
 
 function clickTag(e) {
   const button = e.target.closest('button');
   if (!button) return;
   const { city, artist } = shownTags[button.dataset.t];
-  if (city) flyByHand(CITIES[city].at, clamp(view.zoom * 2, 20, MAX_ZOOM));
-  else onOpen(artist);
+  // Close in, a city with landmarks opens up far enough to see them apart.
+  if (city) {
+    let zoom = clamp(view.zoom * 2, 20, 60);
+    if (view.zoom >= 18) zoom = hasLandmarks(city) ? 360 : 60;
+    if (view.zoom >= 300) zoom = MAX_ZOOM;
+    flyByHand(CITIES[city].at, Math.max(view.zoom, zoom));
+  } else onOpen(artist);
 }
 
 // ---- moving
@@ -338,8 +400,8 @@ export function settle() {
   setMoving(false);
   stage.classList.remove('moving');
   if (!width) return;
-  drawGlobe();
   placeTags();
+  drawGlobe();
   onSettle();
 }
 

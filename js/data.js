@@ -6,7 +6,7 @@ export let CITIES = {};
 export let PLACES = {};
 export let MAPS = {};
 
-const getJson = async (file) => {
+export const getJson = async (file) => {
   const response = await fetch(new URL(`../data/${file}`, import.meta.url));
   if (!response.ok) throw new Error(`Could not load data/${file} (${response.status})`);
   return response.json();
