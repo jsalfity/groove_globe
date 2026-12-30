@@ -131,9 +131,9 @@ function renderList() {
 
   let summary;
   if (hits.length) summary = `${countOf(hits)}. Pick one to listen.`;
-  else if (near.length) summary = 'Nobody in this small set fits exactly. These come close.';
-  else if (local) summary = 'Nobody here in this small set. Drag the globe or zoom out to find more.';
-  else summary = 'Nobody in this small set fits. Try another decade or genre.';
+  else if (near.length) summary = 'Nobody fits exactly. These come close.';
+  else if (local) summary = 'Nobody here yet. Drag the globe or zoom out to find more.';
+  else summary = 'Nobody here fits yet. Try another decade or genre.';
 
   const hitRows = hits.map((artist) => row(artist, CITIES[artist.city].name)).join('');
   const nearRows = near.map(({ artist, why }) => row(artist, why, 'near')).join('');
