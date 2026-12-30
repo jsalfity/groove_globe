@@ -4,6 +4,7 @@ import { ALBUMS, ARTISTS, CITIES, PLACES } from './data.js';
 import { allYears, decadeName, filters, results, spanName } from './filters.js';
 import { inView, view } from './globe.js';
 import { renderAlbums } from './albums.js';
+import { findAlbums } from './musicbrainz.js';
 import { playShown, playersBlocked, showPlayer } from './player.js';
 import { SPOTIFY, spotifyPath } from './spotify.js';
 
@@ -11,6 +12,7 @@ const panel = $('side');
 let tab = 'songs'; // or 'albums'
 let openAlbum = null; // the id of the album chosen on the Albums tab
 let lastList = '';
+const lookups = {}; // albums being found for artists who aren't in ALBUMS: { albums, state }, by the artist's name
 let onClose;
 
 export function initPanel({ onOpen, onBack }) {
@@ -52,20 +54,26 @@ function renderArtist(artist) {
   const about = artist.composer
     ? `Score by ${artist.composer}, ${artist.year}. ${artist.where}.`
     : `${CITIES[artist.city].name}. ${artist.genres.join(', ')}. ${activeIn(artist)}.`;
-  const albums = ALBUMS[artist.name] ?? [];
-  const onAlbums = tab === 'albums' && albums.length > 0;
+  // An empty list means a lookup found nothing. A missing one hasn't been looked up yet.
+  const known = ALBUMS[artist.name];
+  const albums = known ?? lookups[artist.name]?.albums ?? [];
+  const hasTab = !artist.composer && (!known || known.length > 0);
+  const onAlbums = tab === 'albums' && hasTab;
   $('info').innerHTML = `<button class="back" type="button" id="back">Back to the list</button>
     <h2>${esc(artist.name)}</h2>
     <p>${esc(about)}</p>
     ${
-      albums.length
+      hasTab
         ? `<div class="tabs" role="tablist">
       <button type="button" role="tab" id="tab-songs" aria-selected="${!onAlbums}">Top songs</button>
-      <button type="button" role="tab" id="tab-albums" aria-selected="${onAlbums}">Albums (${albums.length})</button></div>`
+      <button type="button" role="tab" id="tab-albums" aria-selected="${onAlbums}">Albums${known ? ` (${known.length})` : ''}</button></div>`
         : ''
     }`;
-  if (onAlbums) renderAlbums(albums, openAlbum);
-  else $('more').innerHTML = '';
+  if (onAlbums && !known) lookUpAlbums(artist);
+  if (onAlbums) {
+    renderAlbums(albums, openAlbum);
+    if (!known) $('more').insertAdjacentHTML('afterbegin', `<p role="status">${lookupNote(artist)}</p>`);
+  } else $('more').innerHTML = '';
   const url = `${SPOTIFY}/${spotifyPath(artist)}${onAlbums ? '/discography/all' : ''}`;
   const label = onAlbums ? 'See every release on Spotify' : `Open ${artist.name} in Spotify`;
   $('more').insertAdjacentHTML(
@@ -73,7 +81,7 @@ function renderArtist(artist) {
     `<a class="go" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`,
   );
   $('back').onclick = onClose;
-  if (albums.length) {
+  if (hasTab) {
     $('tab-songs').onclick = () => switchTab('songs');
     $('tab-albums').onclick = () => switchTab('albums');
   }
@@ -82,7 +90,45 @@ function renderArtist(artist) {
   else showPlayer(artist);
 }
 
+// Find albums for an artist who isn't in data/albums.json, showing them as they come in.
+function lookUpAlbums(artist) {
+  const { name, spotify } = artist;
+  if (lookups[name]) return;
+  const lookup = (lookups[name] = { albums: [], state: 'looking' });
+  const update = () => {
+    if (filters.selected === artist && tab === 'albums') renderPanel();
+  };
+  findAlbums(spotify, {
+    onProgress: (albums) => {
+      const isNew = albums.length > lookup.albums.length;
+      lookup.albums = albums;
+      if (isNew) update();
+    },
+  }).then(
+    (albums) => {
+      lookup.albums = albums;
+      lookup.state = 'done';
+      if (albums.length) ALBUMS[name] = albums;
+      update();
+    },
+    () => {
+      lookup.state = 'busy';
+      update();
+    },
+  );
+}
+
+const lookupNote = (artist) =>
+  ({
+    looking: 'Looking up albums…',
+    busy: 'The album list is too busy to answer right now. Try this tab again in a minute.',
+    done: 'No albums found in the open music data. The link below has them all.',
+  })[lookups[artist.name].state];
+
 function switchTab(name) {
+  const lookup = lookups[filters.selected.name];
+  if (name === 'albums' && lookup?.state === 'busy') delete lookups[filters.selected.name]; // try again
+
   tab = name;
   renderPanel();
   scrollPanelToTop();

@@ -868,10 +868,15 @@ small {
     --e: 46px;
   }
   .grip {
-    width: 30px;
-    height: 30px;
-    margin-left: -15px;
-    top: -15px;
+    width: 42px;
+    font-size: 14px;
+  }
+  #years button {
+    font-size: 12px;
+    font-stretch: 85%;
+  }
+  #span {
+    font-size: 34px;
   }
   #crate {
     order: 2;
