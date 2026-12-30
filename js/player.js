@@ -409,10 +409,9 @@ function initLogin() {
 
   // An idle player is rebuilt when the visitor comes back, so it can notice the login.
   let leftToLogIn = false;
-  for (const link of [login, tip])
-    link.addEventListener('click', (e) => {
-      if (e.target.closest('a')) leftToLogIn = !clipsOnly;
-    });
+  login.addEventListener('click', () => {
+    leftToLogIn = !clipsOnly;
+  });
   addEventListener('focus', () => {
     if (!leftToLogIn) return;
     leftToLogIn = false;
@@ -426,11 +425,8 @@ function initLogin() {
 // ---- the tip about full songs, under the genres until it is closed or a full song plays
 
 function initTip(isHidden) {
-  // Logging in changes nothing where Spotify plays only clips, so the tip doesn't promise that it does.
-  let text = `Songs play in full once you <a href="${esc(loggedOut.href)}" target="_blank" rel="noopener">log in to Spotify</a>.`;
-  if (clipsOnly === 'phone') text = 'Short clips on phones. For full songs, log in on a computer.';
-  if (clipsOnly === 'safari') text = 'Short clips in Safari. For full songs, log in to Spotify in Chrome.';
-  tip.firstElementChild.innerHTML = text;
+  if (clipsOnly === 'safari')
+    tip.firstElementChild.textContent = 'Spotify login enables full songs, on laptops only and not in Safari';
   tip.hidden = isHidden;
   $('untip').onclick = () => {
     tip.hidden = true;
