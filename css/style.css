@@ -307,6 +307,15 @@ h1 {
   font-weight: 500;
   color: #c3c7d2;
 }
+.albums em {
+  font-size: 12.5px;
+  font-style: normal;
+  font-weight: 600;
+  color: var(--acc);
+}
+.albums .search i {
+  opacity: 0.8;
+}
 .albums [aria-current='true'] i {
   outline: 3px solid var(--pin);
   outline-offset: 2px;

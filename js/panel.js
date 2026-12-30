@@ -71,7 +71,7 @@ function renderArtist(artist) {
         : ''
     }`;
   if (onAlbums) {
-    renderAlbums(lookup.albums, openAlbum);
+    renderAlbums(artist, lookup.albums, openAlbum);
     $('more').insertAdjacentHTML('afterbegin', albumsNote(lookup));
     if ($('again-albums'))
       $('again-albums').onclick = () => {

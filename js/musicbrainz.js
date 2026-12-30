@@ -32,29 +32,42 @@ async function ask(path, { signal, onBusy }) {
 const spotifyAlbum = (release) =>
   (release.relations ?? []).map((r) => r.url?.resource.match(/open\.spotify\.com\/album\/(\w{22})/)?.[1]).find(Boolean);
 
-// Resolves to the albums of the artist with this Spotify id. onProgress gets those found so far after each page of
-// results, since a long career takes several, and onBusy is called when MusicBrainz doesn't answer and is asked again.
-export async function findInMusicBrainz(spotify, { onProgress, onBusy, signal } = {}) {
-  const options = { onBusy, signal };
+// The artist's ids in MusicBrainz: those in data/artists.json, or else those linked to their Spotify page there. That can
+// also be linked to a member's solo work, so the ones with the artist's own name count first.
+async function idsOf({ name, spotify, musicbrainz }, options) {
+  if (musicbrainz) return musicbrainz;
   const found = await ask(`url?resource=https://open.spotify.com/artist/${spotify}&inc=artist-rels`, options);
-  const id = found?.relations.find((r) => r.artist)?.artist.id;
-  if (!id) return [];
+  const linked = (found?.relations ?? []).flatMap((r) => r.artist ?? []);
+  const named = linked.filter((a) => a.name.toLowerCase() === name.toLowerCase());
+  return [...new Set((named.length ? named : linked).map((a) => a.id))];
+}
+
+// Resolves to the albums of an artist from data/artists.json, as { title, year, kind, group, spotify }. group is the
+// album's id in MusicBrainz, and spotify is missing when nobody has linked the album to Spotify there. onProgress gets
+// those found so far after each page of results, since a long career takes several, and onBusy is called when MusicBrainz
+// doesn't answer and is asked again.
+export async function findInMusicBrainz(artist, { onProgress, onBusy, signal } = {}) {
+  const options = { onBusy, signal };
   const albums = new Map(); // by release group, so each album appears once however often it was reissued
-  for (let offset = 0, total = 1; offset < total; offset += PAGE) {
-    const query = `artist=${id}&inc=url-rels+release-groups&type=album|ep&status=official&limit=${PAGE}&offset=${offset}`;
-    const page = await ask(`release?${query}`, options);
-    if (!page) break;
-    total = page['release-count'];
-    for (const release of page.releases) {
-      const group = release['release-group'];
-      const types = group['secondary-types'] ?? [];
-      const album = spotifyAlbum(release);
-      if (!album || albums.has(group.id) || types.some((t) => SKIP.includes(t))) continue;
-      const year = Number(group['first-release-date']?.slice(0, 4)) || undefined;
-      const kind = KINDS.find((k) => types.includes(k)) ?? (group['primary-type'] === 'EP' ? 'EP' : undefined);
-      albums.set(group.id, { title: group.title, year, kind, spotify: album });
+  for (const id of await idsOf(artist, options)) {
+    for (let offset = 0, total = 1; offset < total; offset += PAGE) {
+      const query = `artist=${id}&inc=url-rels+release-groups&type=album|ep&status=official&limit=${PAGE}&offset=${offset}`;
+      const page = await ask(`release?${query}`, options);
+      if (!page) break;
+      total = page['release-count'];
+      for (const release of page.releases) {
+        const group = release['release-group'];
+        const types = group['secondary-types'] ?? [];
+        const album = spotifyAlbum(release);
+        const known = albums.get(group.id);
+        if (known) known.spotify ??= album; // another edition may be the one with the link
+        if (known || types.some((t) => SKIP.includes(t)) || (!album && group.title.startsWith('['))) continue; // [untitled]
+        const year = Number(group['first-release-date']?.slice(0, 4)) || undefined;
+        const kind = KINDS.find((k) => types.includes(k)) ?? (group['primary-type'] === 'EP' ? 'EP' : undefined);
+        albums.set(group.id, { title: group.title, year, kind, group: group.id, spotify: album });
+      }
+      onProgress?.([...albums.values()].map((album) => ({ ...album })));
     }
-    onProgress?.([...albums.values()]);
   }
   return [...albums.values()];
 }

@@ -17,6 +17,7 @@ const scenes = read('scenes.json');
 const cities = read('cities.json');
 const places = read('places.json');
 const landmarks = read('landmarks.json');
+const moreAlbums = read('more-albums.json');
 // js/icons.js only runs in a browser, so read the names from its text.
 const icons = [
   ...readFileSync(new URL('../js/icons.js', import.meta.url), 'utf8').matchAll(/^ {2}(\w+): draw\(/gm),
@@ -50,6 +51,11 @@ for (const artist of artists) {
       `scene "${id}" belongs to ${scene?.genre}, which isn't in genres`,
     );
   }
+  need(
+    artist.musicbrainz === undefined ||
+      (Array.isArray(artist.musicbrainz) && artist.musicbrainz.every((id) => /^[0-9a-f-]{36}$/.test(id))),
+    'musicbrainz should be a list of ids from musicbrainz.org',
+  );
   const { years } = artist;
   const isYears =
     Array.isArray(years) &&
@@ -79,6 +85,17 @@ for (const film of films) {
   need(isText(film.composer), 'needs a composer');
   need(isText(film.where), 'where should say where the film is set');
   need(Number.isInteger(film.year) && film.year >= 1950 && film.year < 2030, 'year should be from 1950 to 2029');
+}
+for (const [name, albums] of Object.entries(moreAlbums)) {
+  const need = (ok, message) => ok || problems.push(`more-albums.json, ${name}: ${message}`);
+  need(
+    artists.some((artist) => artist.name === name),
+    'is not in artists.json',
+  );
+  for (const { title, year, spotify } of albums) {
+    need(isText(title) && Number.isInteger(year), 'each album needs a title and a year');
+    need(isSpotifyId(spotify), `${title}: spotify should be the 22 characters after /album/ in the Spotify link`);
+  }
 }
 for (const [key, city] of Object.entries(cities)) {
   const need = (ok, message) => ok || problems.push(`cities.json, ${key}: ${message}`);

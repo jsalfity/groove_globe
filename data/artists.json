@@ -1309,7 +1309,8 @@
     "decades": ["80", "90", "00"],
     "years": [1984, null],
     "scenes": ["merengue-bachata"],
-    "spotify": "22119GKONcwaofkpE1taDZ"
+    "spotify": "22119GKONcwaofkpE1taDZ",
+    "musicbrainz": ["1659a41f-27d3-4823-8a15-bf7cd295cf59", "c3dcad1b-1380-4a94-98d8-3f8272f19df6"]
   },
   {
     "name": "Johnny Ventura",
@@ -2559,7 +2560,8 @@
     "decades": ["60"],
     "years": [1958, 1985],
     "scenes": ["j-pop", "crooners-beat"],
-    "spotify": "3WKkjW8B7x5UZmfC9pnDmN"
+    "spotify": "3WKkjW8B7x5UZmfC9pnDmN",
+    "musicbrainz": ["ec79fc88-5258-48c5-8a58-c06419911e01"]
   },
   {
     "name": "Mariya Takeuchi",
@@ -2693,7 +2695,8 @@
     "decades": ["50", "60", "70"],
     "years": [1957, 1976],
     "scenes": ["southeast-asian-pop"],
-    "spotify": "5Vp49PDKCSLwmRI1qhb0oa"
+    "spotify": "5Vp49PDKCSLwmRI1qhb0oa",
+    "musicbrainz": ["96be6ed7-2a30-4be8-ae8c-d219c806c7f9"]
   },
   {
     "name": "Ros Serey Sothea",
@@ -2702,7 +2705,8 @@
     "decades": ["60", "70"],
     "years": [1967, 1977],
     "scenes": ["psychedelic", "southeast-asian-pop"],
-    "spotify": "6aBWAoJJ2F6HD6mTr2aLZ0"
+    "spotify": "6aBWAoJJ2F6HD6mTr2aLZ0",
+    "musicbrainz": ["5efc7a06-d7a1-48bc-b982-c2c09e2787d8"]
   },
   {
     "name": "Carabao",
@@ -2729,7 +2733,8 @@
     "decades": ["90", "00"],
     "years": [1995, null],
     "scenes": ["southeast-asian-pop"],
-    "spotify": "5d0bxRte3J74ZXyEGRL8uU"
+    "spotify": "5d0bxRte3J74ZXyEGRL8uU",
+    "musicbrainz": ["bcf6637d-a789-49c1-b2b2-dc789fb7df02"]
   },
   {
     "name": "Eraserheads",
@@ -5835,7 +5840,8 @@
     "decades": ["90", "00"],
     "years": [1988, null],
     "scenes": ["classic-rock"],
-    "spotify": "7i9bNUSGORP5MIgrii3cJc"
+    "spotify": "7i9bNUSGORP5MIgrii3cJc",
+    "musicbrainz": ["20172e89-b8a5-4675-bd79-792d50d846a9"]
   },
   {
     "name": "Boris",
@@ -8127,7 +8133,8 @@
     "decades": ["50"],
     "years": [1948, 1980],
     "scenes": ["new-orleans"],
-    "spotify": "2RyY5yFlJh6jIPfMDhHgyD"
+    "spotify": "2RyY5yFlJh6jIPfMDhHgyD",
+    "musicbrainz": ["c6177e77-151d-422d-bc87-57ae21d2780e"]
   },
   {
     "name": "Willie Dixon",
@@ -9795,7 +9802,8 @@
     "decades": ["70"],
     "years": [1966, 1998],
     "scenes": ["chanson-europop"],
-    "spotify": "6wNwv7d4o89uOjkH2EZPvM"
+    "spotify": "6wNwv7d4o89uOjkH2EZPvM",
+    "musicbrainz": ["c0c0de23-d9c1-4776-97e0-0c2529402622"]
   },
   {
     "name": "Eros Ramazzotti",
@@ -9964,7 +9972,8 @@
     "decades": ["00", "10"],
     "years": [1992, null],
     "scenes": ["middle-east-pop"],
-    "spotify": "68rvMwPL0yMbYR5cv0pzCR"
+    "spotify": "68rvMwPL0yMbYR5cv0pzCR",
+    "musicbrainz": ["8bd1e3c9-780a-4bbe-b59b-39e4aa2eca5a"]
   },
   {
     "name": "Abdel Halim Hafez",
@@ -10089,7 +10098,8 @@
     "decades": ["50", "60"],
     "years": [1945, 1989],
     "scenes": ["j-pop"],
-    "spotify": "1m5pMY5blqJwdxJ7vqQtuN"
+    "spotify": "1m5pMY5blqJwdxJ7vqQtuN",
+    "musicbrainz": ["ebb2a572-3424-4e2c-b468-102c4308e4c3"]
   },
   {
     "name": "Kenshi Yonezu",
@@ -11600,7 +11610,8 @@
     "decades": ["00", "10"],
     "years": [2001, null],
     "scenes": ["ethiopian"],
-    "spotify": "08oMhAUN23C91R1zltrR6p"
+    "spotify": "08oMhAUN23C91R1zltrR6p",
+    "musicbrainz": ["bd18aaf7-97dd-4bdf-84f5-916111f1b0db"]
   },
   {
     "name": "Aster Aweke",

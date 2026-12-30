@@ -55,11 +55,12 @@ Add an entry to `data/artists.json`:
 - `decades` runs from `"50"` to `"20"`, where `"00"`, `"10"` and `"20"` are the 2000s, 2010s and 2020s.
 - `years` is optional: the first and last year they were active, such as `[1976, 1986]`, with `null` as the last if they still are or nobody recorded it. The year slider shows an artist in the years that are in both `years` and `decades`, or in every year of their `decades` without it.
 - `scenes` is optional: ids from `data/scenes.json`, each of which has its `genre`, `name` and an `about` sentence.
+- `musicbrainz` is only for an artist whose [MusicBrainz](https://musicbrainz.org) page can't be found from their Spotify page: a list with the id from its address, so that their albums can be found.
 - `city` must be in `data/cities.json`. For a new city, add it there with `at` as `[longitude, latitude]`, longitude first. `in` lists the regions from `data/places.json` that it belongs to, and `near` lists those it is only close to. Either can be `[]`.
 
 A film score goes in `data/films.json` instead, with its composer, year, where it is set, and the id of its Spotify album.
 
-You don't need to add albums. When someone opens an artist's Albums tab, the page looks them up on Wikidata and MusicBrainz, which takes a few seconds, and their browser remembers them for a month. An album that nobody has linked to Spotify there will be missing.
+You don't need to add albums. When someone opens an artist's Albums tab, the page looks them up on Wikidata and MusicBrainz, which takes a few seconds, and their browser remembers them for a month. An album that nobody has linked to Spotify there can't play on the page, so it links to a search on Spotify instead. To make one play, link it on MusicBrainz, or add its title, year and Spotify id under the artist's name in `data/more-albums.json`.
 
 Then check your changes with [Node.js](https://nodejs.org), and look at the page:
 
@@ -79,4 +80,4 @@ From Spotify itself, keep only artist and album ids in `data/`. Song titles, cov
 
 ## Credits
 
-Album titles, years and links, and many artist ids, come from [MusicBrainz](https://musicbrainz.org) and [Wikidata](https://www.wikidata.org). Map shapes come from [Natural Earth](https://www.naturalearthdata.com) and the US Census Bureau, through [world-atlas](https://github.com/topojson/world-atlas) and [us-atlas](https://github.com/topojson/us-atlas), some of them simplified with [mapshaper](https://github.com/mbloch/mapshaper). Landmark locations come from Wikidata and [Wikipedia](https://en.wikipedia.org). The globe is drawn with [D3](https://d3js.org) and [TopoJSON](https://github.com/topojson/topojson-client). Songs play through Spotify's own embedded player.
+Album titles, years and links, and many artist ids, come from [MusicBrainz](https://musicbrainz.org) and [Wikidata](https://www.wikidata.org). Map shapes come from [Natural Earth](https://www.naturalearthdata.com) and the US Census Bureau, through [world-atlas](https://github.com/topojson/world-atlas) and [us-atlas](https://github.com/topojson/us-atlas), some of them simplified with [mapshaper](https://github.com/mbloch/mapshaper). Landmark locations come from Wikidata and [Wikipedia](https://en.wikipedia.org). Covers of albums without a Spotify link come from the [Cover Art Archive](https://coverartarchive.org). The globe is drawn with [D3](https://d3js.org) and [TopoJSON](https://github.com/topojson/topojson-client). Songs play through Spotify's own embedded player.
