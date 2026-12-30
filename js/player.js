@@ -3,7 +3,7 @@
 // bottom while you browse, until another player starts or you close it.
 import { $, esc } from './dom.js';
 import { CITIES } from './data.js';
-import { nowPlaying } from './filters.js';
+import { filters, nowPlaying } from './filters.js';
 import { SPOTIFY, songFacts, spotifyPath } from './spotify.js';
 import { setPlaying, stopLiveSound } from './stars.js';
 
@@ -11,12 +11,13 @@ const PLAYER_HEIGHT = 352;
 const PLAY = 'M5 2l13 8-13 8z';
 const PAUSE = 'M4 2h4v16H4zM12 2h4v16h-4z';
 
-// A player is { artist, album, element, controller, uri, song, cover, position, duration, paused, seekTo, seekUntil }.
-// album is an album's id, or null for the artist's top songs.
+// A player is { artist, album, genre, element, controller, uri, song, cover, position, duration, paused, seekTo, seekUntil }.
+// album is an album's id, or null for the artist's top songs. genre is the sleeve it was opened from.
 // untitled is true when Spotify doesn't tell the page which song is on, see setSong().
 // controller is null until Spotify's script has loaded. If it can't, plain is true and a plain player is used.
 let shown = null; // the player open in the panel
 let playing = null; // the player that has the sound, often the same one
+let spare = null; // a player getting ready to take over the panel, see showSpare()
 
 // In a published Claude page other sites' frames are blocked, so the panel shows only a link to Spotify there.
 let blocked = /claude/.test(location.hostname);
@@ -49,6 +50,7 @@ export function initPlayer({ onOpen, onPlayingChange }) {
   $('stop').onclick = stop;
   $('pos').oninput = previewSeek;
   $('pos').onchange = seek;
+  initPausedClicks();
   initSpaceBar();
   initLogin();
 }
@@ -72,21 +74,44 @@ const isFor = (player, artist, album) => player?.artist === artist && player.alb
 
 // Show the player for this artist or album in the panel, or none for null. A playing one moves to the bar.
 export function showPlayer(artist, album = null) {
+  if (spare && !isFor(spare, artist, album)) remove(spare);
   if (shown && !isFor(shown, artist, album)) {
     if (shown !== playing) remove(shown);
     shown = null;
   }
   if (artist && !blocked && !shown) {
     if (isFor(playing, artist, album) && !playing.untitled) shown = playing;
-    else createPlayer(artist, album);
+    else {
+      shown = newPlayer(artist, album, genreOf(artist));
+      connect(shown);
+    }
   }
   renderBar();
 }
 
-// Leave a playing player to the bar and put a fresh one for the same artist or album in the panel.
-function showPlayerAgain({ artist, album }) {
-  shown = null;
-  showPlayer(artist, album);
+// The open genre, unless the artist is not in it. '' is the "Everything" sleeve.
+const genreOf = ({ genres }) => (filters.genre === '' || genres.includes(filters.genre) ? filters.genre : genres[0]);
+
+// Leave the player that is playing to the bar, and put a fresh one for the same artist or album in the panel. The fresh
+// one loads out of sight first, so that the list of songs never goes away and a click on it always counts.
+function showSpare({ artist, album, genre }) {
+  if (spare) return;
+  const [player, previous] = [newPlayer(artist, album, genre), shown];
+  spare = player;
+  player.element.classList.add('spare');
+  let done = false;
+  const swap = () => {
+    if (done || spare !== player) return;
+    done = true;
+    if (shown !== previous || previous !== playing) return remove(player); // something else happened meanwhile
+    spare = null;
+    shown = player;
+    player.element.classList.remove('spare');
+    renderBar();
+  };
+  player.onReady = () => setTimeout(swap, 400); // Spotify is ready a moment before it has drawn the songs
+  setTimeout(swap, 6000);
+  connect(player);
 }
 
 // Start the player in the panel, now or as soon as it is ready.
@@ -96,14 +121,17 @@ export function playShown() {
   else shown.playWhenReady = true;
 }
 
-async function createPlayer(artist, album) {
-  const path = spotifyPath(artist, album);
-  const player = { artist, album, element: document.createElement('div'), controller: null };
+function newPlayer(artist, album, genre) {
+  const player = { artist, album, genre, element: document.createElement('div'), controller: null };
   player.element.className = 'pl';
   player.element.append(document.createElement('div'));
   $('players').append(player.element);
-  shown = player;
+  return player;
+}
 
+async function connect(player) {
+  const { artist, album } = player;
+  const path = spotifyPath(artist, album);
   const api = await loadSpotify();
   if (!player.element.isConnected) return;
   if (!api) {
@@ -117,6 +145,7 @@ async function createPlayer(artist, album) {
     controller.addListener('ready', () => {
       player.ready = true;
       if (player.playWhenReady) controller.play();
+      player.onReady?.();
     });
     controller.addListener('playback_started', (e) => {
       if (player.element.isConnected) hasStarted(player);
@@ -156,6 +185,7 @@ function remove(player) {
   if (!player) return;
   if (player === playing) playing = null;
   if (player === shown) shown = null;
+  if (player === spare) spare = null;
   player.controller?.destroy();
   player.element.remove();
 }
@@ -176,9 +206,9 @@ function stop() {
 // one place at a time. Otherwise the player itself is laid over the bar.
 function renderBar() {
   $('dock').hidden = !playing;
-  const artist = playing?.artist ?? null;
-  if (nowPlaying.artist !== artist) {
-    nowPlaying.artist = artist;
+  const { artist = null, genre = null } = playing ?? {};
+  if (nowPlaying.artist !== artist || nowPlaying.genre !== genre) {
+    Object.assign(nowPlaying, { artist, genre });
     onChange();
   }
   if (!playing) return;
@@ -202,15 +232,15 @@ function renderBar() {
 }
 
 // With clips, Spotify reports the address of each song. With full songs it reports only the artist or album they play
-// from, so the title can't be looked up. Spotify's own player does show it, so that player moves to the bar at once, and
-// the panel gets a fresh one to pick other songs from.
+// from, so the title can't be looked up. Spotify's own player does show it, so that player moves to the bar, and the
+// panel gets a fresh one to pick other songs from.
 async function setSong(player, uri) {
   if (player.uri === uri) return;
   player.uri = uri;
   player.untitled = !uri.includes(':track:');
   if (player.untitled) {
-    if (player === shown) showPlayerAgain(player);
-    else renderBar();
+    if (player === shown) showSpare(player);
+    renderBar();
     return;
   }
   player.song = '';
@@ -221,6 +251,18 @@ async function setSong(player, uri) {
   player.song = title;
   player.cover = cover;
   renderBar();
+}
+
+// While it is paused, Spotify's player ignores clicks on its songs. So when one has had no effect, swap in a fresh player,
+// which does take them.
+function initPausedClicks() {
+  addEventListener('blur', () => {
+    const player = shown;
+    if (!player || player !== playing || !player.paused) return;
+    setTimeout(() => {
+      if (document.hasFocus() && player === shown && player === playing && player.paused) showSpare(player);
+    }, 700);
+  });
 }
 
 // ---- start over, next song and the space bar

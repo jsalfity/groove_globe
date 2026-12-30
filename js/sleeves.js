@@ -36,6 +36,11 @@ export function initSleeves(onPick) {
   };
 }
 
+// The disc of the genre that is playing shows, whichever genre is open, and turns while there is sound.
+export function spinGenre(genre) {
+  for (const sleeve of crate.children) sleeve.classList.toggle('on-air', sleeve.dataset.g === genre);
+}
+
 // Pull out the genre's sleeve, or none for null, and fade the page to its colours. onFade is called on every step.
 export function wearGenre(genre, onFade) {
   for (const sleeve of crate.children) {

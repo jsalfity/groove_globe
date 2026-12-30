@@ -1,7 +1,7 @@
 // Starts the page and connects its parts: a choice in one part changes the filters, and the rest is drawn from those.
 import { $, clamp } from './dom.js';
 import { CITIES, PLACES, loadData } from './data.js';
-import { filters, runFilters } from './filters.js';
+import { filters, nowPlaying, runFilters } from './filters.js';
 import {
   drawGlobe,
   flyTo,
@@ -16,7 +16,7 @@ import {
 import { initPanel, renderPanel, scrollPanelToTop, setPanelView } from './panel.js';
 import { initPlayer } from './player.js';
 import { artistsIn, initScenes, renderScenes, sceneById } from './scenes.js';
-import { initSleeves, wearGenre } from './sleeves.js';
+import { initSleeves, spinGenre, wearGenre } from './sleeves.js';
 import { initStars, refreshStars } from './stars.js';
 import { initYears, renderYears } from './years.js';
 
@@ -84,13 +84,18 @@ function closeArtist() {
   settle();
 }
 
+function onPlayingChange() {
+  spinGenre(nowPlaying.artist && nowPlaying.genre);
+  refreshPins();
+}
+
 async function start() {
   await loadData();
   initSleeves((genre) => choose({ genre, scenes: [] }));
   initScenes(chooseScenes);
   initYears(chooseYears);
   initPanel({ onOpen: (artist) => openArtist(artist), onBack: closeArtist });
-  initPlayer({ onOpen: openArtist, onPlayingChange: refreshPins });
+  initPlayer({ onOpen: openArtist, onPlayingChange });
   initGlobe({
     onArtist: (artist) => openArtist(artist),
     onSettled: () => {

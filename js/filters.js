@@ -14,8 +14,8 @@ export const decadeName = (d) => `${decadeStart(d)}s`;
 // and the list then follows whatever part of the globe is on screen.
 export const filters = { genre: null, scenes: [], place: 'world', from: FIRST_YEAR, to: LAST_YEAR, selected: null };
 
-// The artist or film with the sound, or null. No filter hides it.
-export const nowPlaying = { artist: null };
+// The artist or film with the sound, or null, and the genre whose sleeve it was picked from. No filter hides it.
+export const nowPlaying = { artist: null, genre: null };
 
 export const results = { hits: [] };
 
